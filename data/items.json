@@ -1,11 +1,9 @@
 {
-  "generatedAt": "2026-11-30T21:18:36.873Z",
+  "generatedAt": "2026-12-01T10:47:04.676Z",
   "total": 147,
-  "promoFiltered": 5,
+  "promoFiltered": 3,
   "promoDroppedTitles": [
-    "达尔优 AE5 抓握电竞鼠标开售：重约 55g，到手价 299 元起",
-    "珂芝 GT68HE 全铝有线磁轴键盘现货开售：0.001mm 精度，双灯位，到手价 449 元",
-    "139.9 元办公平替：雷柏 MT760 人体工学大手鼠标秒杀，支持 M + 跨屏传输",
+    "21.49 万元起 2027 款郑州日产锋坦 Frontier Pro PHEV 皮卡开启预售：提供 L2 级辅助驾驶、搭 2.0T 插混系统",
     "Octane 2027.1 Launches Alongside OTOY’s Biggest OctaneStudio+ Black Friday Bundle Yet",
     "Vertex Wizards Cyber Sale: 35% off Barcane, Dewmancy, Realistic Glass Shader 2 and the scan libraries"
   ],
@@ -32,176 +30,1166 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1433,
-      "ms": 218
+      "ms": 155
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 234
+      "ms": 292
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
-      "count": 921,
-      "ms": 199
+      "count": 922,
+      "ms": 85
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 88
+      "ms": 72
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 1342
+      "ms": 1288
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 20,
-      "ms": 1117
+      "ms": 1615
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
-      "count": 57,
-      "ms": 566
+      "count": 59,
+      "ms": 316
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 611
+      "ms": 165
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 554
+      "ms": 357
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 103
+      "ms": 106
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 20,
-      "ms": 958
+      "ms": 1437
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1325
+      "ms": 1621
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": true,
       "count": 30,
-      "ms": 3871
+      "ms": 4024
     },
     {
       "id": "gamelook",
       "name": "GameLook",
-      "ok": true,
-      "count": 31,
-      "ms": 4759
+      "ok": false,
+      "error": "HTTP 502",
+      "ms": 1791
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 9,
-      "ms": 283
+      "ms": 531
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 9,
-      "ms": 589
+      "ms": 440
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 870
+      "ms": 447
     }
   ],
   "items": [
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "title": "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
+      "link": "https://www.polygon.com/dressmaker-impressions/",
+      "summary": "Breakout Steam hit Dressmaker proves that left-field game concepts can lead to surprising design innovations.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dressmaker-purple-dress.jpg",
+      "publishedAt": "2026-12-01T10:44:43.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Star Wars Eclipse team hit by Quantic Dream's ongoing layoffs, following the closure of Spellcasters Chronicles",
+      "link": "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles",
+      "summary": "Back in June, Quantic Dream announced that development of the free-to-play MOBA Spellcasters Chronicles would come to an end - just months after its early access release - with this decision prospectively affecting around 115 jobs within the company. At the time, the STJV union called for a strike and put out a statement outlining that Quantic Dream had \"imposed illegal deadlines\", \"wasted half th",
+      "image": "https://assetsio.gnwcdn.com/Eclipse.png?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-01T10:40:10.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Avengers: Doomsday Is Officially Coming to Fortnite",
+      "link": "https://www.polygon.com/fortnite-lego-odyssey-avengers-doomsday/",
+      "summary": "Fortnite Infinite Season 1 kicks off with an Lego Odyssey x Avengers: Doomsday collaboration.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg",
+      "publishedAt": "2026-12-01T10:38:27.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Check Out Grappling Hook Traversal in This Anime-Inspired Creature Collector",
+      "link": "https://80.lv/articles/check-out-grappling-hook-traversal-in-this-anime-inspired-creature-collector/",
+      "summary": "Roguelite creature collector Wilderings: The Lost Spring has a demo on Steam.",
+      "image": "https://cdn.80.lv/api/upload/post/42449/images/6b0ea19da8932/cover_800x800.jpg",
+      "publishedAt": "2026-12-01T10:29:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "宜家推出全新蓝牙音箱 Kulturell，造型奇特",
+      "link": "https://www.ithome.com/1/035/240.htm",
+      "summary": "IT之家 12 月 1 日消息，宜家现已在海外市场推出全新蓝牙音箱 Kulturell，造型十分奇特， 售价 79.99 美元 （IT之家注：现汇率约合 533.3 元人民币） 。该产品外观看起来像一个倒着的问号，或是一道拱起的波浪。 据介绍，这款蓝牙音箱内置一枚 15W 全频扬声器单元和高音单元，腔体的低音反射孔可增强低频表现。其最大声压级为 81.4 分贝，足以让声音覆盖整个房间。 同时，这款音箱的尺寸经过特别设计，正好可以放在 Billy 书架上，也可以放入 Kallax 书架的方形储物格中。音箱底部配备可移动橡胶脚垫，因此支持竖放和横放。 此外，这款音箱还配备一颗亮度可调的 10 流明 LED 灯，可以作为柔和的氛围照明使用。支持 Spotify Tap 功能，可以和其他支持多扬声器模式的宜家蓝牙音箱配对使用。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/691ed3ec-a3d4-4e32-9587-1b672ab940f0.jpg",
+      "publishedAt": "2026-12-01T10:28:49.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Netflix Finally Launches Official Anime Hub to Compete With Crunchyroll",
+      "link": "https://www.polygon.com/netflix-home-of-anime-official-hub/",
+      "summary": "Netflix's new 'Home of Anime' hub spotlights the streamer's anime offering with curated picks and personalized recommendations.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24016181/Cyberpunk_Edgerunners_Season1_Episode3_00_11_24_03.jpg",
+      "publishedAt": "2026-12-01T10:26:27.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "转转就“低价回收 RTX 5090 显卡”、频繁在B站视频中投放广告致歉",
+      "link": "https://www.ithome.com/1/035/237.htm",
+      "summary": "IT之家 12 月 1 日消息，转转官方今日发布题为《给所有B站朋友的一封信》的长文， 就近期发酵的“低价回收 RTX 5090 显卡”等争议进行回应 。 转转表示：“过去半年，B站上集中出现了不少对于转转的批评和谩骂。我们认真读了评论区和私信，其中既有对广告打扰的不满，也有对转转业务的疑问。这段时间里，我们一直在反思，并且想做一些力所能及的改进，感谢大家的监督， 对于过去出现的质疑与批评，我们在这里也向大家诚恳道歉并回应 。” 对于今年 7 月发生的，有用户质疑上门回收工程师“剪线压价”的问题，转转表示，“第一时间到用户所在地了解情况，并积极配合当地警方调查。但在多方调查取证后， 并未发现回收工程师在工作中有任何破坏用户手机的情况与证据 ，当事用户随后也针对此事进行了澄清。” 转转回应称，公司回收依据标准质检并出具系统报价。“我们主营的上门回收和到店回收，都是为了通过面对面质检和现场打款",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/4ea3c0ff-a53a-49c2-81c1-a736713579ff.jpg",
+      "publishedAt": "2026-12-01T10:17:50.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "All active Escape From Tarkov codes and rewards",
+      "link": "https://www.polygon.com/escape-from-tarkov-promo-codes-list-active-expired/",
+      "summary": "A guide listing all currently active promo codes for Escape From Tarkov and how to redeem them.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/escape-from-tarkov-codes-header.jpg",
+      "publishedAt": "2026-12-01T10:15:19.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "卢伟冰暗示小米 18 标准版手机发布将近：“好饭不怕晚”，快了",
+      "link": "https://www.ithome.com/1/035/222.htm",
+      "summary": "IT之家 12 月 1 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日发文，回应了小米 18 标准版机型何时发布这一问题。他表示：“ ‘好饭不怕晚’，快了。 ” 博主 @数码闲聊站 则透露， 小米 18 标准版新机的量产机升配了 ，称“比预期更值得等”。 综合IT之家此前报道，目前小米 18 系列共推出了三款机型，分别是小米 18 Fold、小米 18 Pro Max 和小米 18 Pro。今年 11 月底，小米创始人、董事长兼 CEO 雷军到访新浪微博总部时，遇到了小米 1 老用户现场催更小米 18。 他表示自己非常感动，仿佛回到了 15 年前小米手机刚刚发布 。 ▲ IT之家开箱：小米 18 Pro Max 透明特别版图赏 小米官方已于 11 月 28 日在各平台开启了小米 18 标准版的预约活动，但未透露任何配置信息。但结合此前爆料来看， 小米 18 标准版手",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/018cd733-572b-4ab1-9118-c38311886133.png?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T10:09:02.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Skyblivion finally gets a new release window, with the massive Oblivion remake mod set to arrive early next year",
+      "link": "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year",
+      "summary": "Skyblivion , Oblivion remake mod that's spent the past couple of years flirting with release, is finally set to emerge through a Daedric gate early next year. Having delayed their creation out of both 2025 and 2026, the modders behind it have now locked in the first few months of 2027 as the latest planned release window. Prior to that, they've planned a showcase to fill people in ahead of launch ",
+      "image": "https://assetsio.gnwcdn.com/skyblivion-developer-claims-oblivion-remake-mod-being-rushed-out-of-the-door-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-01T10:07:30.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+      "link": "https://www.ithome.com/1/035/218.htm",
+      "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达在 GTC 大会上宣布，将与多家供应链合作伙伴扩大美国计算系统及零部件生产，计划在当地生产价值最高 5,000 亿美元 （IT之家注：现汇率约合 3.33 万亿元人民币） 的先进计算基础设施，预计 2026 年美国数据中心投资可支持超过 30 万个美国制造业岗位。 英伟达宣布，正与多家合作伙伴扩大美国制造业产能，以满足加速计算需求，同时通过工业软件、AI 智能体和物理仿真技术，推动美国制造业生产流程升级。相关合作覆盖产品设计、工厂规划、生产运营和质量检测等环节，涉及半导体、光通信、汽车、工程机械等行业。 此次合作伙伴包括安靠（Amkor）、康宁、Lumentum、美光、德州仪器、台积电和纬创等企业。英伟达表示，这些企业正在美国新建或扩建工厂，涉及半导体制造、先进封装、光连接设备、计算系统组装以及数据中心基础设施等领域。 具体",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ce9ce8ae-6aca-40c5-a83a-a7151fd29abe.jpg",
+      "publishedAt": "2026-12-01T10:07:11.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "英伟达发现 Groq 3 LPX 意外适合量子计算：量子纠错解码性能接近提升 14 倍、准确率提升 5 倍",
+      "link": "https://www.ithome.com/1/035/214.htm",
+      "summary": "IT之家 12 月 1 日消息，英伟达在 GTC 华盛顿峰会上宣布，其 Groq 3 LPX 系统在量子纠错解码领域取得大幅突破。 据介绍，该方案在运行量子纠错解码算法时，准确率最高提升 5 倍，性能接近提升 14 倍。英伟达称，这些算法是构建实用化量子超级计算机所需的关键技术之一。 目前，业界预计，具备容错能力的量子计算机需要使用数万至数百万个存在噪声的物理量子比特。量子纠错技术需要通过解码算法识别并处理错误，而如何同时实现高准确率和低延迟，一直是相关技术发展的瓶颈。 英伟达表示，Groq 3 LPX 最初面向推理任务设计，此次研究发现其也适用于量子纠错解码。使用该系统进行解码，可使运行具有实际价值的量子计算应用所需的物理量子比特数量减少超过 20%，有望加快美国 Quantum Genesis 计划的推进。该计划目标是在 2028 年前建成具备科学研究价值的量子计算机。 英伟达称，Gr",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/549e9533-780c-4aa6-af3a-14f326238f3c.jpg",
+      "publishedAt": "2026-12-01T10:07:09.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件",
+      "link": "https://www.ithome.com/1/035/210.htm",
+      "summary": "IT之家 12 月 1 日消息，英伟达宣布推出 Model Risk Bench 工具集。该项目基于英伟达与微软此前在风险管理和模型评估领域的联合研究成果，并吸纳了行业生态合作伙伴的贡献，旨在帮助开发者和企业识别 AI 模型潜在风险、评估风险缓解措施的实际效果。 英伟达表示，Model Risk Bench 汇集了统一的风险定义、评估方法以及针对性的后训练技术，为开发者提供了一套实用的模型风险管理方案，覆盖从发现模型弱点到衡量风险缓解措施效果的完整流程。 在风险检测与缓解方面，其中思科贡献了模型及配套工具，涉及代码安全、工具调用检测、个人信息保护、模型来源追溯以及内容安全等领域。Goodfire 则正与英伟达合作开发安全监测工具，通过分析模型内部激活状态，识别潜在的有害意图和行为，从而在模型拒绝回答之外提供更加精准的干预手段。 英伟达表示，上述合作成果将帮助企业更好地选择 AI 模型、评估",
       "image": null,
-      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "publishedAt": "2026-12-01T10:07:03.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "英伟达推出 GeoNeMo 地理空间开源工具包，利用 AI 智能体加速卫星数据分析速度",
+      "link": "https://www.ithome.com/1/035/209.htm",
+      "summary": "IT之家 12 月 1 日消息，英伟达宣布推出全新开源工具包 GeoNeMo，该工具包旨在帮助开发者构建地理空间基础模型和 AI 智能体，加快卫星数据分析速度，为野火监测、农作物管理及自然灾害应急响应等场景提供支持。 英伟达表示，现阶段全球卫星数据能够帮助社区监测野火、追踪农作物生长情况并应对自然灾害，但将卫星观测结果转化为实际可用的信息往往需要数小时甚至数天，可能延误应急响应，增加人员伤亡风险。英伟达 GeoNeMo 工具旨在缩短这一处理周期，让相关机构更快获得可用于决策的地理空间信息。 具体来看，GeoNeMo 主要整合了 AI 智能体技能与工具，以及用于加速地理空间和雷达数据处理的 NVIDIA cuGeo、cuRF 等软件库，同时还提供参考设计和模型调优工具，可帮助开发者针对特定地理空间 AI 任务调整基础模型。 目前，亚马逊云科技（AWS）正在探索通过旗下云技术部署 GeoNeM",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/855aeddb-db63-40bd-979d-1a817879dc41.png",
+      "publishedAt": "2026-12-01T10:06:58.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "广汽昊铂埃安 BU11 月销量 41116 辆，连续 9 个月逆势正增长",
+      "link": "https://www.ithome.com/1/035/207.htm",
+      "summary": "IT之家 12 月 1 日消息，广汽昊铂埃安 BU 今日公布 2026 年 11 月销量：41116 辆，同比增长 52.78%。 据昊铂埃安 BU 官博所述，该品牌已实现连续 9 个月逆势正增长，预计 2026 年全年零售 40 万 + 辆汽车。 作为参考，埃安 Ray7 车型上市于上月 12 日，定价 12.38 万元起，上市限时价 11.47 万元起。 IT之家了解到，该车长宽高为 4960×1900×1455mm，轴距 2920mm，风阻系数低至 0.22Cd；座舱配备高通骁龙 8295P 座舱芯片，搭载 15.6 英寸 2.5K 高清中控屏 + 车手互联全覆盖。该车搭载华为 DriveONE 多合一电驱，配合埃安全新热管理系统和 28 合一热管理模块，CLTC 百公里电耗 9.7 度，CLTC 纯电续航超 700km。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/3c89d73c-0a5d-4f99-ad11-e83e284b8642.jpg",
+      "publishedAt": "2026-12-01T10:06:48.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "工信部：2026 年 1—10 月我国软件业务收入 132,352 亿元，同比增长 8.1%",
+      "link": "https://www.ithome.com/1/035/206.htm",
+      "summary": "IT之家 12 月 1 日消息，工信部今日发布《2026 年 1—10 月份软件业运行情况》，2026 年前 10 个月，我国软件和信息技术服务业（以下简称“软件业”）运行态势良好，软件业务收入稳健增长，利润总额增势平稳，软件业务出口保持较快增长。 一、总体运行情况 前 10 个月，我国软件业务收入 132,352 亿元，同比增长 8.1%。软件业利润总额 14,814 亿元，同比增长 0.9%。软件业务出口 585.2 亿美元 （IT之家注：现汇率约合 3,901.88 亿元人民币） ，同比增长 12.4%。 二、分领域运行情况 软件产品收入稳定增长。 前 10 个月，软件产品收入同比增长 4.8%，占全行业收入比重为 20.8%。其中，基础软件产品收入同比增长 7.7%，工业软件产品收入同比增长 7.4%。 信息技术服务收入持续增长。 前 10 个月，信息技术服务收入同比增长 9%，占",
+      "image": null,
+      "publishedAt": "2026-12-01T10:05:16.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "中餐申遗成功！我国人类非物质文化遗产代表作名录项目数量稳居世界第一",
+      "link": "https://www.ithome.com/1/035/204.htm",
+      "summary": "IT之家 12 月 1 日消息，据央视新闻报道，今天，“中餐 —— 中国人关于食物烹饪及享用的知识和实践”， 正式列入联合国教科文组织人类非物质文化遗产代表作名录 。 这是继“春节”申遗成功后，我国再次新增申报成功项目。IT之家了解到，至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册， 总数持续位居世界第一 ！ 公开资料显示， “中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践 。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。 中餐食材选择应时应季，烹饪技法丰富， 荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一 ，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。千百年来，“中餐”为中华民族繁衍生息提供了重要保障，在增进家庭和睦、促",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2a3989fa-b994-472e-84d4-b7b3cceff103.jpg",
+      "publishedAt": "2026-12-01T10:01:39.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Zelda: Breath of the Wild Meets Spider-Man and Big Walk in the Coziest Co-Op Game of 2026",
+      "link": "https://www.polygon.com/hela-of-mice-and-magic-impressions/",
+      "summary": "Hela: of Mice and Magic is a wholesome co-op game that lets up to four players traverse a scenic world as precious mice.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/hela-of-mice-and-magic-wheelbarrow.jpg",
+      "publishedAt": "2026-12-01T10:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "CHERRY XTRFY 鼠标新品 M42V2 PRO 预热：支持 8kHz 回报率 UWB 连接",
+      "link": "https://www.ithome.com/1/035/203.htm",
+      "summary": "IT之家 12 月 1 日消息，CHERRY（樱桃）昨日确认，旗下电竞外设品牌 CHERRY XTRFY 将推出 M42V2 PRO 鼠标。 IT之家注意到，这一型号 支持 8kHz 回报率 UWB（超宽带）连接 ， 拥有可更换的后盖 。 CHERRY XTRFY 在今年 8 月的 gamescom 科隆游戏展上推出了 非 PRO 的 M42V2 鼠标 。那款产品采用兼顾舒适与操作的经典对称式模具设计，搭载 PAW3327 光学传感器，支持有线单模连接，质量 45g。 相信新的 PRO 版本将提供更高的配置 。 相关阅读： 《 樱桃发布全球首款 8K UWB 游戏键盘 CHERRY XTRFY K63W Pro 》",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/fb44cd09-f2d0-4d2f-8086-d5ad64a5cd13.jpg",
+      "publishedAt": "2026-12-01T10:00:09.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "《Hela：鼠鼠奇旅》现已正式发售",
+      "link": "https://www.gcores.com/articles/222950",
+      "summary": "由 Windup Games 开发、Knights Peak Interactive 全球发行、Boltray Games 负责中国市场发行的治愈系冒险游戏《Hela：鼠鼠奇旅》，于 12 月 1 日在 Steam 与 Epic Games Store 正式发售。玩家将化身一只灵巧小巧的小鼠，陪在善良而谨慎的女巫身边，守望她世代照料的土地，在助人与微小善举中发现意义、守护身边的世界。完整剧情支持单人独玩、本地分屏与好友并肩同玩，以及跨平台联机最多四人同行。 一段关于善意与陪伴的奇幻旅程 《Hela：鼠鼠奇旅》的故事从一封求助信开始：信寄到女巫小屋，她的微型鼠鼠魔宠们便穿越森林，赶去帮助需要援手的生灵。而这份旅程真正的底色，是人与世界之间的相互照看——森林、草地、湿地与洞穴构成一片广阔的原野，既能独自探索，也能结伴同行。 女巫会为小鼠备好一只注有魔力的背包。有了它，小鼠能走到更远、爬得更高，",
+      "image": "https://image.gcores.com/122cf14fd0518ee79a15d632e7ef54e6-1265-708.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND",
+      "link": "https://www.ithome.com/1/035/201.htm",
+      "summary": "IT之家 12 月 1 日消息，据韩媒报道，三星电子正开发面向端侧 AI 的下一代存储解决方案 zNAND-O，计划采用拥有 400 层以上堆叠结构的 V10 NAND 闪存。其中 ZDNet 援引业内人士称，此举旨在为 V10 NAND 开辟新的高附加值应用市场。 ▲ 图源：三星 据报道，三星正开发采用 4 层或 8 层 V10 NAND Die 堆叠的 zNAND-O 样品。与传统引线键合技术通过芯片边缘的连接线路传输数据不同，zNAND-O 将使用硅通孔（IT之家注：TSV）技术，在垂直方向上连接各个 Die。这种技术能缩短数据传输路径，提升传输速度与能效。 结合 The Bell 报道，三星计划为 zNAND-O 采用单层单元（SLC）架构，以提高数据可靠性和处理速度。该公司计划 2028 年开始交付样品。 与前几代产品相比，V10 NAND 在性能和能效方面有了显著提升，但由于引",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/50a1d443-f3d2-43dd-b3ca-7e73d48a70fe.png",
+      "publishedAt": "2026-12-01T09:55:19.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片",
+      "link": "https://www.ithome.com/1/035/199.htm",
+      "summary": "IT之家 12 月 1 日消息，爆料者 kopite7kimi 今日透露，英伟达内部已经开始商议讨论下一代“Rubin”系列 GeForce 显卡的发布计划，外界可以对 RTX 60 世代的发布保持乐观。 按照他的说法，下一代 GeForce 显卡可能采用四款“Rubin”核心芯片，分别是旗舰级 GR202、高端 GR203、中端 GR204，以及面向中低端市场的 GR206。 如果参考英伟达以往的产品划分方式，GR202 可能用于 GeForce RTX 6090，GR203 可能用于 RTX 6080 和 RTX 6070 Ti；RTX 6070 则可能使用 GR204，RTX 6060 和 RTX 6050 等入门级产品可能采用 GR206。目前尚不清楚英伟达最终会如何划分各款 GPU 的产品定位。 发布时间方面，目前所有爆料都表明 RTX 60 系列最快 2027 年下半年发布，主",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f34ce292-e89a-4763-ac85-29aa79356fc2.png?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T09:54:27.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "美国出现“现实版《GTA6》”罪案：犯罪嫌疑人劫车后入侵民宅，自称是游戏主角杰森 · 杜瓦",
+      "link": "https://www.ithome.com/1/035/198.htm",
+      "summary": "IT之家 12 月 1 日消息，《GTA 6》发售前后，美国多个地区的警方曾专门在社交媒体上提醒玩家，不要将游戏中的偷车、暴力等行为搬到现实生活中。不过，近日美国华盛顿特区却发生一起连环犯罪案件，一名嫌疑人在闯入民宅后，竟自称是《GTA 6》的主角杰森 · 杜瓦（Jason Duval）。 据美媒 DC News Now 报道，当地时间 11 月 26 日感恩节凌晨，华盛顿特区一名男子连续实施劫车和多起入室盗窃，最终被警方逮捕。更令人意外的是， 该男子闯入民宅后遭屋主质问时，竟声称自己就是《GTA 6》中的主角杰森 · 杜瓦 。 根据该媒体援引的法庭文件，警方最初接获一起劫车报案。一名 Lyft 网约车司机当时正在运送 4 名乘客，途中双方发生争执并演变为肢体冲突。司机将车辆停靠在路边，要求乘客下车，结果反被拖出车外。随后，嫌疑人坐上驾驶座，带着其余乘客驾车逃离现场。 警方调查期间，距离劫",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d868bcc2-de7b-440c-aa96-032285fbf6bc.png",
+      "publishedAt": "2026-12-01T09:51:25.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "【IT之家开箱】机械革命翼龙 15 Air 图赏：“薄肌版”电竞本，颜值依旧在线",
+      "link": "https://www.ithome.com/1/035/196.htm",
+      "summary": "今年 8 月 30 日，继耀世 15 Air 发售一个半月之后，机械革命再次推出了主打轻薄便携和高颜值设计的翼龙 15 Air，IT之家最近拿到了这款机器，接下来就给大家带来它的开箱图赏。 翼龙 15 Air 依旧采用 15.3 英寸的小巧机身，IT之家拿到的是“云杉青”配色，浅绿色的涂装搭配 A 面的简约 MECHREVO Logo，视觉上非常清新。机身表面采用光滑涂层处理，边角整体都做了圆润倒角过渡，握持起来不会有丝毫硌手感。 尺寸和重量上，官方表示机身轻至 1.6kg，薄约 18.75mm，IT之家实测数据要更为轻薄一些，同尺寸便携性出色。 由于新的转轴结构设计，它的屏幕支持 180° 大角度开合，屏幕顶部做了专属凸起设计，照顾单手打开屏幕的同时，也能更好容纳镜头和拾音麦克风组件。镜头防窥拨片也有给到，更好兼顾隐私。 这块 15.3 英寸的雾面防眩光 OLED 电竞屏幕采用 3 面窄",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7bb8deac-a7dd-4649-b23e-ed796d2ad77b.jpg?x-bce-process=image/resize,w_1200,h_801",
+      "publishedAt": "2026-12-01T09:47:11.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "小岛秀夫称其恐怖游戏新作《OD》会让玩家“吓到失禁”，考虑特别版游戏附送尿布",
+      "link": "https://www.ithome.com/1/035/195.htm",
+      "summary": "IT之家 12 月 1 日消息，小岛秀夫在昨日举行的个人广播节目中透露旗下恐怖游戏新作《OD》会“让玩家吓到失禁”，其同时透露自己“正考虑为《OD》游戏特别版附带尿布”。 谈及“如何营造恐怖氛围”时， 小岛秀夫认为人们真正害怕的是未知事物，一旦了解某种存在的真实面目，原本的恐惧感便会逐渐消退 。其以《死亡搁浅》系列和电影《异形》为例，其中《死亡搁浅》初代通过玩家尚不了解的世界观设定，以及肉眼无法看见的存在营造恐怖氛围。但随着玩家逐渐熟悉游戏世界及相关机制，续作《死亡搁浅 2》便很难再次带来初代那种未知的恐惧。 电影《异形》系列也呈现出类似变化。首部作品首次揭示了异形的存在及其外观，而续作《异形 2》则逐渐转向更加注重动作场面的风格。小岛秀夫表示，他在开发《死亡搁浅 2》时也面临类似问题，因为玩家已经熟悉冥滩上的各种威胁，很难再像初代那样感受到未知带来的恐惧。 基于对“未知恐惧”的重视，小岛",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/9/f5fbf804-fb63-4121-9946-224081286214.png",
+      "publishedAt": "2026-12-01T09:46:33.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "机械革命翼龙 15 Air 上手体验：让“轻薄”与“性能”二者兼得",
+      "link": "https://www.ithome.com/1/035/194.htm",
+      "summary": "机械革命今年推出了一款全新的 Air 系列轻薄电竞本，凭借小巧精致的机身、小清新配色以及不妥协的性能表现，巧妙地解决了“轻薄”与“性能”不可兼得的矛盾。 最新搭载 AMD 锐龙 7 H 449 的翼龙 15 Air，有着“薄肌”游戏本的体验。1.6kg 的航空级镁合金机身，薄至 18.75mm，却拥有 170W 性能释放和 15.3 英寸的小巧机身，这样一台“轻薄不妥协”的翼龙 15 Air 体验究竟如何，接下来就跟随IT之家一起来看看吧。 一、外观设计 翼龙 15 Air 延续了 Air 系列一贯小巧精致的简约美学设计，同耀世 15 Air 一样，它也拥有云涧白和云杉青 2 种配色。 IT之家拿到这款“云杉青”放在如今的游戏本中都很有特色。浅绿色的涂装搭配 A 面的简约 MECHREVO 镜面 Logo，机身表面的光滑涂层处理以及边角的圆润过渡，都让它显得很有质感、摸着舒服高级。 尺寸和",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/5e58ff62-e143-4abc-b1d4-62a82564b653.jpg?x-bce-process=image/resize,w_1200,h_801",
+      "publishedAt": "2026-12-01T09:43:44.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "ISHO App 上线华为应用市场：今日宜休王来发文致谢鸿蒙团队，透露有派人现场支持",
+      "link": "https://www.ithome.com/1/035/192.htm",
+      "summary": "IT之家 12 月 1 日消息， 今日宜休旗下应用程序 ISHO 已推出鸿蒙版 ，并在华为应用市场 App Gallery 上架。 IT之家注意到，今日宜休品牌与市场负责人王来发文向鸿蒙团队致谢，并透露团队拉了专门的沟通群， 并派人现场支持 。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天的精力状态，预测全天 24 小时精力波动走势，并通过 AI 的分析能力来定位真正的影响因素。 据IT之家此前报道，今日宜休科技公司创始人王腾曾在微博表示， ISHO 鸿蒙版的适配进度落后，华为开发团队特意拉了小群来支持今日宜休 。当时，该应用程序在鸿蒙平台以卓易通形式提供。 此外王腾表示，今日宜休未来将开放 MCP（模型上下文协议），各家的 AI 都可以调用。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/61425ece-33bb-4f0d-984b-28d6b0f22887.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T09:43:13.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "link": "https://www.qbitai.com/2026/12/514193.html",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "image": null,
+      "publishedAt": "2026-12-01T09:39:13.000Z",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "TGA 2026“玩家之声奖”提名名单公布，国产游戏《影之刃零》《原神》《鸣潮》入选",
+      "link": "https://www.ithome.com/1/035/190.htm",
+      "summary": "IT之家 12 月 1 日消息， TGA 2026“玩家之声奖”的 30 款提名游戏现已公布 ，投票通道也已经同步开启。颁奖活动将于北京时间 12 月 11 日早上 8 点 30 分开始。 “玩家之声奖”是一个由粉丝投票 100% 投票产生的奖，分三轮进行。提名名单中包含国产游戏《影之刃零》《原神》《鸣潮》，以及《GTA6》《极限竞速：地平线 6》等海外大作，还有《无人深空》《星际战甲》等老牌游戏。 IT之家附投票地址如下： https://thegameawards.com/brackets/players-voice-1 相关阅读： 《 TGA 2026 年度游戏入围名单公布：含〈GTA6〉〈影之刃零〉〈塞尔达传说：时之笛〉重制版等 》",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9483eae4-b6d3-42cb-81c0-00f8886b9661.jpg",
+      "publishedAt": "2026-12-01T09:39:04.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "NVIDIA Reportedly Considers Board Changes After Leadership Shake-Up",
+      "link": "https://80.lv/articles/nvidia-reportedly-considers-board-changes-after-leadership-shake-up/",
+      "summary": "The board reportedly wants to address criticism that it lacks real oversight of the company and CEO Jensen Huang, but it has not yet started a formal process.",
+      "image": "https://cdn.80.lv/api/upload/post/42447/images/6b0e95c01377a/cover_800x800.jpg",
+      "publishedAt": "2026-12-01T09:39:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "民众抵制声浪持续，英国政府考虑限制智能眼镜销售",
+      "link": "https://www.ithome.com/1/035/188.htm",
+      "summary": "IT之家 12 月 1 日消息，据科技媒体 9To5Mac 昨天报道，英国政府正考虑是否限制智能眼镜销售。越来越多民众担心，这类设备可能会让有心之人在不知情的情况下拍摄自己。 Meta Ray-Ban 是首批引发广泛关注的智能眼镜产品之一，它集成了 AI 功能、音频通知，以及免提拍照和 POV 视频录制功能。后来一些厌女男性利用这类眼镜在街头偷拍女性，引发广泛争议。一些人开始在网络上，给这类智能眼镜起“变态眼镜”（IT之家注：Perv Glasses）绰号。 英国自由民主党呼吁政府趁现在限制智能眼镜销售，并认为这类设备对民众隐私权及妇女、儿童的人身安全造成威胁。 该党认为 ， 只有盲人或视力障碍人士才能购买配备摄像头的智能眼镜 。 英国平等事务大臣 Satvir Kaur 对此回应称， 政府正研究智能眼镜使用限制方案 ，包括在医疗和教育场所实施限制，以及对特定群体限制销售。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/05bd6914-1910-4ddd-92ff-fbabc97df35c.jpg",
+      "publishedAt": "2026-12-01T09:37:37.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "TrendForce 数据：DRAM 产业 2026Q3 营收环比 +24.5%，超 1926 亿美元",
+      "link": "https://www.ithome.com/1/035/187.htm",
+      "summary": "IT之家 12 月 1 日消息，TrendForce（集邦）今日指出， DRAM 内存产业整体营业收入规模在 2026 年第 3 季度达到 1,926.13 亿美元 （IT之家注：现汇率约合 1.28 万亿元人民币） ，同比增长 24.5%。 DRAM 产业在 Q3 的整体增长主要受到一般型内存产品合约价格上涨的推动，而这其中的关键因素是北美云服务供应商 (CSP) 在长期协议 (LTA) 商谈后普遍积极追加 RDIMM 订单。 头部 \"3+1\" 四大厂商中，SK 海力士得益于对 CSP 出货价格的大增，季度 DRAM 营收环比 +43.4%，市占提升至 28.7%；规模相对较小的南亚科技、华邦电子该领域营收则分别实现 59.9% 和 48.9% 增长。 ▲ 图源：TrendForce 对于 2026 年第 4 季度，机构认为在 DRAM 出货量持续增长、近半数采购量受制于 LTA 的价格",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2dba256f-9175-4e16-91d5-1a45a9086fbb.png",
+      "publishedAt": "2026-12-01T09:36:33.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "逐际动力创始人张巍：具身智能不可能由少数企业通吃，规模化至少要等到 2028 年",
+      "link": "https://www.ithome.com/1/035/186.htm",
+      "summary": "IT之家 12 月 1 日消息，11 月 30 日，在首届 AI 开放日上，逐际动力创始人张巍提出一个反共识判断：当前具身智能产业的瓶颈更多在技能，而不在智能。他认为具身智能不可能由少数企业通吃，规模化至少要等到 2028 年之后。 张巍将机器人大脑分为智能和技能两个层面。他表示，大模型已让机器人能听懂指令、进行思考并自主行动，但能做的事情还少，技能仍是落地关键。逐际动力为此提出智能体操作系统 COSA，分 System 2 负责思考、System 1 负责技能、System 0 负责底层控制三层。 张巍对物理 AGI 给出定义：AI 能够完成人类生活中 80% 的劳动任务，且完成水平超过 80% 的人类。他认为物理世界场景更加复杂多样，并非所有劳动都应由机器替代，因此目标设为 80% 而非 90%。 张巍将具身智能产业划分为三个阶段：技术方案的原始探索期；面向具体场景的 POC 和 PM",
+      "image": null,
+      "publishedAt": "2026-12-01T09:35:46.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "谷歌 Antigravity 为所有用户重置 Gemini 额度，允许从其他智能体框架调用 AGY",
+      "link": "https://www.ithome.com/1/035/177.htm",
+      "summary": "IT之家 12 月 1 日消息，谷歌 Antigravity 负责人 Varun Mohan 今日在 X 平台上宣布，Antigravity（简称 AGY）已为所有用户重置 Gemini 模型额度。 与此同时，Gemini 3.8 Flash 和 Argon 等模型将退出 Antigravity。Mohan 表示，此举旨在简化模型选择器中的选项，并将更多算力集中到用户使用较多的模型 Neon 上。 除模型调整外，Mohan 还宣布更新 Antigravity 服务条款。他表示，团队注意到此前的条款引发了一些用户困惑，因此对允许和禁止的使用方式作出更明确的说明，其中包括允许开发者从其他智能体框架中调用 AGY harness。 根据谷歌更新后的 Antigravity 服务条款及官方 FAQ，开发者可以通过受支持的接口调用未经修改的 Antigravity harness，例如将其作为工具或",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/fccd397e-d15e-43c4-9ba3-32cc4aa2ee64.png?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T09:30:57.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "24.98 万元起，2027 款斯巴鲁 FORESTER 森林人 SUV 车型上市",
+      "link": "https://www.ithome.com/1/035/176.htm",
+      "summary": "IT之家 12 月 1 日消息，斯巴鲁宣布旗下 2027 款 FORESTER 森林人车型正式上市，新车提供 2.5i AWD 尊贵版 EyeSight 与 2.5i AWD 旗舰版 EyeSight 两种版本，售价 24.98-26.58 万元。 2027 款车型新增流光铜车色，整体延续“果敢（BOLDER）”设计理念，前脸带有高位轴线，车身带有外扩式翼子板。 内饰方面，新车采用了中控区域梯形剖面仪表板、11.6 英寸多功能触控显示屏，保留空调等实体按键。中控屏下方配有手机无线充电功能（旗舰版配备），支持苹果 CarPlay、百度 CarLife 及 WeLink 互联。 动力方面，系列车型搭载 2.5L 直喷水平对置发动机，匹配 Lineartronic 无级变速器，最大扭矩 252N·m，最大功率 122kW。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dcdbb408-bec2-4e93-9b11-9c846e43c161.png",
+      "publishedAt": "2026-12-01T09:28:50.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "link": "https://www.qbitai.com/2026/12/514133.html",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "image": null,
+      "publishedAt": "2026-12-01T09:25:58.000Z",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "支持 AVS 快充协议 + 秒识 iPhone 机型：七彩虹 100W 充电套装 129 → 89 元上市",
+      "link": "https://www.ithome.com/1/035/174.htm",
+      "summary": "七彩虹 S103 灵印 2C+1A 三口充电器现已上市，支持 100W 快充 + 苹果 AVS 协议，整机一体灌封，官方定价 129 元。 今日官方上新可享： 折后实付 99 元 晒单返 10 元折 89 元 赠 240W 快充数据线 点击下方卡片领券后 → 点击 宝贝右上角“ … ” → 点击弹出页面 右下角“ 淘金币 ” 下单即可： 天猫 七彩虹 灵印 S103 充电器 支持 AVS 快充协议 券后 99 元 领 15 元券 88VIP 还可凑单使用 200-25 元消费券，充电套装实付 85 元左右，晒单返现后低至 75 元： 天猫 七彩虹 灵印 S103 充电器 支持 AVS 快充协议 淘金币加车 1 件 领 15 元券 天猫 凑单品 下单后可立即退款 加购物车 1 件 直达链接 如果凑单后价格不会，大概率是系统又发放了其他优惠。 可把充电器加购物车后，点击购物车右下角结算上方 “",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d8756522-c5e3-4b0f-b5f2-cf89b2b1b921.png",
+      "publishedAt": "2026-12-01T09:24:23.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "华为智选车产品总监彭磊：享界 11 月交付量创新高，全品牌均价突破 45 万元",
+      "link": "https://www.ithome.com/1/035/173.htm",
+      "summary": "IT之家 12 月 1 日消息，鸿蒙智行享界 G9 今日官宣 11 月的 ToC 交付数据达到了 6084 辆，超过了月初制定的交付 5000 辆目标，成交均价超过 50 万元。 华为智选车产品总监（享界系列）彭磊还透露了一组数据，凭借享界 G9 和享界 V8 两款车型的上市，享界品牌在 11 月份的交付量来到新高， 同时全品牌均价突破了 45 万元 。 参考IT之家今日早些时候报道，北汽集团今日宣布，北汽自主品牌乘用车 11 月销售近 8 万辆创历史新高，同比增长 45.7%。其中，北汽自主品牌乘用车 11 月海外出口 1 万辆，同比增长 59.6%。 北汽新能源 11 月销量超 4.6 万辆，同比增长 44.9%。其中，极狐汽车 11 月销量 38504 辆，同比增长 51.63%； 北京越野 11 月销量超 3.3 万辆，同比增长 46.9%。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/66fc12a4-9957-4cd0-93a0-1146b8a47db0.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T09:22:00.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "联想推出来酷挂耳式 AI 耳机 FlowOpen：通过 QQ 音乐臻品音质认证、40 小时续航，599 元",
+      "link": "https://www.ithome.com/1/035/172.htm",
+      "summary": "IT之家 12 月 1 日消息，联想现已在京东上架来酷挂耳式 AI 耳机 FlowOpen，该产品将于 12 月 8 日发售， 定价为 599 元 。 京东 联想来酷 FlowOpen 耳挂式 AI 耳机 599 元 直达链接 该耳机采用开放式挂耳结构，配有亲肤液态硅胶耳挂、左右耳通用的可拆卸磁吸唛杆与 60° 可调转轴，单耳重约 12g。 该耳机搭载 11×18mm 跑道型开放式动圈，支持 SBC 与 AAC 音频解码，并通过 QQ 音乐臻品音质认证，同时内置 2×2 麦克风阵列，ENC 降噪深度可达 90dB。内置 AI 支持智能语音助手、会议录音一键转写及自动生成纪要摘要，耳机单耳续航约 8.5 小时，在搭配充电盒的情况下续航约 40 小时。 IT之家附产品参数：",
+      "image": "https://img14.360buyimg.com/pop/jfs/t1/596208/12/2850/118381/6b0d5101F3f9882b7/00833203204c0769.jpg",
+      "publishedAt": "2026-12-01T09:21:34.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "佰维存储：力争 2027 年度 AI 新兴端侧存储业务营业收入不低于 100 亿元",
+      "link": "https://www.ithome.com/1/035/171.htm",
+      "summary": "IT之家 12 月 1 日消息，据财联社今天报道，佰维存储发布投资者关系活动记录表公告，称公司将持续加强技术创新和市场拓展，提升高附加值产品收入贡献， 力争 2027 年度 AI 新兴端侧存储业务营业收入不低于 100 亿元 。 佰维存储表示，公司的存货策略基于未来销售预期和存储资源供应情况动态调整。公司签订的长协合同有助于增强公司中长期存储晶圆供应的稳定性，降低存储晶圆价格波动对成本的影响。 IT之家注：佰维存储是一家成立于 2010 年的半导体存储研发封测一体化企业，也是科创 50 成分股，业务涵盖嵌入式存储、PC 存储、工车规存储、企业级存储、移动存储及先进封测等。",
+      "image": null,
+      "publishedAt": "2026-12-01T09:18:44.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "《我的世界：地下城 2》首个大型扩展《轰鸣虫觉醒》发售，Steam 国区 50 元",
+      "link": "https://www.ithome.com/1/035/170.htm",
+      "summary": "IT之家 12 月 1 日消息，Mojang Studios 与 Double Eleven 联合开发、Xbox Game Studios 发行的《我的世界：地下城 2》首个大型付费扩展《轰鸣虫觉醒》（The Humblers Awaken）已于 12 月 1 日正式发售。 以 Steam 国区为例，该 DLC 售价为 ¥50，支持简体中文界面、字幕及完全音频，需要拥有基础游戏《我的世界：地下城 2》方可运行。IT之家附游戏商品页（ https://store.steampowered.com/app/4912950/Minecraft_Dungeons_II_%E8%BD%B0%E9%B8%A3%E8%99%AB%E8%A7%89%E9%86%92/ ）。 据官方介绍，此次扩展延续了《我的世界：地下城 2》的主线剧情。汐浮界再度陷入危机 —— 古老的威胁「轰鸣虫」沉睡多年后开始苏醒，若放",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/62a337e1-4e65-4810-b1d0-29e8047d1e6f.jpg",
+      "publishedAt": "2026-12-01T09:15:05.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "消息称七彩虹、同德、栢能也将推出英伟达 RTX Spark 迷你主机",
+      "link": "https://www.ithome.com/1/035/169.htm",
+      "summary": "IT之家 12 月 1 日消息，渠道消息源 @博板堂 今日爆料称，NVIDIA（英伟达）传统显卡 AIC 合作伙伴中 七彩虹、同德、栢能也将推出 RTX Spark 迷你主机 。 首批上市 RTX Spark 迷你主机系统由 华硕 、戴尔、 微星 以及 机械革命 供应。而根据 NVIDIA 的说法， 宏碁 、 技嘉 、 惠普 、 微软 等后续也将推出此类产品。 消息源表示， 技嘉、七彩虹、同德、栢能的产品有可能于 2026 年底 ~ 2027 年 1 月 到货 。 参考 https://mp.weixin.qq.com/s/PufbnbFnzp4xO8C3tkKkmQ",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/310edaa1-bc6d-447f-8dde-0535b0e9f22d.jpg",
+      "publishedAt": "2026-12-01T09:14:30.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "曜越推出启航者 F4 机箱：兼容 280mm 水冷、独立电源仓结构，139 元",
+      "link": "https://www.ithome.com/1/035/167.htm",
+      "summary": "IT之家 12 月 1 日消息，曜越（Thermaltake）现已在京东上架启航者 F4 机箱，定价 139 元。 京东 曜越启航者 F4 机箱 139 元 直达链接 该机箱尺寸为 365x216x405mm，顶部配置磁吸式防尘网。I/O 方面同样位于顶部，提供 2 个 USB-A 2.0、1 个 USB-A 3.0 接口、一对 3.5mm 音频接口。 该机箱支持 M-ATX 和 Mini-ITX 主板，配备 4 个 PCI 插槽，采用独立电源仓结构。机箱内部支持限高 175mm 的 CPU 散热器、限长 330mm 的显卡，以及限长 170mm 的标准 ATX 电源。 该机箱内部提供 2 个 2.5 英寸与 2 个 3.5 英寸硬盘位，可按需组合。机箱前板和顶板均支持 2 个 120mm 或 140mm 风扇，后板支持 1 个 120mm 风扇。其中前板兼容 240mm 或 280mm ",
+      "image": "https://img14.360buyimg.com/pop/jfs/t1/595783/8/2935/232427/6b0d299fF99f6905f/00833e83e8ae75a5.jpg",
+      "publishedAt": "2026-12-01T09:13:17.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "《纪念碑谷 3》《彩虹岛：经典》等 7 款进口网络游戏获批",
+      "link": "https://www.ithome.com/1/035/166.htm",
+      "summary": "IT之家 12 月 1 日消息，国家新闻出版署昨日公布了 2026 年进口网络游戏审批信息，11 月共有 7 款进口网络游戏获批。 此次获批的游戏包括《彩虹岛：经典》《超能矿工》《纪念碑谷 3》《坎哩坎哩农场》《灵游记》《三国群英传：觉醒》和《执政官之魂》。 序号 名称 申报类别 出版单位 运营单位 批复文号 出版物号 批准时间 1 彩虹岛：经典 移动、客户端 上海数龙科技有限公司 上海数龙科技有限公司 国新出审〔2026〕3001 号 ISBN 978-7-498-18180-0 2026 年 11 月 30 日 2 超能矿工 移动、客户端 江苏凤凰电子音像出版社有限公司 北京游道易网络文化有限公司 国新出审〔2026〕3002 号 ISBN 978-7-498-18181-7 2026 年 11 月 30 日 3 纪念碑谷 3 移动、客户端 江苏凤凰数字传媒有限公司 成都牧雅辰科技有限",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9537bd91-99e2-41d5-af3a-f7d84c3ab1b2.jpg",
+      "publishedAt": "2026-12-01T09:10:15.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "苹果 Apple Music 公布 2026 年度中国大陆最热歌曲，周杰伦《晴天》《搁浅》《七里香》霸榜前三",
+      "link": "https://www.ithome.com/1/035/165.htm",
+      "summary": "IT之家 12 月 1 日消息，苹果 Apple Music 公布了 2026 年度中国大陆最热歌曲（年度百大热门歌曲根据 2026 年 1 月 1 日至 11 月 11 日的播放数据统计生成）， 超过八成来自华语流行音乐的“黄金时代” 。周杰伦、孙燕姿、陈奕迅、林俊杰等音乐人的作品，再度成为乐迷心中的热门之选。 其中， 周杰伦《晴天》《搁浅》《七里香》霸榜前三 。IT之家附完整榜单如下： IT之家注意到，在过去几年的 Apple Music 中国大陆年度最热榜单中，周杰伦的歌曲也是在榜单刷屏。值得一提的是，2023 年，在苹果 Apple Music 中国大陆年度最热歌曲 TOP 100 中，周杰伦直接包揽前十五。 其中，前十名分别为《七里香》《晴天》《爱在西元前》《夜曲》《一路向北》《明明就》《花海》《稻香》《等你下课》《半岛铁盒》。至于 11-20 名，除了林俊杰的《交换余生》位居第",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c0c3cf74-c93b-4679-8ac5-518d72e2b1f4.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T09:09:28.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "后 AI 时代，创造力即生产力",
+      "link": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "image": null,
+      "publishedAt": "2026-12-01T09:08:54.000Z",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "MindsEye Developer Reportedly Sues YouTuber for $200M",
+      "link": "https://80.lv/articles/mindseye-developer-reportedly-sues-youtuber-for-usd200m/",
+      "summary": "The content creator denies all the allegations and says he could lose his home even if he wins the case.",
+      "image": "https://cdn.80.lv/api/upload/post/42444/images/6b0e8e2a2367f/cover_800x800.jpg",
+      "publishedAt": "2026-12-01T09:06:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "摩尔线程张建中：预计年内推出基于“花港”架构的全功能 GPU 产品",
+      "link": "https://www.ithome.com/1/035/164.htm",
+      "summary": "IT之家 12 月 1 日消息，据《科创板日报》报道，摩尔线程董事长、总经理张建中今日在业绩会上表示， 预计年内推出基于“花港”架构的全功能 GPU 产品 ，公司坚定看好中国本土半导体产业链的发展前景，从 2023 年就已开始布局供应链国产化。 据IT之家此前报道 ，摩尔线程在去年的 MUSA 开发者大会发布全新“花港”架构，主打高性能图形渲染场景，得益于花港架构的新一代指令集，算力密度提升 50%，能效提升 10 倍，内置第一代 AI 生成式渲染架构（AGR）、第二代光追硬件加速引擎，完美支持 DirectX 12 Ultimate。 值得注意的是，花港架构还配备全新设计的光线追踪硬件加速引擎，支持硬件加速光线全场景遍历求交，相比最早的春晓架构性能提升 50 倍。",
+      "image": "https://img.ithome.com/newsuploadfiles/2025/12/06df0bb4-378b-44d8-bcc8-79484f20ef92.jpg",
+      "publishedAt": "2026-12-01T09:04:45.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "A Woman Asked World of Warcraft Players to Kill Her Husband's Character So He Goes To Bed Earlier",
+      "link": "https://80.lv/articles/a-woman-asked-world-of-warcraft-players-to-kill-her-husband-s-character-so-he-goes-to-bed-earlier/",
+      "summary": "For 3 nights in a row, she couldn't sleep because he stayed up until 4 a.m. playing.",
+      "image": "https://cdn.80.lv/api/upload/post/42446/images/6b0e8d1ca9847/cover_800x800.jpg",
+      "publishedAt": "2026-12-01T09:02:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "低过连续包年：QQ 音乐豪华绿钻 144 元 / 年、12 元 / 月官方再返场",
+      "link": "https://www.ithome.com/1/035/161.htm",
+      "summary": "QQ 音乐豪华绿钻会员年卡官方售价为 240 元，日常连续包年大促价 158 元（第二年自动续费价 180 元）。 今日下单到手仅需 144 元，折合 12 元 / 月： 天猫 QQ 音乐 豪华绿钻年卡 折合 12 元 / 月 折后 144 元 直达链接 充值需填写 QQ 号或提前绑定 QQ 音乐账号的手机号，不支持直接填写微信号和第三方账号充值。 * 微信与 QQ 为不同登录端口，权益不互通。 ** 充值仅支持填写 QQ 号及 QQ 音乐 App 内绑定的手机号。 会员权益如下： 天猫 QQ 音乐 豪华绿钻年卡 折合 12 元 / 月 折后 144 元 直达链接",
+      "image": "https://img.alicdn.com/i1/3338883616/O1CN01TXkzTd1caAz1duNWb_!!3338883616.jpg",
+      "publishedAt": "2026-12-01T09:00:53.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "61 Years Later, the Best ‘A Charlie Brown Christmas’ Quote Isn’t Spoken By Charlie Brown",
+      "link": "https://www.polygon.com/the-best-quote-from-a-charlie-brown-christmas/",
+      "summary": "“Fear not, for behold, I bring unto you good tidings of great joy”",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23123862/charlie_brown_christmas_dance.jpg",
+      "publishedAt": "2026-12-01T09:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "游戏编辑的专业性从何而来？录音笔VOL.837",
+      "link": "https://www.gcores.com/radios/222961",
+      "summary": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+      "image": "https://image.gcores.com/a902fb6fc16e733ba97a2189b36284d5-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T09:00:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "鸿蒙智行问界新 M7 旗舰 SUV 官宣“12 月 15 日见”",
+      "link": "https://www.ithome.com/1/035/148.htm",
+      "summary": "IT之家 12 月 1 日消息，鸿蒙智行问界汽车官方今日宣布， 问界新 M7 旗舰 SUV“12 月 15 日见” 。 鸿蒙智行问界汽车昨日公开了新 M7 的设计细节。新车拥有全新迎宾电动踏板、HUAWEI Sound 音响系统等，并延续了家族鲲鹏展翼设计。据IT之家此前报道，该车已于 11 月 23 日官宣登场，带来了「翡冷翠」和「暖阳金」两款新配色， 并升级了面向 L3 的全域冗余架构、华为乾崑智驾 ADS 5 。 内饰方面，问界新 M7 内饰布局延续前代方案，采用环抱式座舱对称美学设计，左右空调出风口调整，前排换用了更大的副驾屏，座椅疑似和新 M8 同款，同时门边也绣上“江山图”。 工信部今年 10 月发布的第 412 批《道路机动车辆生产企业及产品公告》新产品公示， 鸿蒙智行问界新款 M7 完成申报 。申报信息显示，新车提供纯电 + 增程可选，拥有五 / 六座两种布局方案。 纯电版",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/355e394d-57ac-4d3d-8a30-d558cb29d0e2.jpg",
+      "publishedAt": "2026-12-01T08:55:05.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "泰坦军团公布 UG27QM 显示器：27\" QHD 345Hz，HDR1000",
+      "link": "https://www.ithome.com/1/035/141.htm",
+      "summary": "IT之家 12 月 1 日消息，泰坦军团 (Titan Army) 上月 26 日公布了 UG27QM 显示器。这一型号采用 27\" Fast IPS 面板， 结合 QD 与 1152 分区 Mini LED 技术 ，分辨率 2560×1440、刷新率 345Hz，HDR 峰值亮度 1000nits。 UG27QM 拥有 500nits SDR 亮度，静态对比度 1300:1；响应时间低至 0.5ms；色深 8bit + FRC，色域 99% sRGB / 99% DCI-P3 / 99% Adobe RGB ，色偏（平均值）ΔE＜1；支持 VRR 可变刷新率。 得益于直下式背光阵列和逐行扫描控光算法，该显示器支持 DyDs 2.0 技术， 在提升动态清晰的同时降低亮度衰减和频闪可见度 ，减轻对眼部的视觉影响。 此外，其提供 2 个 HDMI 2.1、1 个 DisplayPort 1.4",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/278b9824-ed98-42f8-a172-f4509b60d711.jpg",
+      "publishedAt": "2026-12-01T08:53:21.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "赛力斯集团 11 月销量 27017 辆，同比下降 53.51%",
+      "link": "https://www.ithome.com/1/035/131.htm",
+      "summary": "IT之家 12 月 1 日消息，赛力斯集团今日发布 2026 年 11 月份产销快报，2026 年 11 月合计产量 28597 辆，同比下降 51.43%；本年累计产量 335820 辆，同比下降 27.05%。 赛力斯集团 2026 年 11 月合计销量 27017 辆，同比下降 53.51% ；本年累计销量 337215 辆，同比下降 25.58%。 其中，11 月新能源汽车产量 24784 辆，同比下降 55.00%； 销量 24093 辆，同比下降 56.36% 。 鸿蒙智行问界新 M8 旗舰 SUV 于 11 月 13 日正式上市 ，采用面向 L3 级自动驾驶架构设计，搭载华为乾崑智驾 ADS 5、新一代全向立体融合感知系统，定价 37.98 万元起。 综合IT之家此前报道，在问界新 M8 发布会上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东宣布， 华为与赛",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d4e2fd6a-53f2-4c6d-88d7-b451070ff990.png",
+      "publishedAt": "2026-12-01T08:50:16.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "联想小新 14 元气版预热：灰橙黄绿青蓝紫 7 色可选",
+      "link": "https://www.ithome.com/1/035/126.htm",
+      "summary": "IT之家 12 月 1 日消息，联想官方宣布小新 14/15 元气版即将登场，但具体发布时间仍未确认。 根据官方预热海报，联想小新 14 元气版将提供足足 7 种颜色可选，包括： 元气灰 心动橙 锦鲤黄 松弛绿 放空青 平静蓝 美梦紫 联想在今年 9 月在 IFA 2026 上发布了两款色彩缤纷的新硬件，分别是 7 色可选的 IdeaPad Vibe 笔记本电脑、6 色可选的 IdeaCentre AIO i (11) 一体机。 其中，IdeaPad Vibe 就提供了 14 英寸和 15 英寸两款型号可选，重量分别为 1.3kg、1.5kg 起。 IdeaPad Vibe 搭载高通骁龙 X 或 AMD 锐龙处理器，标配 50Whr 电池（AMD 版可选 65Whr 电池），可选 OLED 屏幕，预留第二 M.2 SSD 盘位，提供 microSD 读卡器。用户可选全金属机身或金属 + 塑",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/13444e18-77f8-4a25-9427-6f0f7f6e04e8.jpg",
+      "publishedAt": "2026-12-01T08:49:17.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "华为 Pura X Max 阔折叠手机全球版发布会定档 12 月 10 日",
+      "link": "https://www.ithome.com/1/035/121.htm",
+      "summary": "IT之家 12 月 1 日消息，华为官方昨天在 X 平台公布，公司将于 12 月 10 日在土耳其伊斯坦布尔举办发布会，主题为「Widen the Wow」。从这些暗示我们可以预计， Pura X Max 阔折叠手机的全球版将在此次活动发布 。 IT之家了解到，华为 Pura X Max 阔折叠手机发布于今年 4 月，全系搭载麒麟 9030 Pro 旗舰处理器，定价 10999 元起。 华为 Pura X Max 横向阔折叠手机内外屏均采用了≈√2:1 的类纸比例设计，外屏尺寸为 5.4 英寸，内屏尺寸 7.7 英寸。该机后置 5000 万像素超光变主摄、5000 万像素超大光圈潜望式长焦、第二代红枫原色摄像头和 1250 万像素超广角摄像头。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c9891f98-64c7-478b-a81f-1682f6c00d22.png",
+      "publishedAt": "2026-12-01T08:48:19.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "微星“MAG 275QE24”27 英寸显示器发售：2K 240Hz，999 元",
+      "link": "https://www.ithome.com/1/035/118.htm",
+      "summary": "IT之家 12 月 1 日消息，微星旗下“MAG 275QE24”27 英寸显示器现已在京东发售，该机主打 2K 240Hz，定价为 999 元。 京东 微星 MAG 275QE24 显示器 999 元 直达链接 该机配备一块 2560x1440 分辨率 240Hz Fast IPS 面板，显示器亮度 400 尼特，GtG 响应速度 0.5ms，静态对比度 1000:1。显示器支架支持俯仰，显示器本体支持 VESA 100x100mm 壁挂，提供 HDMI、DP 和 3.5mm 音频接口。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b33b5944-b9b2-4da4-af1f-8facfb2c1293.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T08:46:08.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "华为余承东、胖东来创始人于东来合照曝光，二人相邻而坐聚餐",
+      "link": "https://www.ithome.com/1/035/116.htm",
+      "summary": "IT之家 12 月 1 日消息，近日有网友晒出胖东来创始人于东来与华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在餐桌旁的同框照片。 根据网友分享的图片显示，两人着装休闲，同桌吃饭交流，还一起合影。 与此同时，还有网友拍到于东来在深圳一家华为门店体验新品。于东来在门店体验了 Mate X8 折叠屏手机、Mate 90 Air、华为智能手表等产品。 IT之家查询发现，根据于东来在社交媒体上发布的信息，他近期确实身在深圳。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0d13705c-a48f-44d1-8e14-0b0bdfd8e61d.png",
+      "publishedAt": "2026-12-01T08:44:21.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "消息称日本拟修订《道路交通法》：智驾系统开发方也需承担车辆召回责任",
+      "link": "https://www.ithome.com/1/035/102.htm",
+      "summary": "IT之家 12 月 1 日消息，《日经亚洲》当地时间今日报道称，日本国土交通省计划于 2027 年 1 月召开的下届国会上提交《道路交通法》修正案。 根据这份拟议的修正案，在现有的汽车整车制造商外， 智驾系统开发方也需要承担车辆召回责任 ，迅速响应并修复软件和其它问题。 部分支持智能驾驶的汽车采用整车硬件和智驾系统由两家不同企业开发的模式。在这种情况下，如果智驾系统出现问题，整车制造商可能无法快速确认问题的确切原因并进行改进。 报道指出， 这一修订预计主要针对 L4 自动驾驶车辆 。日本目标到 2030 财年将商业运营的自动驾驶车辆扩大到 1 万辆，Waymo 计划 2027 年在日本东京推出 L4 Robotaxi 商业服务。在此之前需要进行相应的法规布局。 日本政府还计划修改日本运输安全委员会的管理规则，允许其调查涉及自动驾驶车辆的事故。 参考 https://asia.nikkei.",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/9/6c1b9767-5011-4fda-8296-4fbbe51608ae.jpg",
+      "publishedAt": "2026-12-01T08:39:29.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "吉利汽车 11 月总销量 312237 部同比增长 1%：纯电车型增长 54%，出口增长 155%",
+      "link": "https://www.ithome.com/1/035/094.htm",
+      "summary": "IT之家 12 月 1 日消息，吉利汽车控股有限公司今日发布未经审核销量公告，2026 年 11 月汽车总销量为 312237 部，较 2025 年同期增长约 1%。 分品牌看，吉利品牌 11 月销量 257385 部，同比增长 4%；其中银河品牌 163386 部，同比增长 23%。领克品牌 11 月销量 21973 部，同比下降 37%；极氪品牌 32879 部，同比增长 14%。 2026 年 1—11 月，吉利汽车累计销量 2857901 部，同比增长 3%。其中吉利品牌累计 2264087 部，同比下降 1%；银河累计 1193955 部，同比增长 5%；领克累计 240048 部，同比下降 24%；极氪累计 353766 部，同比增长 82%。 新能源车型方面，纯电动汽车 11 月销量 158090 部，同比增长 54%，累计 1111473 部，同比增长 12%；插电式混合动",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/28415d91-dd95-49ff-9aec-e6ebd4a5db2f.png",
+      "publishedAt": "2026-12-01T08:35:04.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "博主仅用 9 天完美打通《GTA6》，成为全球首位解锁 XBOX 版游戏全成就玩家",
+      "link": "https://www.ithome.com/1/035/093.htm",
+      "summary": "IT之家 12 月 1 日消息，综合外媒 Eurogamer 报道，《GTA 6》于 11 月 19 日正式登陆 PlayStation 5 和 XBOX Series X｜S 平台。 仅仅 9 天后，博主 Dishy 便宣布完美通关游戏，成功解锁了游戏中的全部 55 项成就，成为全球首位获得《GTA 6》XBOX 平台 Mythic 成就的玩家 （注：Mythic 成就定位类似于 PlayStation 平台的白金奖杯，解锁游戏全成就后弹出）。 截至目前，PS5 平台似乎还没有玩家获得对应的白金奖杯。值得注意的是，此前有报道称，《GTA 6》大部分销量来自 PS5 平台。索尼也曾公布，该作仅在 PlayStation 平台就吸引了超过 3900 万名玩家，并打破了该平台的多项历史纪录。 对于正在冲击白金奖杯或 Mythic 成就的玩家，目前各路媒体评测者已发布不少《GTA 6》攻略，涵盖",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7c2e79c2-8b6f-46de-bac8-f2e700902fe2.png",
+      "publishedAt": "2026-12-01T08:35:04.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Netflix 推出 Glownet 模型：可将 8-bit SDR 素材转换至 16-bit HDR",
+      "link": "https://www.ithome.com/1/035/083.htm",
+      "summary": "IT之家 12 月 1 日消息，Netflix 现已推出 Glownet 模型，可将压缩的 SDR 素材处理成适合专业影视制作的 HDR 内容。官方表示， 该模型可将 8-bit 色深的素材提升至 16-bit ，扩大动态范围和色域， 并将画面分辨率提升至 4K 。 据介绍，Glownet 与传统的生成式 AI 有所不同，它可以生成对应具体场景的元数据，反映现实世界的光线和色彩。该模型采用 ACES2065-1 格式，因此处理后的素材可以直接融入视觉特效、色彩校正的 ACES 工作流。 IT之家注意到，该模型具备三个模块：Structure Engine 负责消除画面伪影，提升分辨率和色彩位深，它还可以保留创作者有意设置的景深，确保还原创作意图。Scene Engine 会根据整幅画面，估算场景中的亮度和色彩。Color Engine 负责扩大画面的动态范围和色域。 Netflix 正在少",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/8646fe07-c5c1-4e6b-ae42-10e281821070.jpg",
+      "publishedAt": "2026-12-01T08:30:59.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "小鹏集团法务部：“鹏哥说小鹏”等账号长期刻意制造、放大公司负面信息，已被平台依法依约予以禁言处置",
+      "link": "https://www.ithome.com/1/035/082.htm",
+      "summary": "IT之家 12 月 1 日消息，小鹏集团法务部刚刚发文，称视频号“鹏哥说小鹏”等账号长期针对公司刻意制造、放大负面信息，蹭炒涉企热点事件，贬损企业产品服务质量， 目前已被平台依法依约予以禁言处置 。 小鹏集团法务部表示， 将依法对相应账号运营主体进行追责 ，维护自身合法权益。 近年来，国内多家新能源车企均加大了对网络不实信息的法律维权力度。2025 年 9 月，广州互联网法院曾就小鹏汽车与北京满格电科技有限公司之间的网络侵权责任纠纷案作出判决， 认定被告存在侵犯小鹏汽车名誉权的行为 ，判令其立即删除全部侵权内容并公开致歉。 据IT之家此前报道，2025 年 2 月，小鹏汽车法务部还公布了广州互联网法院对张笑天网络侵权责任纠纷一案的判决结果，认定被告发布不实视频、捏造诋毁言论构成名誉权侵权。小鹏集团法务部 6 月 30 日发布声明， 通报了两起名誉权侵权案件的判决结果 。 11 月 30 日",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/13b67574-7ea7-4422-b7f5-a5d8e4565d38.png",
+      "publishedAt": "2026-12-01T08:30:03.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "image": null,
+      "publishedAt": "2026-12-01T08:30:00.000Z",
       "sourceId": "techcrunch-ai",
       "sourceName": "TechCrunch AI",
       "category": "ai",
       "categoryLabel": "AI"
     },
     {
-      "title": "The Best GTA 6 Easter Eggs We’ve Seen So Far",
-      "link": "https://www.polygon.com/gta-6-easter-eggs/",
-      "summary": "Grand Theft Auto 6 features tons of celebrity cameos, pop-culture references, and nods to past Rockstar games. Here are a few of our faves.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/gta6jason.JPG",
-      "publishedAt": "2026-11-30T20:54:41.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Phantom Blade Zero Developer Officially Confirms DLC Is on the Way",
-      "link": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
-      "summary": "Phantom Blade Zero developer S-Game is working on more content for the wuxia action game as it's launch is just the beginning.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/phantombladezero_review_pose_11.jpg",
-      "publishedAt": "2026-11-30T20:28:59.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
-      "link": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
-      "summary": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg",
-      "publishedAt": "2026-11-30T20:14:23.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "image": null,
-      "publishedAt": "2026-11-30T20:09:28.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
+      "title": "上汽集团 11 月整车销量 439097 辆，同比下降 4.71%",
+      "link": "https://www.ithome.com/1/035/081.htm",
+      "summary": "IT之家 12 月 1 日消息，上汽集团今日发布 2026 年 11 月份产销快报，当月整车销量 439097 辆，同比下降 4.71%；整车产量 454282 辆，同比下降 1.96%。 2026 年 1—11 月，上汽集团整车累计销量 4016195 辆，累计产量 3982811 辆，产量累计同比下降 5.67%。 其中，新能源汽车 11 月销量 277620 辆，同比增长 32.57%；1—11 月累计销量 1924550 辆。出口及海外基地 11 月销量 151449 辆，同比增长 41.26%，累计销量 1479537 辆。 子公司中，上汽通用五菱 11 月销量 174248 辆，同比增长 4.92%；上汽集团乘用车分公司销量 115998 辆，同比增长 15.51%；上汽大通销量 32212 辆，同比增长 32.02%。 捷仕达名爵汽车印度有限公司 11 月销量 8706 辆，",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/45c99750-e3b2-45ad-8b68-e17fc2a4dce3.png",
+      "publishedAt": "2026-12-01T08:29:56.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
+    },
+    {
+      "title": "189 元 vivo 自带线数显充电宝 20000mAh 33W 开售，229 元 66W 型号同步预售",
+      "link": "https://www.ithome.com/1/035/079.htm",
+      "summary": "IT之家 12 月 1 日消息，vivo 自带线数显充电宝 20000mAh 的 33W 版本正式开售，66W 版本同步开启预售。 京东 vivo 自带线数显充电宝 33W 2 万毫安时 云峰白 苹果小米快充兼容 移动电源 新国标 3C 安全认证 189 元 直达链接 其中，33W 版本零售价 199 元，限时优惠价 189 元；66W 版本零售价 259 元，限时优惠价 229 元。 这款充电宝内置两颗 10000mAh 锂离子聚合物电芯，等效 20000mAh 电池能量，可轻松为 vivo X500 Pro 充满约 2.15 次、iPhone 18 Pro 充满约 3.2 次、vivo Pad6 Pro 充满约 1.26 次。 33W 版本支持最高 33W 双向快充，30 分钟可为 vivo X500 Pro 充至 37%，为 iPhone 18 Pro 充至 58%。产品兼容 33W",
+      "image": "https://img14.360buyimg.com/pop/jfs/t1/590241/10/5940/35193/6b078bb6Fbda8fc48/00833203205d4216.jpg",
+      "publishedAt": "2026-12-01T08:23:14.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "魅族 PANDAER 联合豆小宝推出“Pocket AI 终端”：主打儿童使用，众筹价 799 元",
+      "link": "https://www.ithome.com/1/035/078.htm",
+      "summary": "IT之家 12 月 1 日消息，魅族 PANDAER 联合豆小宝宣布推出一款“Pocket AI 终端”，该产品可以看作一款加上 AI 功能的儿童手表，定价为 999 元，B站会员购众筹价 799 元。 这款产品主打儿童使用，其采用手表形态，但佩戴方式更加灵活。除了腕戴，还支持挂脖、手持，可以根据不同场景切换。产品正面配备一块 2.14 英寸 480x480 分辨率 AMOLED 面板，匹配抽拉式 5Mp 摄像头（集成在表冠），支持向前、向后各旋转 90°，调整拍摄方向。 该产品搭载 Dora 助手，支持语音交互与视觉识别，并可安装豆包。用户可以直接在设备上提问、获取回答，同时还提供多款个性化 AI 桌宠，增加日常互动玩法。 规格方面，该产品支持 Nano SIM 卡（联通 / 电信 / 移动 4G 通信），搭载翱捷科技 ASR8601C 四核处理器，内置 900mAh 电池。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/5319a8f0-d4c6-4c0a-908d-b1fceedf37f2.png",
+      "publishedAt": "2026-12-01T08:20:56.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "威联通推出 QAI-16700：12+4 桌面型边缘 AI NAS，支持 300W 独立显卡",
+      "link": "https://www.ithome.com/1/035/077.htm",
+      "summary": "IT之家 12 月 1 日消息，威联通 (QNAP) 今日宣布推出桌面型边缘 AI NAS 新品 QAI-16700。其 基于 AMD 锐龙 9 7900 处理器 ，拥有 4 条 DDR5 ECC&non-ECC UDIMM 内存插槽。 IT之家了解到，QAI-16700 配备 12 个 3.5\" / 2.5\" SATA III 6Gbps 盘位 ，另有 4 个支持 PCIe Gen4/5 ×2 的 2.5\" U.2 NVMe 盘位 ，U.2 盘位也可转换为 M.2 SSD 插槽；该机型还板载用于双系统保护的 8GB eMMC。 其 设置 3 条 PCIe Gen4 插槽 ，第 1、2 槽位共用 8 条通道，第 3 槽位拥有 4 条独立通道；内置的 750W 电源 可提供 300W 独立显卡供电 。此外，其拥有 2 个 10GbE RJ-45 、 2 个 2.5GbE RJ-45 ，提供 ",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/3bd9c821-5446-4d79-8e37-bdf55bad5ec4.png",
+      "publishedAt": "2026-12-01T08:16:21.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "鸿蒙智行享界神秘新车曝光：外观整体向尊界 S800 靠拢，但细节差异较大",
+      "link": "https://www.ithome.com/1/035/076.htm",
+      "summary": "IT之家 12 月 1 日消息，博主 @SugarDesign 今日分享了一组鸿蒙智行享界神秘新车的测试车谍照。从画面来看， 新车外观整体向尊界 S800 靠拢，但细节差异较大 。 目前尚不知晓该车具体型号及命名，但从轿车的外观来看，有望归属享界品牌的 S 序列。参考IT之家此前报道，鸿蒙智行 2027 新车规划已曝光， 其中享界将推出一款大型轿车，价格区间在 50 万-70 万元 。 另外，在 9 月 23 日的享界 G9 工厂交付仪式上，北汽集团党委常委、副总经理张国富明确表态，北汽与华为已升级为“车企 + 华为科技全生态”的战略共同体，北汽在享界项目上的累计投入已超过 200 亿元，并明确后续还将持续加码，共建享界完整产品矩阵， 覆盖轿车、旅行车、硬派 SUV、MPV 品类 。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0be6e75f-4b7d-4687-9f47-c902374fe160.png?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-01T08:15:35.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "HMD Find 4G 手机曝光：6.52 英寸 LCD 面板、紫光展锐 T310 处理器",
+      "link": "https://www.ithome.com/1/035/075.htm",
+      "summary": "IT之家 12 月 1 日消息，消息源 smashx_60 现已曝光了 HMD Find 4G 手机规格信息，该机定位入门，将于近期在海外上市。 该机拥有 IP52 认证，正面配备一块 6.52 英寸 1280x576 分辨率 IPS LCD 面板，匹配 5Mp 自拍摄像头；手机背面提供 13Mp 主摄。 该机搭载紫光展锐 T310 处理器，匹配 4GB RAM，可选 64/128GB 存储空间，内置 4000mAh 电池，搭载安卓 16 Go 系统。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/af380fa3-2bc7-45b2-9487-51834c467880.jpg",
+      "publishedAt": "2026-12-01T08:12:25.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "岚图汽车 11 月交付 13047 辆，今年累计 141558 辆同比增长 5%",
+      "link": "https://www.ithome.com/1/035/074.htm",
+      "summary": "IT之家 12 月 1 日消息，岚图汽车公布的数据显示，2026 年 11 月交付 13047 辆，2026 年 1—11 月累计交付 141558 辆，同比增长 5%。 IT之家此前报道，2027 款岚图泰山已经官宣于 12 月 8 日正式上市，预售价 43.99 万元。 2027 款岚图泰山定位中式豪华大六座 SUV，采用 6 座布局，拥有 108L 电动前备厢，后排升级 LC 智能调光车窗，前排换用全新双联屏设计，搭载华为鸿蒙座舱 HarmonySpace 6。 2027 款岚图泰山的外观延续前代，前脸采用“天地鲲鹏”设计，拥有 588 片“龙鳞纹”展示东方美学。新车还搭载华为乾崑 896 线激光雷达、虎踞底盘，并采用华为乾崑智驾 HUAWEI ADS 系统。 新车标配 120kWh 宁德时代三元锂电池，CLTC 纯电续航 705km；标配虎踞智能底盘 A+ 三腔空悬 +EDC 魔毯",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ca84055e-d24d-44a0-bd75-d2459937e98e.png",
+      "publishedAt": "2026-12-01T08:10:36.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Bethesda President Said Nobody \"Forced\" Obsidian Developers into Building Fallout",
+      "link": "https://80.lv/articles/bethesda-president-said-nobody-forced-obsidian-developers-into-building-fallout/",
+      "summary": "Fallout: New Vegas developers switching from making an Avowed sequel to working on one more Fallout game is \"about quality and a steady pace.\"",
+      "image": "https://cdn.80.lv/api/upload/post/42445/images/6b0e80e4811c3/cover_800x800.jpg",
+      "publishedAt": "2026-12-01T08:10:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "小鹏 MONA L03 购车政策更新：0 首付 + 限时 2 年 0 息，至高贴息 8700 元",
+      "link": "https://www.ithome.com/1/035/072.htm",
+      "summary": "IT之家 12 月 1 日消息，小鹏汽车今天宣布，MONA L03 购车政策现已更新： 0 首付 + 限时 2 年 0 息 ， 至高贴息 8700 元 。 IT之家注意到，2026 年 12 月 1 日至 12 月 31 日前支付 5000 元定金的用户，可获得最高价值 1.96 万元升级礼，含前排座椅 14 点云朵按摩限时免费、20 扬声器高级定制音响限时免费、RNC 主动降噪模块限时免费、AI 智能底盘限时免费、副驾零重力座椅限时 2999 元等。 此外，该阶段购车的用户还可享受 2 年 0 息 / 3-5 年低息金融政策二选一、赠送 U 盘、簇绒脚垫等权益。 作为参考，小鹏 MONA L03 是 MONA 系列首款全球车型，于当地时间 2026 年 7 月 16 日在德国慕尼黑全球上市，面向全球 65 个国家和地区同步销售，中国市场售价区间为 12.38 万-15.68 万元。 该车",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/983124d3-5004-491b-9bc4-285a48abc3f6.jpg",
+      "publishedAt": "2026-12-01T08:09:49.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "继三星、美光后：SK 海力士也加速布局 PCIe 6.0 企业级 SSD，计划 2027 年下半年投产",
+      "link": "https://www.ithome.com/1/035/071.htm",
+      "summary": "IT之家 12 月 1 日消息，继三星电子和美光之后，SK 海力士也在推进支持 PCI Express（PCIe）6.0 标准的企业级固态硬盘（SSD）产品研发及量产准备工作。 据财闻今日报道，SK 海力士计划于 2027 年下半年开始量产 PCIe 6.0 SSD。目前，该公司正在采购生产相关产品所需的检测设备，未来产品预计将率先应用于 AI 数据中心。 在此之前，韩国半导体设备企业 UniTest（유니테스트）于 11 月 24 日通过韩国金融监督院电子公示系统（DART）发布公告，宣布与 SK 海力士签署半导体检测设备供应合同，合同产品为 GEN6 SSD TESTER。 公告显示，此次合同金额为 57.2812 亿韩元 （IT之家注：现汇率约合 2,858.9 万元人民币） ，供应对象为 SK 海力士，供应地区为韩国，合同期限从 2026 年 11 月 23 日至 2027 年 3",
+      "image": null,
+      "publishedAt": "2026-12-01T08:07:32.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Create Colorful 3D Text with Geometry Nodes in Blender | Procedural Motion Graphics",
+      "link": "https://www.blendernation.com/2026/12/01/create-colorful-3d-text-with-geometry-nodes-in-blender-procedural-motion-graphics/",
+      "summary": "Kuldeep Singh explores procedural 3D text design in Blender, combining vibrant colors, layered geometry, transparency and depth into an eye-catching typography style, all built with Geometry Nodes. Source",
+      "image": null,
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "sourceId": "blendernation",
+      "sourceName": "BlenderNation",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "【会员抽奖】受麻将启发的卡牌肉鸽游戏《鸟雀斗》将于12月1日发售",
+      "link": "https://www.gcores.com/articles/222955",
+      "summary": "由丹麦独立游戏团队 NEON AURELIUS 开发的充满鸟类、受麻将启发的 roguelite 卡牌构筑游戏《鸟雀斗》将于12月1日在 Steam 推出。这款游戏的核心在于不断升级的连击：通过一层层叠加协同效果，玩家的牌组可以在单局游戏中从微小连击发展为彻底失控的混乱场面。Steam 试玩版获得 100% 玩家好评，累计游玩时长超过 2500 小时。 Steam商店页面： https://store.steampowered.com/app/3473440/ 主要特色： - 重塑历史艺术：可解救 100 多种鸟类，每种鸟都有真实的鸟鸣声。所有鸟类美术均通过对公共领域鸟类插图进行细致拼贴、重新上色和矢量化制作而成，其中许多插图来自 1700 年代和 1800 年代！ - 基于升级的游戏设计：180 多种 Wildtile，带来愈发夸张、足以打破游戏的连击。 - 三种游玩方式：🔥火会燃烧，",
+      "image": "https://image.gcores.com/00006ed6fa7493199a984db2c1d1969a-1232-706.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T07:17:44.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Kojima Says OD Is So Scary He Considered a Special Edition with Diapers",
+      "link": "https://80.lv/articles/kojima-says-od-is-so-scary-he-considered-a-special-edition-with-diapers/",
+      "summary": "The creator of Metal Gear Solid has an in-game system for players who get scared easily.",
+      "image": "https://cdn.80.lv/api/upload/post/42443/images/6b0e6e449e036/cover_800x800.jpg",
+      "publishedAt": "2026-12-01T06:50:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "诺娃独立游戏通讯 2026-#48",
+      "link": "https://indienova.com/indie-game-news/nova-post-2026-48/",
+      "summary": "介绍一些近期值得开发者关注的内容，内容基本上来自 indienova 站内。",
+      "image": null,
+      "publishedAt": "2026-12-01T06:00:00.000Z",
+      "sourceId": "indienova",
+      "sourceName": "indienova",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "20 Years Later, the Century’s Best Sci-Fi Show Still Hits Harder Than Ever",
+      "link": "https://www.polygon.com/battlestar-galactica-unfinished-business-20th-anniversary/",
+      "summary": "Twenty years later, Battlestar Galactica’s “Unfinished Business” still devastates as Starbuck and Apollo bring their mess into the boxing ring.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/battlestar-galactica-dee.jpg",
+      "publishedAt": "2026-12-01T05:00:18.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "《Weiß Schwarz Online》Steam体验版限时上线，部分追加DLC参战作品首次公开",
+      "link": "https://www.gcores.com/articles/222944",
+      "summary": "株式会社Bushiroad 宣布，旗下在线对战卡牌游戏《Weiß Schwarz Online》的Steam体验版现已限时开放下载。 此外，还首次公开了部分即将作为追加下载内容（DLC）推出的参战作品信息。 《Weiß Schwarz Online》Steam体验版限时开放下载，截止至12月14日（周一）！ 在线对战卡牌游戏《Weiß Schwarz Online》Steam体验版正式上线！抢先体验《Weiß Schwarz Online》的精彩内容吧！ ■Steam商店页面 https://store.steampowered.com/app/3101840 开放时间：12月1日（周二）10:00～12月14日（周一）23:59 JST 体验版后续预计将再次开放下载。 ■体验版内容介绍 本次体验版收录了来自8部作品的12种卡组，玩家可以选择自己喜爱的作品，尽情享受《Weiß Schwar",
+      "image": "https://image.gcores.com/485068ecbb120708d8c2ba8ee4377e65-1296-731.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T03:26:57.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "《护核纪元》×《潜水员戴夫》联动11月30日正式上线",
+      "link": "https://www.gcores.com/articles/222943",
+      "summary": "由Pugstorm、Fireshine Games与Mintrocket联合推出的《护核纪元》×《潜水员戴夫》联动更新，已于11月30日正式上线。本次更新将面向PC及所有主机平台的《护核纪元》玩家免费推出，老玩家可以在已有存档上，通过添加新的内容包，直接加载本次更新的全部内容。 沉没之海，惊现蓝洞 作为一款像素风的沙盒冒险游戏，《护核纪元》自2022年开启抢先体验以来，就在不断免费更新新的区域与内容，为玩家带来新的冒险。在传统的挖掘、建造、战斗、种田的核心循环之外，《护核纪元》一直在追寻谋求全新的游戏体验。 2022年6月15日上线的「沉没之海」，正是游戏抢先体验阶段第一次重大内容更新。 地底世界的大航海体验距今已然4年 「沉没之海」更新为《护核纪元》的地底世界引入了全新的水域生态。在这里充满了可供探索的大型神秘水域和可供发掘的岛屿。玩家在原有的挖矿造桥以外，第一次体会到在地底驾船在开阔的",
+      "image": "https://image.gcores.com/0e3d0d94d8abd8a14ca8c49de557eed1-560-315.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T03:17:52.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "《原神》《影之刃零》《鸣潮》入围，TGA 2026「玩家之声」投票开启",
+      "link": "https://www.gcores.com/articles/222942",
+      "summary": "TGA 2026「玩家之声」提名名单现已正式公布，《原神》《影之刃零》《鸣潮》三款国产游戏入围。作为游戏大奖中唯一由玩家100%票选决定的奖项，本次投票将12月2日上午10点截止，与其他奖项所有公开投票同步截止。最终获胜者将作为全球玩家的年度之选，在 TGA 舞台上隆重揭晓。 入选名单如下： 《007 初露锋芒》 《皇牌空战8：希孚之翼》 《弧光猎人》 《大步走》 《使命召唤：现代战争4》 《控制：共振》 《红色沙漠》 《火焰纹章 万缕千丝》 《堡垒之夜》 《极限竞速：地平线6》 《战争机器：事变日》 《原神》 《GTA6》 《绝地潜兵2》 《喵喵的结合》 《挖掘者米娜》 《无人深空》 《影之刃零》 《宝可梦 Pokopia》 《识质存在》 《女王领地》 《生化危机 安魂曲》 《沙罗周期》 《星球大战：银河赛车手》 《黎明行者之血》 《塞尔达传说：时之笛》 《空之轨迹 the 2nd》 《",
+      "image": "https://image.gcores.com/4395ca3a4a7e1f82f8c932916b390458-640-360.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T02:48:13.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "19 Years Later, the Best Fantasy Series of the Century Still Has the Ultimate Redemption Arc",
+      "link": "https://www.polygon.com/avatar-the-last-airbender-zuko-arc-day-of-black-sun-anniversary/",
+      "summary": "In Avatar: The Last Airbender’s “The Day of Black Sun,” Zuko confronts Fire Lord Ozai and makes the choice that defines his redemption arc.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/day-of-black-sun-art-avatar-the-last-airbender-373-f42f6bd4-dc1d-4b5f-9489-2cb109a68904-art.jpg",
+      "publishedAt": "2026-12-01T02:30:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "对话核心主创：米哈游首款生活模拟游戏，如何搭建“慢生活”星球？",
+      "link": "http://www.chuapp.com/article/291801.html",
+      "summary": "最早体验《星布谷地》时，我曾产生过一个疑惑：怎么加好友呢？当时，我还没去过星空街市，菜单栏也没有常见的好友列表。直到有一刻仰望星空，天边有行星飘过&hellip;&hellip;我感受到一种感动。 &ldquo;这就是我们想给玩家带来的东西，&rdquo;《星布谷地》主创团队分享，&ldquo;我们觉得，连接不只靠交谈，当一颗小星球从天上滑过，那一刻会让你感觉在宇宙里不是孤独的。&rdquo; 在团队即将落座的椅子背后，屏幕上不断有流星划过 近日在上海，《星布谷地》制作人CiCi、主美大黄及策划Murphy与触乐等媒体详细交流了&ldquo;如何种下一颗星球&rdquo;的开发过程。这也是《星布谷地》主创团队首次线下正式露面。 《星布谷地》是米哈游首款星球题材的生活模拟游戏。它与米哈游既往产品略有不同，需要开发团队放下强数值的设计理念，将有趣、美好的生活体验放进游戏里。面对外界&ldquo",
+      "image": "http://img.chuapp.com/wp-content/Picture/2026-12-01/3686b0d9f7cdd3e1.jpg?imageView2/2/w/700",
+      "publishedAt": "2026-12-01T02:15:00.000Z",
+      "sourceId": "chuapp",
+      "sourceName": "触乐",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "AI游戏泛滥，V社取消27年2月新品节",
+      "link": "https://www.gcores.com/articles/222937",
+      "summary": "V社取消即将到来的 Steam 新品节 2 月版，确保未来的新品节办得更加出色。官方表示，Steam 新品节的目标是帮助玩家们发现下一款最爱的明日新作，并帮助开发者在准备发行期间与受众建立联系。官方表示，目前在继续实现这一目标方面面临三重挑战： 近期 Steam 上发行的游戏及其相关内容（如试用版和 DLC）大幅增加，导致审核流程出现严重延迟。而在新品节前夕，由于大量试用版希望及时获得审核以参与活动，这些延迟只会更加严重。 参与新品节的游戏数量增加，意味着团队必须重新调整活动的运作方式以及 Steam 推广游戏的方式，以便为玩家带来尽可能完美的活动体验。 通过 Steam Direct 注册的新合作伙伴大量涌入，导致他们在完成登记筹备流程时要等待比平常更久的时间。关于这一具体流程的改进，官方将在未来几周分享更多信息。 这些因素不仅影响了在 Steam 上推出的试用版和游戏，还对开发者和玩家",
+      "image": "https://image.gcores.com/958526d938340e3f916c6008fbe8451e-640-320.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T02:05:46.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "《愤怒的小鸟：经典归来》国服将于12月30日开启公测",
+      "link": "https://www.gcores.com/articles/222930",
+      "summary": "由金山世游独家运营的《愤怒的小鸟：经典归来》 国服将于12月30日开启公测。官方表示，从 2009 年风靡全球的物理弹射玩法，到“怒红”“飞镖黄”“炸弹黑”各具特色的专属技能；从热带岛屿到雪地丛林的多样场景，再到数百个充满策略的创意关卡，这款现象级游戏曾用简单的快乐，陪伴大家度过数不清的美好时光。 此次回归中国地区，新老朋友们将不止与经典玩法再次相逢，更能在捣蛋工坊一类升级新鲜玩法中，体验到加倍乐趣。 战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金色鸭鸭及其它酷炫魔法，助您一臂之力对抗猪猪。 同时，游戏充分发挥3D引擎优势，打造出融合动态场景、树摇花摆、风云雷电、特殊光影的超清世界，猪猪岛上从未有过如此惊艳的场面。",
+      "image": "https://image.gcores.com/1c3620efe59350177a81801777e427bf-1080-608.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T01:30:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "卡牌对战游戏《Atlas Conquest》现已开启Steam游戏测试",
+      "link": "https://www.gcores.com/articles/222925",
+      "summary": "由 Matan Diamond 打造的卡牌对战游戏《Atlas Conquest》现已开启 Steam 游戏测试。本作中，玩家将在六角格战场上一决胜负。从 16 位以上的指挥官中选择，每位都拥有独特的玩法风格与标志性技能。率领军队穿越变幻莫测的战场：沙漠沙丘、雪顶群山与火山岛屿。智胜对手，扩张领地，征服整张地图。 在《Atlas Conquest》原创的奇幻宇宙中，投身诸神之战。七位守护神祇各自掌管一种独特的卡牌颜色。你的指挥官可以将其守护神祇的卡牌纳入套牌，在争夺神圣霸权的战争中为神祇赢得荣耀。游戏特色包括： 将卡牌直接打到六角格棋盘上。站位、射程与领地掌控，和你抽到的卡牌一样左右胜负。 统领由奇幻生物组成的大军，用你独一无二的套牌组合碾压对手。 在单人练习模式中磨练技巧，对抗你能想到的任何套牌。 与世界各地的在线玩家同台竞技，展现你的统治力，赢得“征服者”称号！",
+      "image": "https://image.gcores.com/c1a457ec160dc28fb29eb27685f3302c-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T01:15:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "5 Xbox Games Launching in December That Deserve a Spot on Your Wishlist",
+      "link": "https://www.polygon.com/new-xbox-games-december-2026/",
+      "summary": "From classic platformers and rhythm games to genre-bending shooters, Xbox players have an eclectic array of choices this month",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/stage-tour-key-art.jpg",
+      "publishedAt": "2026-12-01T01:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "《战锤40K：战争黎明4》指挥官版抢先体验现已开启",
+      "link": "https://www.gcores.com/articles/222923",
+      "summary": "《战锤40K：战争黎明4》指挥官版现已在Steam开启抢先体验，这一传奇策略游戏系列时隔近十年，终于迎来了全新正统续作。选择你的军队，部署你的部队，抢先体验游戏，在12月3日全球正式发售之前，提前三天投身克洛诺斯之战。重返战场的时刻终于到来！ 距《战争黎明：黑暗十字军》中的事件已过去数十年，如今的克洛诺斯早已面目全非。整颗星球满目疮痍，灰烬四处飘散，欧克蛮人肆虐横行。随着争夺星球控制权的战争打响，新的盟约就此缔结，古老的宿怨也将再度爆发。地表扫描数据已成功回收，请观看官方发售预告片 （Bilibili） ，查阅最新情报。 玩家目前仍可享受九折优惠，购买指挥官版并抢先体验游戏。指挥官版还包含官方原声带及首年资料片内容： 在《血鸦剧情序章》中，一位传奇指挥官将在全新剧情中回归。故事发生在《战锤40K：战争黎明4》主线剧情展开之前，将进一步丰富战团的背景故事。 《余波》战役资料片则将带来一个全新",
+      "image": "https://image.gcores.com/f57d7bd8b5c696928266f5ecbb107075-640-299.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T01:00:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "部分PS5玩家游玩《GTA6》持续崩溃，索尼酌情发放退款",
+      "link": "https://www.gcores.com/articles/222933",
+      "summary": "由于长期使用主机导致的磨损暗病和散热不佳，部分 PS5 玩家在安装《GTA6》补丁后仍频繁出现CE-108255-1崩溃报错。索尼目前已确认该问题并展开调查，不少玩家在客服无法提供有效排查方案后最终获得了全额退款。 需要注意的是，索尼一向拒绝下载后为玩家退款，本次的措施也属于相当破例。根据这些玩家的说法，目前的故障严重影响了正常游玩体验。游戏不仅会随机闪退回主机主界面，还会在过场动画或特定任务节点反复卡死，导致玩家无法继续推进剧情。 此外，游戏发售以来还出现了多起游戏主机彻底损坏的案例。有维修人员指出，高负载的地图可能对一些状态不佳主机的散热系统和GPU造成了过大压力，但是否源于游戏代码缺陷仍有待观察。与此同时，政策相对宽松的微软据报道同样为遇到问题的玩家发放了酌情退款。",
+      "image": "https://image.gcores.com/1acffdc9bfab2c2825e17deb8c837f23-640-359.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T00:55:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "《雾海之下》《纪念碑谷3》过审：2026年11月份网络游戏审批信息公布",
+      "link": "https://www.gcores.com/articles/222926",
+      "summary": "国家新闻出版署于今日公布了2026年11月份国产及进口网络游戏审批信息，包括 《雾海之下》《纪念碑谷3》在内的212款游戏作品（205款国产游戏、7款进口游戏）获发版号。汇总如下：",
+      "image": "https://image.gcores.com/04fc474fe151a97d1008c9ac34209fd5-640-306.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-01T00:45:00.000Z",
+      "sourceId": "gcores",
+      "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "'Rings of Power' Director Reveals Why He Changed The One Ring's Origin Story",
+      "link": "https://www.polygon.com/rings-of-power-stefan-schwartz/",
+      "summary": "“I’m terrified of all the Tolkien fans who are going to crucify me.”",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sauron-charlie-vickers-faces-the-balrog-in-the-rings-of-power-season-3.jpg",
+      "publishedAt": "2026-12-01T00:30:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "本周 Steam 值得关注的游戏 11.30 - 12.06（二）",
+      "link": "https://indienova.com/indie-game-news/guide-2026-1130-1206-part-2/",
+      "summary": "上周五不少游戏开始了“黑色星期五”促销，不妨看看想买的游戏是否有好折扣喽！本周新发售的游戏也不少，一起来看看吧！",
+      "image": null,
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "sourceId": "indienova",
+      "sourceName": "indienova",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "METATAILOR 3.0 Wants to Make Skin Weighting 3D Clothes a Thing of the Past",
+      "link": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past/",
+      "summary": "Launching today, the METATAILOR 3.0 update introduces the Real-time Rigidity Brush for armor and hard-surface parts, physics painting, faster clothing layers, a Blender plugin, a CLI with MCP support, and much more.",
+      "image": "https://cdn.80.lv/api/upload/post/42423/images/6b0dec6435f7b/cover_800x800.png",
+      "publishedAt": "2026-11-30T21:36:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
     },
     {
       "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
@@ -211,28 +1199,6 @@
       "publishedAt": "2026-11-30T19:15:00.000Z",
       "sourceId": "gamedeveloper",
       "sourceName": "Game Developer",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Sorry, GTA 6 Will Never Be a Great RPG",
-      "link": "https://www.polygon.com/gta-6-no-crime-treasure-hunting/",
-      "summary": "GTA 6 may feature a huge open world, but it still forces players into a life of crime, even when alternatives exist.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-and-lucia-2.jpg",
-      "publishedAt": "2026-11-30T19:01:21.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "First Look at Henry Cavill's 'Voltron' Officially Reveals the Live-Action Sci-Fi Epic",
-      "link": "https://www.polygon.com/henry-cavill-voltron-movie-first-images-trailer/",
-      "summary": "Prime Video's live-action Voltron movie starring Henry Cavill gets first images and a confirmed trailer release ahead of 2027 premiere.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/938720280_18666215899006155_9018416694344864933_n.jpg",
-      "publishedAt": "2026-11-30T18:55:51.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -259,17 +1225,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "Mass Effect Fans Officially Launch Effort to Save BioWare’s Legacy",
-      "link": "https://www.polygon.com/mass-effect-bioware-blog-website-shutdown-fan-archive/",
-      "summary": "Fans restored BioWare’s official developer blog after Electronic Arts took the site down.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg",
-      "publishedAt": "2026-11-30T17:57:37.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "The Free Hollow Knight: Silksong Expansion, Sea of Sorrow, Is Coming in December",
       "link": "https://80.lv/articles/the-free-hollow-knight-silksong-expansion-sea-of-sorrow-is-coming-in-december/",
       "summary": "\"An expansion unlike any we've done before,\" Team Cherry co-director William Pellen said in a special presentation.",
@@ -292,50 +1247,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "The Game Awards Announces Official Fan-Voted 2026 GOTY Nominees",
-      "link": "https://www.polygon.com/game-awards-2026-goty-players-voice-nominees-round-1-announced/",
-      "summary": "The Game Awards has revealed all 30 nominees for the first round of fan-voted Players’ Voice GOTY",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19487157/bg_primary_hero_desktop.jpg",
-      "publishedAt": "2026-11-30T17:06:57.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "First Official Star Wars Starfighter Trailer Finally Shows Where Star Wars Goes Next",
-      "link": "https://www.polygon.com/star-wars-starfighter-official-trailer/",
-      "summary": "Lucasfilm and Disney have finally unveiled the official 'Starfighter' trailer, offering a glimpse of what’s next for Star Wars.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/shawn-levy-starfighter.jpg",
-      "publishedAt": "2026-11-30T17:04:05.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "sourceId": "googleai",
-      "sourceName": "Google AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "image": null,
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
       "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
       "summary": "Rockstar employees who voted “nay” on union recognition expressed frustration over IWGB statements about their employer.",
@@ -345,72 +1256,6 @@
       "sourceName": "Game Developer",
       "category": "game",
       "categoryLabel": "游戏"
-    },
-    {
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "image": null,
-      "publishedAt": "2026-11-30T16:44:41.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
-      "link": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
-      "summary": "Fallout and Elder Scrolls publisher ZeniMax officially changes name to Bethesda Softworks under Xbox ownership",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/fallouts2tbimage3_3000.jpg",
-      "publishedAt": "2026-11-30T16:33:19.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "All Port Gellhorn standout vehicles in GTA 6",
-      "link": "https://www.polygon.com/gta-6-standout-vehicles-port-gellhorn-locations-list-grand-theft-auto/",
-      "summary": "This is a guide listing where to find all of the standout vehicles in Port Gellhorn in GTA 6.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-standout-vehicles-port-gellhorn-header.jpg",
-      "publishedAt": "2026-11-30T16:27:38.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "summary": "",
-      "image": null,
-      "publishedAt": "2026-11-30T16:17:39.000Z",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "image": null,
-      "publishedAt": "2026-11-30T16:15:45.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售",
-      "link": "https://www.ithome.com/1/034/752.htm",
-      "summary": "IT之家 12 月 1 日消息，华为首款鸿蒙台式机 —— 华为擎云 HM650 系列今日 0 点正式开售，IT之家汇总价格如下： 华为擎云 HM650 10 核麒麟 X90、16GB 内存、512GB SSD：7199 元 10 核麒麟 X90、16GB 内存、512GB SSD、自带 WiFi：7399 元 10 核麒麟 X90、24GB 内存、512GB SSD + 2TB HDD、自带 WiFi：10499 元 华为擎云 HM650g 8 核麒麟 X90、16GB 内存、512GB SSD：6899 元 8 核麒麟 X90、16GB 内存、256GB SSD + 1TB HDD：7099 元 8 核麒麟 X90、16GB 内存、512GB SSD + 1TB HDD：7699 元 华为擎云 HM650g 高能版 10 核麒麟 X90、16GB 内存、512GB SSD：7199 元 ",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/ed36102d-957d-4704-8e98-70b71efbccab.jpg",
-      "publishedAt": "2026-11-30T16:00:11.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
     },
     {
       "title": "MetaHuman for Blender: a free add-on with a live MetaHuman face and body rig",
@@ -424,259 +1269,6 @@
       "categoryLabel": "3D / CG"
     },
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "image": null,
-      "publishedAt": "2026-11-30T15:59:45.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Cool Girl Riding The Subway In Spider-Verse-Inspired Blender Animation",
-      "link": "https://80.lv/articles/cool-girl-riding-the-subway-in-spider-verse-inspired-blender-animation/",
-      "summary": "\"I wanted the scene to feel dreamy and her eyes to slowly draw you in.\"",
-      "image": "https://cdn.80.lv/api/upload/post/42439/images/6b0d9a5d5e375/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T15:46:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "image": null,
-      "publishedAt": "2026-11-30T15:45:19.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
-      "link": "https://www.ithome.com/1/034/733.htm",
-      "summary": "IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元 （IT之家注：现汇率约合 13.33 亿元人民币） 资金，估值来到 22 亿美元 （现汇率约合 146.61 亿元人民币） 。 Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。 该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。 Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。 延伸阅读 Nuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/9254b1d9-9110-49d4-b526-92576f8de45b.jpg",
-      "publishedAt": "2026-11-30T15:20:16.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "第 96 条蔚来加电风景线“云南茶马古道”贯通，今年目标 100 条",
-      "link": "https://www.ithome.com/1/034/732.htm",
-      "summary": "IT之家 11 月 30 日消息，蔚来今日宣布，第 96 条蔚来加电风景线｜云南茶马古道正式贯通，全程 1,678 公里，沿途布局 13 座换电站，从西双版纳出发，途经普洱、临沧、保山、大理、丽江、迪庆，全程换电直达德钦梅里雪山。 路线总览： 西双版纳 → 普洱 → 临沧 → 保山 → 大理 → 丽江 → 迪庆 → 德钦 建议用时：7 天 6 晚 沿途补能：13 座换电站 沿途风景：雨林寻踪、茶山问道、苍洱览胜、雪山朝圣 截至目前，蔚来已累计贯通包括 318 川藏线、丝绸之路、川西大环线、呼伦贝尔草原线在内 96 条极具向往感的路线。 今年，蔚来加电风景线计划增至 100 条 。 IT之家查询获悉，截至今日， 蔚来全国建成 9,957 座充换电站 ，其中换电站 4,324 座，充电站 5,633 座、充电桩 32,981 根，累计提供超 1.3 亿次换电。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/5df43059-c418-4d1e-96a1-463f2c938bc8.png",
-      "publishedAt": "2026-11-30T15:16:56.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
-      "link": "https://www.ithome.com/1/034/731.htm",
-      "summary": "IT之家 11 月 30 日消息，爆料人士 @94G8LA 今日在 X 平台发文，曝光一款尚未公布的联想拯救者游戏台式机， 其主板上标有「IZ990AL」字样 ，支持 Nova Lake 处理器。这可能预示着联想已经准备好推出 Nova Lake 平台的台式整机。 IT之家注意到，这款台式整机搭载 ATX 主板，CPU 插槽为 LGA1954，可兼容为 LGA1851 和 LGA1700 设计的散热器。内存插槽上安装着一条 DDR5 内存，以及一张联想定制的 NVIDIA GeForce RTX 5070 Ti 显卡。 结合科技媒体 TechPower Up 报道，英特尔和 AMD 预计将在新一期 CES 展示下一代桌面处理器。英特尔预计将发布 Core Ultra Series 4「Nova Lake」处理器，AMD 则推出采用 Zen 6 架构的 Ryzen「Olympic Ridge",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/60a414e6-08bd-4b7f-a252-ab9efb88c04c.png",
-      "publishedAt": "2026-11-30T15:13:33.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "summary": "",
-      "image": null,
-      "publishedAt": "2026-11-30T15:10:01.000Z",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "image": null,
-      "publishedAt": "2026-11-30T15:05:53.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网",
-      "link": "https://www.ithome.com/1/034/730.htm",
-      "summary": "IT之家 11 月 30 日消息，据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。 张巍认为，机器人不能简单类比为智能汽车。机器人面对的是更加复杂的物理世界，需要服务千行百业，适应各种不同场景。它天然不可能由一家企业通吃。 如果一定要寻找参照， 他认为今天的具身智能更像 2000 年前后的互联网产业 。当时互联网刚刚进入门户网站时代， 行业存在泡沫和过热现象 ，但也孕育了 BAT 等优秀企业，以及大量不同领域的创新公司。 具身智能目前也处于类似阶段。随着技术不断成熟，行业会逐步解决操作泛化问题。当机器人能够在不同场景中稳定完成任务，产业就有机会迎来新的发展阶段。因此张巍认为，今天讨论未来谁能留在具身智能的牌桌上，就像在 2000 年讨论谁能成为互联网行业的重要企业一样，答案并不唯一。 IT之家注：逐际动力成立于 2022 年 1 ",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/3096bac1-0300-4626-a733-d6aba6886d33.jpg",
-      "publishedAt": "2026-11-30T15:04:45.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "sourceId": "googleai",
-      "sourceName": "Google AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "蔚来李斌：纯电动车渗透率突破临界点后不可逆，预计 12 月进一步突破 50%",
-      "link": "https://www.ithome.com/1/034/729.htm",
-      "summary": "IT之家 11 月 30 日消息，日前，在 2026 广州车展期间，蔚来创始人、董事长兼 CEO 李斌接受《每日经济新闻》记者采访时表示，智能电动汽车时代出现“反规模效应”，存储芯片要得越多可能越贵，碳酸锂、铜价上涨进一步挤压利润空间。在此背景下，“反内卷”很重要，蔚来将坚持技术创新与经营效率提升，而非简单以价换量。 李斌表示，今年 11 月，我国新能源车渗透率将超过 70%，其中 70% 左右是纯电动汽车。这意味着，纯电动汽车在新车销量中的占比已经达到 50%。“ 预计 12 月的纯电动汽车占比会进一步突破 50%，一旦突破临界点，这个趋势就是不可逆的。 ” 在李斌看来，纯电动汽车占比越来越高的背后推手是“巨大的剪刀差”—— 用户从纯电获得的体验收益越来越大，而充换电网络日益发达令使用代价越来越低，“很多的时候，加电已经比加油方便了”。 IT之家注意到，今年 6 月，李斌在 2026 蔚",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/cac3d5cd-6167-427e-9d40-86cff00f202d.png",
-      "publishedAt": "2026-11-30T14:59:24.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "可维修模块化手机 Fairphone 6+ 获 Android 17 系统更新，App 启动速度最高提升 38%",
-      "link": "https://www.ithome.com/1/034/728.htm",
-      "summary": "IT之家 11 月 30 日消息，据科技媒体 Notebookcheck 今天报道，可维修模块化手机 Fairphone 6/6+ 现已获得 Android 17 系统更新，Fairphone 5 预计将在 2027 年上半年获得更新。 据介绍，该系列机型安装此次更新后， 应用程序启动速度最高可提升 38% ，游戏帧率最高提升 17%，网页加载速度也能提升最多 7%。 同时，此次更新带来了全新电源管理机制，可让手机待机续航时间增加 17%。Android 17 系统还将带来「防盗锁定」功能，可自动检测手机是否被他人抢走。 Fairphone 还借助 Android 17 引入「应用气泡」（IT之家注：App Bubbles）功能。用户可以将最小化的应用以悬浮图标的形式显示在屏幕上，从而快速重新打开这些 App。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/9fb2d06d-22a2-4fca-a3a5-329731f055e8.jpg",
-      "publishedAt": "2026-11-30T14:53:05.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Creating Snow Deformation System For Large Terrains In Godot",
-      "link": "https://80.lv/articles/creating-snow-deformation-system-for-large-terrains-in-godot/",
-      "summary": "The developer behind the story-driven survival game Frost Kin explained his approach.",
-      "image": "https://cdn.80.lv/api/upload/post/42436/images/6b0d8d4172c90/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T14:50:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性",
-      "link": "https://www.ithome.com/1/034/727.htm",
-      "summary": "IT之家 11 月 30 日消息，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）发文，提出了 AI 立法的五项原则 —— 其中包括限制递归自我改进的速度，以确保人类始终掌握 AI 研发的主导权。 阿莫迪表示， Anthropic 将下一代模型的预训练推迟了至少六周，以提升其安全性和对齐水平 。 他同时强调， 此举属于主动降速 ，并非因为发生了安全事故；若 1 月前未达安全标准，训练将继续延后。 IT之家注意到，阿莫迪在脚注中补充说明，在推迟大规模预训练期间，Anthropic 并未暂停较小规模的内部研发。 除推迟预训练外，Anthropic 还实验性引入了“14 天等待期”，即新训练出的前沿模型在 14 天内不得用于辅助研发更强的下一代模型。 阿莫迪重申，不主张全面叫停 AI 研发，但提出针对前沿 AI 实验室的五项监管原则，包括强制性风险评估、独立测试审计、",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/6a3e05cd-a786-4d8e-b5c4-2221acde2773.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-11-30T14:46:29.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "link": "https://www.qbitai.com/2026/11/513962.html",
-      "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-      "image": null,
-      "publishedAt": "2026-11-30T14:43:33.000Z",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "GTA 6 Developers Made 3 Versions of All Item Interactions for Jason & Lucia",
-      "link": "https://80.lv/articles/gta-6-developers-made-3-versions-of-all-item-interactions-for-jason-lucia/",
-      "summary": "It became one of the reasons character animations took so long to create.",
-      "image": "https://cdn.80.lv/api/upload/post/42434/images/6b0d8a98d94b6/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T14:39:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答",
-      "link": "https://www.ithome.com/1/034/726.htm",
-      "summary": "IT之家 11 月 30 日消息，苹果今天宣布与多家新闻出版机构达成商业合作，将新闻内容引入 Siri AI 回答， 此次合作将增强 Siri AI 检索互联网资料时的准确程度 。 苹果表示，首批参与合作的媒体包括美联社、《大西洋月刊》、澳大利亚广播公司、Axios、BBC、CNN、康泰纳仕集团、《环球邮报》、《卫报》、赫斯特集团、《洛杉矶时报》、Newsmax、People Inc.、Postmedia、新西兰电台、体育画报、《每日电讯报》、《多伦多星报》、《华盛顿邮报》等。 IT之家了解到， 此次合作使 Siri AI 能参考更广泛 、 更新及时的新闻来源 ，为用户提供时效性和准确性更高的回答。 当用户向 Siri AI 询问信息时，Siri AI 的回答会附带生成答案时参考的信息来源链接。用户可以直接点击这些链接，前往相关出版机构的平台，进一步了解感兴趣的话题。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/519b07da-f1e3-4025-8dc1-0083559fcdea.jpg",
-      "publishedAt": "2026-11-30T14:37:20.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "英伟达宣布扩大国家安全及出口管制合规计划，新设首席合规官",
-      "link": "https://www.ithome.com/1/034/723.htm",
-      "summary": "IT之家 11 月 30 日消息，英伟达今日发布公告，宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。 这些新项目将强化英伟达的端到端合规计划、培训和运营，实现与客户、合作伙伴以及销售、运营和财务团队全球职能的深度整合。 英伟达 CEO 黄仁勋表示：“保护美国国家安全并提升美国技术领先地位是英伟达的核心优先事项，我们正在扩展合规项目和保障措施，同时与国会和政府合作，保护美国技术，维持美国的竞争力和领导能力。” 英伟达正在全球范围内实施美国商务部的新远程访问规则，将在整个行业范围内合作，以遵守不断演变的云服务规则，同时在每个获批地区建设美国基础设施。 IT之家从公告获悉，在英伟达董事会设立国家安全与出口管制监督委员会的基础上，英伟达宣布设立新的合规与安全高级领导职位： 首席合规官（Chief Compliance Officer） ：英伟达新增职位",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/053d2c66-3eae-4d67-bd3c-14930175f2b3.png",
-      "publishedAt": "2026-11-30T14:29:58.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Omdia：受 PCB 价格上涨影响，2026 年第四季度 65 英寸 LCD 电视面板成本将上涨 6.5%",
-      "link": "https://www.ithome.com/1/034/725.htm",
-      "summary": "IT之家 11 月 30 日消息，Omdia 今日公布数据，2026 年第四季度，65 英寸 4K TFT LCD 面板的生产成本预计将同比上涨 6.5%。AI 服务器投资热潮导致印制电路板 (PCB) 市场供应趋紧，进而推高了这一关键面板组件的价格。 日元贬值缓解 LCD 玻璃价格上涨的冲击 报告提到，阵列和彩色滤光片制造工艺中使用的许多材料仍以日元计价。显示玻璃是生产过程中成本最高的材料。2023 年至 2026 年间，以日元计价的显示玻璃价格上涨了约 45%，而日元兑美元贬值了约 20%。其他以日元计价的阵列和彩色滤光片材料也存在类似的情况。 显示模组产品中使用的主要组件包括背光、偏光片、驱动 IC 和 PCB。中国厂商在偏光片和驱动 IC 领域的市场份额正在不断扩大。偏光片子膜的大部分制造商为日本企业，它们在 2026 年将薄膜价格上调了 10% 至 20%。同时，日元兑人民币汇率",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/488d50cd-39bd-41fe-8766-7307d6b86c55.png",
-      "publishedAt": "2026-11-30T14:29:54.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "image": null,
-      "publishedAt": "2026-11-30T14:23:06.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求",
-      "link": "https://www.ithome.com/1/034/724.htm",
-      "summary": "IT之家 11 月 30 日消息，据财联社今天报道，宇树科技董事长、创始人兼 CEO 王兴兴在第九届中国企业论坛上表示， 随着 AI 能力不断增强 ， 未来最重要的是数据和算力 。 王兴兴认为，未来几十年，算力上下游产业链将成为前景最好的产业，涵盖半导体、算力公司以及机器人终端算力应用等领域。针对行业现状，王兴兴表示，当前芯片产能远远不够，未来芯片产能需求将呈现数十倍至数百倍的增长，大规模提升芯片产能是产业发展的迫切需求。 据IT之家此前援引澎湃新闻消息 ，王兴兴曾认为机器人或物理 AI 没有绝对跨不过的坎，未来几年必定会出现突破。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/f8a29aca-8188-4b99-b4e1-aa80f65efc4a.jpg",
-      "publishedAt": "2026-11-30T14:15:13.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "image": null,
-      "publishedAt": "2026-11-30T14:11:43.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "宝马新世代 BMW i3 明年 1 月开启交付，30L 及 50L 车型 4 月交付",
-      "link": "https://www.ithome.com/1/034/722.htm",
-      "summary": "IT之家 11 月 30 日消息，宝马中国今日发布 新世代 BMW i3 答网友问，回应了部分问题。 据其介绍，新世代 BMWi3 搭载第六代电驱系统与大圆柱电池 CLTC 续航里程高达 1,028 公里，依托全域 800V 高压平台，10 分钟补能最高可达 469 公里。此外，新世代 BMWi3 30L、40L、50L 均采用后驱布局。 官方透露，新世代 BMW i3 的 30L、40L 及 50L 车型已同步开启订购。其中， 40L 车型将于 2027 年 1 月开启客户交付，30L 及 50L 车型计划于 2027 年 4 月陆续开启交付 。 目前，新世代 BMW i3 展车已经陆续到店，不过，门店试驾车计划于 2027 年 1 月才会陆续到店。 IT之家注意到，宝马新世代 BMW i3 于 11 月 27 日在广州车展上市，分为 30L、40L、50L 三个版本，全国统一售价分别为",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/3b789584-4f32-40d6-8815-31f3227e5533.png",
-      "publishedAt": "2026-11-30T13:59:52.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "《影之刃零》新玩法研发中，系列故事将继续",
       "link": "https://www.gcores.com/articles/222931",
       "summary": "国产3A武侠动作游戏《影之刃零》自10月29日正式上线已满一个月，制作人梁其伟发布长文，复盘了游戏一个月以来的市场表现和玩家反馈，玩家们用口碑、游戏时长和通关率，给出了超出团队预期的回应，梁其伟对玩家们的支持表示衷心的感谢，并透露了游戏的一些后续规划。 游戏上线一个月，口碑曲线呈明显回暖上扬趋势。Steam平台全语言评论数量已经突破25万条，好评率从首发初期79%一路上涨至95%；PS5端玩家评分稳定维持在4.77分。Steam在线热度同样持续走高，峰值在线人数一路攀升至83万，即便发售满一个月，每日峰值依旧稳定保持在10万以上。主线通关时长超过30小时，然而全平台已有接近50%的玩家完成通关。这份认可，是团队最珍视的收获。 而《影之刃零》的核心目标，是从底层尝试重构动作游戏的品类体验，打破传统动作游戏的门槛壁垒，让所有玩家都能平等感受到动作战斗的爽感与成就感。就好比在游乐园游玩，普通游客",
@@ -686,61 +1278,6 @@
       "sourceName": "机核",
       "category": "game",
       "categoryLabel": "游戏"
-    },
-    {
-      "title": "消息称徕卡 Q3 43 Monochrom 黑白数码相机将推限量版，全球仅 999 台",
-      "link": "https://www.ithome.com/1/034/721.htm",
-      "summary": "IT之家 11 月 30 日消息，消息源 LeicaRumors 昨日透露，徕卡将在周四推出 Q3 43 Monochrom 黑白数码相机。这款产品除了常规版本以外，还有一款限量版。 IT之家从原报道了解到，该限量版产品名为「Daniel Arsham」， 全球仅生产 999 台 。该机采用银灰色机身，并在镜头和快门速度拨盘上使用白色标识。 参数方面，徕卡 Q3 43 Monochrom 预计将搭载 6000 万像素全画幅 CMOS，相比原版机型移除拜尔滤色阵列，仅能拍摄黑白照片，配备 43mm f/2 镜头。 此外，该相机还配备一块可翻折触摸屏，以及一枚 576 万像素的 OLED 电子取景器，支持 IP52 防护等级。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/d9846b61-5663-4f4f-95c3-e71c8221667e.jpg",
-      "publishedAt": "2026-11-30T13:58:59.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "summary": "",
-      "image": null,
-      "publishedAt": "2026-11-30T13:56:10.000Z",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "image": null,
-      "publishedAt": "2026-11-30T13:47:50.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "今日宜休 ISHO App 新增鸿蒙版，App Gallery 已上架",
-      "link": "https://www.ithome.com/1/034/720.htm",
-      "summary": "IT之家 11 月 30 日消息，今日宜休旗下应用程序 ISHO 现已推出鸿蒙版，并在华为应用市场 App Gallery 上架。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天的精力状态，预测全天 24 小时精力波动走势，并通过 AI 的分析能力来定位真正的影响因素。 据IT之家此前报道 ，今日宜休科技公司创始人王腾曾在微博表示，ISHO 鸿蒙版的适配进度落后，华为开发团队特意拉了小群来支持今日宜休。当时，该应用程序在鸿蒙平台以卓易通形式提供。 此外王腾表示，今日宜休未来将开放 MCP（模型上下文协议），各家的 AI 都可以调用。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/61425ece-33bb-4f0d-984b-28d6b0f22887.jpg",
-      "publishedAt": "2026-11-30T13:45:53.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "批量发布不实文章造谣抹黑，MCN 机构向顺丰公开致歉",
-      "link": "https://www.ithome.com/1/034/719.htm",
-      "summary": "IT之家 11 月 30 日消息，顺丰集团今日发布消息称，北京深知识动力科技有限公司已通过官方账号发布公开致歉声明，向顺丰速运致歉赔偿。 据顺丰方面介绍，自 2024 年 9 月以来，该自媒体 MCN 机构通过旗下多个账号持续编造涉及顺丰的虚假不实信息， 集中发布大量失实文章 。这些文章不仅内容高度一致、投放时间雷同，还存在捏造客户投诉、歪曲事实以及使用侮辱和恶意引导性语言等情况。 顺丰称，上述行为对其长期积累的商业信誉和品牌形象造成严重损害，该机构已依据法院生效文书进行公开道歉赔偿。 IT之家从致歉声明获悉，该公司承认因业务管理不当， 在前期通过其运营管理的相关账号发布有关顺丰的不实虚假内容 ，对顺丰商誉与品牌形象造成严重损害，并对此负有全部责任。该公司表示，已立即采取行动，全面排查并删除相关平台上的内容，同时加强内部审核与管理机制，避免类似事件再次发生。 声明还承诺，公司将严格遵守法律",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/a187f49d-51a9-4327-b989-af00f43e2069.png",
-      "publishedAt": "2026-11-30T13:35:09.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
     },
     {
       "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
@@ -754,72 +1291,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream",
-      "link": "https://www.ithome.com/1/034/718.htm",
-      "summary": "IT之家 11 月 30 日消息，海盗船今日宣布与英伟达展开合作， 为企业级 XR 与 AI 部署提供加速计算硬件 。此次合作意味着，海盗船旗下 FlexGrid VisionStream 服务器平台通过英伟达 TX PRO 生态系统验证。 IT之家了解到，海盗船在此次合作中推出了 Corsair PRO FlexGrid VisionStream 服务器。这一款经过英伟达 RTX PRO Server XR 参考架构验证的 4U 服务器平台，专为沉浸式多人 XR 体验打造。 参数方面， 该服务器最多支持安装 8 块 RTX PRO 6000 Blackwell Server Edition GPU ，出厂即完成软件栈集成、GPU 虚拟化以及英伟达 CloudXR 流媒体配置预先测试。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/0e62ecce-b6a0-4200-8962-a11ddfeb4e6a.jpg",
-      "publishedAt": "2026-11-30T13:29:45.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Until Dawn Developer Is Making an Unannounced Psychological Horror Game",
-      "link": "https://80.lv/articles/until-dawn-developer-is-making-an-unannounced-psychological-horror-game/",
-      "summary": "Supermassive Games is looking for a Design Director for a new game with a \"sustained sense of tension and unease.\"",
-      "image": "https://cdn.80.lv/api/upload/post/42433/images/6b0d78de43634/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T13:23:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Sunrise On The Reaping Rules Thanksgiving Box Office, Leaving Disney's Hexed Behind",
-      "link": "https://80.lv/articles/sunrise-on-the-reaping-rules-thanksgiving-box-office-leaving-disney-s-hexed-behind/",
-      "summary": "See how it stacks up against 2023's The Ballad of Songbirds and Snakes.",
-      "image": "https://cdn.80.lv/api/upload/post/42435/images/6b0d7849d1414/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T13:21:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "realme 真我 17 Ultra 手机参数曝光：全金属机身 + 主动散热 +9000mAh 大电池",
-      "link": "https://www.ithome.com/1/034/716.htm",
-      "summary": "IT之家 11 月 30 日消息，X 平台消息人士 Abhishek Yadav 近日发文，曝光 realme 真我 17 Ultra 手机的详细参数。该机预计将采用全金属机身， 背板也将使用金属材料 。 IT之家注意到，这款手机或将提供银色、红色两种配色。搭载高通骁龙处理器，配备 12GB 内存，以及 256GB 或 512GB 存储空间，并具备主动散热风扇，即使长时间运行游戏，也有望保持较高的性能表现。 同时，该手机将具备 9000mAh 大电池，支持 100W 有线充电。后置主摄预计为 2 亿像素，可拍摄 4K 120FPS 视频，同时支持片门全开录像。此外，该机还将配备一颗 5000 万像素长焦摄像头和一颗超广角摄像头。结合数码变焦功能最高可实现 120 倍混合变焦。 此外，该手机预计将配备 OLED 面板，刷新率可达 165Hz。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/67e8a937-4814-4f44-85fc-ee9020aeea53.png",
-      "publishedAt": "2026-11-30T13:12:28.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "苹果推出 5 款（RED）特别版新品：含 AirPods Max 2、Apple Watch Series 12 等",
-      "link": "https://www.ithome.com/1/034/715.htm",
-      "summary": "IT之家 11 月 30 日消息，苹果发布新闻稿，宣布推出 5 款（RED）特别版新品，包括 AirPods Max 2、Apple Watch Series 12、HomePod mini 2、配腕带的 AirPods Pro 3，以及配红色精织斜纹钥匙扣的 AirTag。 苹果表示，在过去的二十年里，苹果及其客户已为全球终结艾滋病的努力筹集了超过 2.5 亿美元 （IT之家注：现汇率约合 16.66 亿元人民币） ，为纪念世界艾滋病日以及与（RED）在抗击并终结艾滋病方面合作 20 周年，苹果推出全新的（RED）系列产品。 IT之家附产品与价格如下： AirPods Max 2（银色） 国行售价 3999 元，采用点缀红色细节的银色外观。 HomePod mini 2（红色） 国行售价 1099 元，配有同色系编织电源线。 Apple Watch Series 12 钛金属原色（红色系",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/f573dc4f-eba4-4d30-8399-d5443628ce3c.jpg",
-      "publishedAt": "2026-11-30T13:11:55.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施",
-      "link": "https://www.ithome.com/1/034/714.htm",
-      "summary": "IT之家 11 月 30 日消息，商务部、海关总署今日发布公告，对部分腿式机器人相关物项实施出口管制，12 月 29 日起正式实施。 商务部新闻发言人对此表示， 此次措施涉及物项可用于侦察、排爆等军事领域 ，军民两用属性明显，中方依法依规对其实施出口管制，符合国际通行做法，目的是维护国家安全和利益，履行防扩散等国际义务。与此同时，中方致力于维护全球产业链供应链安全稳定，依法依规对相关出口许可申请进行审查，对符合规定的申请，中方将予以批准。 中方愿通过双边出口管制对话交流机制，与相关方就出口管制政策和实践开展沟通对话，进一步认真履行防扩散等国际义务，积极促进、便利合规贸易。 IT之家附公告原文如下： 商务 部 海 关总署公告 2026 年第 63 号公布对部分腿式机器人相关物项实施出口管制的决定 根据《中华人民共和国出口管制法》《中华人民共和国对外贸易法》《中华人民共和国海关法》《中华人民共",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/2f5f947f-c1f4-45de-89cf-95db5af794a9.jpg",
-      "publishedAt": "2026-11-30T13:06:36.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "《永生》·上篇：永恒之城的瓦砾中，无穷的迷宫嵌着无穷的迷宫 | 博尔赫斯 迷宫与顿悟 Vol.2",
       "link": "https://www.gcores.com/radios/221870",
       "summary": "本期时间轴制作：阿机Adji 本期我们步入博尔赫斯笔下的永恒。在《永生》故事的上篇，我们可以看到，人类要如何以自己狭窄的视线瞥视永恒，以自己笨拙的双脚走向永恒，又如何以自己的狂妄和卑微去体会永恒生命的含义。走过所有沙滩，漫步所有迷宫，抵达永生者之城的时候，我们并不知道自己看到了什么：在迷宫中还有迷宫，无穷的嵌套之下，我们的疯狂也比不过迷宫转角的风声，那风声就是所有永生者的静默，压倒罗马的高城、压倒克里特的弓弦、压倒史诗与妄语，压倒生命，也压倒死亡。让我们在下篇的迷失中再会。 Nuestras vidas son los ríos que van a dar en la mar, que es el morir. 我们的生命都是河，终将汇入大海，而那必须抵达的大海就是死。 —— 豪尔赫·曼里克《悼亡父之歌》",
@@ -831,28 +1302,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "零跑汽车声明：警惕冒充“召回通知”的诈骗短信",
-      "link": "https://www.ithome.com/1/034/713.htm",
-      "summary": "IT之家 11 月 30 日消息，零跑汽车今晚发布《关于防范冒充“召回通知”实施诈骗的声明》。 关于防范冒充“召回通知”实施诈骗的声明 近日，有用户收到不法分子冒用零跑名义发送的诈骗短信及伪造的《召回通知》，谎称车主可领取“每辆车 4800 元的召回补偿”，并以“取消质保”等话术，诱导用户点击所附网址或联系所谓“在线客服”登记信息。 为澄清事实、保护广大用户合法权益，零跑郑重声明： 一、上述短信及《召回通知》均非零跑官方发布，所附网址并非零跑官方网站，相关印章系伪造。上述通知所称“每辆车 4800 元补偿”及“线上理赔”均不属实。 二、如需核实车辆召回信息，请通过国家市场监督管理总局缺陷产品召回技术中心官网 ( https://www.samrdprc.org.cn/ )、零跑 App、零跑官方服务热线 400-008-1234 或零跑授权门店查询核实，切勿通过短信所附链接或所谓“在线客服",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/84354d96-2cb9-4a70-ae00-7b69dc8bca9b.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-11-30T12:50:31.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则",
-      "link": "https://www.ithome.com/1/034/712.htm",
-      "summary": "IT之家 11 月 30 日消息，科技部今日发布《智能机器人研发伦理指引》，旨在促进和保障智能机器人研发领域的负责任创新和健康有序发展，防范智能机器人在研发过程中的科技伦理风险。 《指引》将智能机器人界定为具备集成感知、决策、规划与控制能力等具身智能特征，在非结构化或动态环境中自主感知、智能决策并灵活执行任务的机器人。文件明确，智能机器人的自主程度因系统设计而异，应作为风险分级和人类监督强度的重要依据。 具身智能是指人工智能与物理实体相结合 ，通过对真实环境及自身状态的感知、信息处理、决策与行动，实现与环境交互并执行相应任务的技术范式。其核心特征在于智能系统与物理载体的协同，以实现感知、决策和行动相互关联的闭环交互能力。 在基本原则层面，《指引》提出五条： 以人为本、增进福祉； 安全可控、人类监督； 隐私保护、最小必要； 公平公正、普惠包容； 责任担当、失责可溯。 其中要求人类对智能机器人",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/4/6079a756-567b-4b71-aa8b-e75d1e00956f.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
-      "publishedAt": "2026-11-30T12:45:20.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
       "link": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
       "summary": "As we enter December, it has become apparent that no, tiny nubs of plasticky chocolate pinched out of a cardboard slab do not provide the Maw with adequate nourishment. Sorry, Mr. Cadbury, we tried but... well, in you go. What&rsquo;s that? Stop screaming, man. Games? In the stomach acid? Why, of course. It&rsquo;s been an entire week so it&rsquo;d slipped my mind that- oh, do hush up. That acid i",
@@ -862,94 +1311,6 @@
       "sourceName": "Rock Paper Shotgun",
       "category": "game",
       "categoryLabel": "游戏"
-    },
-    {
-      "title": "游戏《影之刃零》上线整一个月：制作人梁其伟发文致谢，新的玩法正在研发中",
-      "link": "https://www.ithome.com/1/034/710.htm",
-      "summary": "IT之家 11 月 30 日消息，今天是游戏《影之刃零》上线整一个月的时间，《影之刃零》制作人梁其伟发布题为《让所有玩家都有 VIP 票》的文章致谢。 梁其伟在文中提到，《影之刃零》在 Steam 的全语言评论数已经超过 25 万条，好评从最初的 79% 升至如今的 95%，PS5 的评论则稳定在 4.77。Steam 最高同时在线从第一天的 71 万，涨到 73 万，78 万，81 万，最终达到了 83 万，在一个月后的今天，还能保持 10 万以上的每日峰值玩家数。除此之外， 全平台中已经有接近 50% 的玩家通关了游戏 。 梁其伟表示，《影之刃零》会持续地优化和打磨， 新的玩法正在研发中 ，而后续的《影之刃》系列故事也会继续讲述下去。《影之刃》系列植根于中国的武侠文化和功夫电影，但他们有充分的信心使它跨越文化的鸿沟，成为全球流行文化的一部分。 IT之家附全文如下： 让所有玩家都有 VI",
-      "image": null,
-      "publishedAt": "2026-11-30T12:37:05.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Ubisoft Launched a Real-Life Assassin's Creed Black Flag Resynced Hunt with a $500,000 Prize",
-      "link": "https://80.lv/articles/ubisoft-launched-a-real-life-assassin-s-creed-black-flag-resynced-hunt-with-a-usd500-000-prize/",
-      "summary": "The company buried real treasures in the Caribbean as part of their Assassin's Creed Black Flag Resynced in-game hunt.",
-      "image": "https://cdn.80.lv/api/upload/post/42432/images/6b0d6cb80fc68/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T12:31:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "205 款游戏获批，国家新闻出版署公布 11 月国产网络游戏审批名单",
-      "link": "https://www.ithome.com/1/034/709.htm",
-      "summary": "IT之家 11 月 30 日消息，今日，国家新闻出版署公布 2026 年 11 月份国产网络游戏审批信息，共 205 款游戏获批。本次过审游戏涵盖移动、客户端及网页等多平台，包括网易《雾海之下》、电竞题材《美职篮冠军传说》等作品，完整名单可查看正文。 IT之家附 2026 年 11 月份国产网络游戏审批信息如下： 序号 名称 申报类别 出版单位 运营单位 批复文号 出版物号 批准时间 1 傲剑至尊 移动 吉林音像出版社有限责任公司 深圳君娱网络科技有限公司 国新出审〔2026〕2796 号 ISBN 978-7-498-17975-3 2026 年 11 月 30 日 2 白色幻想 移动 广东海燕电子音像出版社有限公司 广州逸游科技有限公司 国新出审〔2026〕2797 号 ISBN 978-7-498-17976-0 2026 年 11 月 30 日 3 保卫防线 移动-休闲益智 杭州盛",
-      "image": null,
-      "publishedAt": "2026-11-30T12:26:58.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "市场监管总局：17.7 万名外卖骑手加入食品安全监督员队伍",
-      "link": "https://www.ithome.com/1/034/708.htm",
-      "summary": "IT之家 11 月 30 日消息，国家市场监督管理总局官方账号“市说新语”今日发文，今年 6 月以来， 全国有 17.7 万名外卖骑手加入食品安全监督员队伍 ，用“随手拍”的形式，把取餐间隙发现的“后厨脏乱差”“疑似使用不安全原材料”“厨师操作不规范”等问题线索上报给外卖平台。 IT之家获悉，据统计，共治活动开展以来， 各地市场监管部门共核查处置外卖骑手举报问题线索 8.4 万个 。 据介绍，为提升外卖骑手“发现问题”的能力，各地市场监管部门通过印发“明白纸”、开设“小哥课堂”等方式，帮助骑手快速掌握识别后厨环境卫生、门店违规经营等常见问题的基本方法，做到“ 会看、会报、会配合 ”。 下一步，市场监管总局将对各地共治活动的典型做法和经验进行总结， 探索建立网约配送员担任食品安全监督员长效化制度 ，让外卖骑手的“随手拍”成为“放心外卖”的重要保障之一。",
-      "image": null,
-      "publishedAt": "2026-11-30T12:23:53.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "小米米家冰箱巨能装 Pro 508L 系列预售：十字门 / 法式门可选，2799 元起",
-      "link": "https://www.ithome.com/1/034/706.htm",
-      "summary": "IT之家 11 月 30 日消息，小米米家冰箱巨能装 Pro 508L 系列今日开启预售，提供十字门 / 法式门两款可选，到手价分别为 2799 元和 2999 元。 该机产品尺寸为 792×597×1925mm（宽 × 深 × 高），采用底部散热，可与 60cm 深的橱柜齐平嵌入，总容积 508L。 官方称，其冷藏室与冷冻室各配一套独立蒸发器和风机，风路分开走，冷藏室不会再串上冷冻室的味道；双系统同时让冷藏室维持较高湿度，叶菜存放几天也不容易打蔫。 冷藏室采用离子主动净化，官方给出的数据是 3 分钟净味、2 分钟除菌 ，对大肠杆菌等目标菌的除菌率最高 99.9999%；冷冻室另配银离子抗菌模块，官方标注抗菌率 99.99%。 冷冻室支持 -30℃ 深冷瞬冻 ，官方称可让食材快速通过冰晶生成带，减少化冻时的血水；中部为三档变温空间，干货、母婴、零度三种模式分别对应茶叶干货、母乳辅食和短期存",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/bd7efce9-f3f3-485d-8364-8e528fbefc98.png",
-      "publishedAt": "2026-11-30T12:15:51.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "消息称三星电子明年智能手机生产目标暂定为约 2.5 亿台，较今年出货量增加近 10%",
-      "link": "https://www.ithome.com/1/034/705.htm",
-      "summary": "IT之家 11 月 30 日消息，据韩媒 ETNews 今日报道，业界消息透露， 三星电子近期将 2027 年度智能手机生产计划暂定为约 2.5 亿台规模 ，并分享给了供应商。 业界预计， 三星电子今年的年度智能手机出货量为 2.3 亿台左右 。根据三星电子告知供应商的计划，明年的出货规模将在此基础上增加近 10%（8.7%）。不过，这未能达到去年底三星电子设定的 2026 年生产目标值（2.6 亿台）。 三星电子比去年设定的今年目标值小幅下调了预期，使其更贴合实际。但业界认为，尽管存在全球智能手机市场增长放缓、存储芯片等零部件价格上升等外部不确定性， 三星设定的目标依然高于市场预期 。 三星电子今年因存储芯片价格急剧上涨和其他原材料价格上升相叠加，正在经历制造成本上升带来的盈利能力下滑。包含智能手机业务的 MX · 网络事业部在第二季度和第三季度连续分别录得 7,000 亿韩元 （IT之",
-      "image": null,
-      "publishedAt": "2026-11-30T12:10:26.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Persona's Future Needs Young Developers' Voices, Says Kazuhisa Wada",
-      "link": "https://80.lv/articles/persona-s-future-needs-young-developers-voices-says-kazuhisa-wada/",
-      "summary": "Wada said modern games are too big for small teams, so everyone at the studio, including younger developers, should express their opinion on where the series goes.",
-      "image": "https://cdn.80.lv/api/upload/post/42430/images/6b0d67b2e243d/cover_800x800.jpg",
-      "publishedAt": "2026-11-30T12:10:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "L3 级架构，是长期主义的起点",
-      "link": "https://www.ifanr.com/1696749?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "好的智能汽车，不该只在发布会上「聪明」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": null,
-      "publishedAt": "2026-11-30T12:08:06.000Z",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "category": "ai",
-      "categoryLabel": "AI"
     },
     {
       "title": "机核播客节目可以看文字版了【那我问你 26年11月号】",
@@ -974,94 +1335,6 @@
       "categoryLabel": "3D / CG"
     },
     {
-      "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
-      "link": "https://www.ithome.com/1/034/703.htm",
-      "summary": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。 IT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。 通用要求方面， 两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验 ，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。 同时，这些岗位要求应聘者理解模型训练与优化的基本原理、 精通 Prompt Engineering （提示词工程）和 Vibe Coding（氛围编程） ，对 AI Agent 领域有真实的热情，持续关注前沿进展。 细分要求方面，办公 Agent 岗位需要对工作任务中的知识创造、信息表达与设计美学有深入理解和独到追求，",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/4ebb4308-49b2-47e6-868e-c3aba17be170.jpg",
-      "publishedAt": "2026-11-30T11:49:01.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
-      "link": "https://www.ithome.com/1/034/702.htm",
-      "summary": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 大众集团称，IAV 面向的汽车、航空航天、工业设备、能源与国防领域的 SDP 开发与工程转型市场， 2026 年规模约为 698 亿美元 （IT之家注：现汇率约合 4,651.4 亿元人民币） ，预计",
-      "image": null,
-      "publishedAt": "2026-11-30T11:46:58.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
-      "link": "https://www.ithome.com/1/034/701.htm",
-      "summary": "IT之家 11 月 30 日消息，RockstarGames 现已为《GTA6》游戏推送 01.003.000 更新，PS5 版体积 1.178GB，XBOX Series X|S 版约 2.6GB。 本次更新修复了大量 Bug ，涉及玩家行为、搭档行为、NPC AI、商店与服装系统，以及警方和通缉系统等。同时修复多个可能导致支线任务和主线任务无法继续推进的问题。 IT之家附本次更新详情如下： 主要修复内容 修复了所有章节中大量阻碍游戏进度的问题。 修复了可能导致支线任务进度卡住或无法继续推进的问题。 修复了多个导致主线任务无法触发的问题。 优化了游戏重启机制。此前，名为「Catering Truck」的任务可能出现重复触发的情况，导致玩家无法完成任务。现在重启游戏即可解决这一问题。 修复了第三章中，玩家完成「Missing Tourists」任务后无法切换角色的问题。 修复了「It's ",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/14a8a4fa-69d9-4974-bbe6-f3d0ad7d0c12.jpg",
-      "publishedAt": "2026-11-30T11:38:07.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉",
-      "link": "https://www.ithome.com/1/034/698.htm",
-      "summary": "IT之家 11 月 30 日消息，今日下午，博主“HouYin 才会赢”公开发布致歉信，称“本人此前在该微博账号发布的部分微博及评论内容，向广东小鹏汽车科技集团有限公司郑重道歉。” 致歉信称，其在过往多条微博中使用 带有贬损意味的称谓指代小鹏汽车 ，这种表述属于不恰当的侮辱性表述，并非理性客观的行业讨论，也超出正常产品评论的合理边界，客观上对小鹏汽车的品牌形象造成了不良影响。 信中同时更正并道歉称，此前关于小鹏汽车公司的部分陈述存在不实。例如在 2025 年 3 月发布的微博中，关于小鹏汽车“专利技术最少”、小鹏 X9 中保研（C-IASI）碰撞测评成绩以及“抄袭特斯拉”等说法， 均没有事实依据 。 该用户在信中承诺，经过本次纠纷已认识到：在网络公共空间发言时，应当履行审慎核实义务；今后不再发表攻击小鹏汽车的言论，不再使用侮辱贬损性言辞，不再发布未经核实、与客观事实不符的信息。 IT之家附",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/357ab671-46df-41ab-a099-e2d62d357c71.png",
-      "publishedAt": "2026-11-30T11:29:30.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”",
-      "link": "https://www.ithome.com/1/034/691.htm",
-      "summary": "IT之家 11 月 30 日消息，据路透社今天报道，亚马逊现已推出 Quick 系列办公软件，包含文字处理软件 Quick Docs、表格工具 Quick Sheets 和演示文稿工具 Quick Slides，旨在挑战谷歌和微软。 据介绍，Quick 集成表格、文档和演示文稿功能， 号称是“AI 原生办公套件” 。这些软件可使用 AI 智能体完成部分人类工作，例如根据最新数据自动更新内容，或根据全球局势和工作环境的变化重新调整演示文稿。 IT之家注意到，AWS 将于 12 月向客户提供 Quick Docs 预览版，Quick Sheets 和 Quick Slides 将于 2027 年 1 月提供预览版。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/7444b9ce-7399-4870-94ec-1776ae667a0f.png",
-      "publishedAt": "2026-11-30T11:18:44.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "summary": "",
-      "image": null,
-      "publishedAt": "2026-11-30T11:16:32.000Z",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "CounterPoint：中东和非洲智能手机市场 Q3 暴跌 25%，三星苹果份额升至 43%",
-      "link": "https://www.ithome.com/1/034/675.htm",
-      "summary": "IT之家 11 月 30 日消息，CounterPoint Research 发布数据显示， 2026 年第三季度，中东和非洲（MEA）智能手机市场出货量同比暴跌 25% ，跌幅较今年第二季度的 10% 进一步扩大，创下该地区历史上最大单季跌幅，跌幅高于全球市场 20% 的下滑水平。 IT之家从报告获悉，本轮暴跌的核心诱因是存储芯片危机持续发酵。MEA 市场高度依赖入门级机型走量，而存储芯片成本占入门手机物料成本的比例极高，小型厂商缺乏规模化采购能力，无法在适配入门机型的价格下拿到足够芯片，直接被挤出市场。数据显示，“其他”小品牌阵营本季度出货量大幅缩水 45%，近乎腰斩。 在全市场所有品牌出货量均同比下滑的背景下，规模优势成为核心护城河。 三星出货量同比仅下降 5%，市场份额逆势提升 8 个百分点至 34% ，意味着 MEA 地区每售出三部智能手机，就有一部是三星机型，其 Galaxy ",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/e548a7b1-547f-4142-b16d-ea1e8a807a71.png",
-      "publishedAt": "2026-11-30T11:15:38.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "忆联推出消费级 QLC M.2 固态硬盘 AE631，提供 10GB/s 顺序性能",
-      "link": "https://www.ithome.com/1/034/662.htm",
-      "summary": "IT之家 11 月 30 日消息，忆联 (Union Memory) 本月 27 日宣布 AE631 固态硬盘已正式发布。该型号为消费级商用产品， 基于 M.2 2242 / 2280 外形规格 ，采用 PCIe Gen5 ×4 接口，支持 NVMe 2.1 协议。 AE631 基于 4 通道 DRAM-less 主控， 搭配 3600MT/s QLC NAND 闪存 ，可选 512GB / 1TB / 2TB 外形规格。其 2TB 版本顺序写入峰值功耗约 5.6W。待机功耗在 XX mW 级别，Modern Standby 功耗＜2mW。 该固态硬盘提供最高 600TBW 写入耐久，平均无故障时间达 200 万小时。与上一代 Gen4 QLC 产品相比， 其顺序读写性能综合提升 ＞60% ，PCMark 10 得分提升＞25%。 忆联 AE631 512GB 1TB 2TB 最大顺序读取",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/96d6a4c5-3a9b-4c57-bdc8-0e8350e10d39.jpg",
-      "publishedAt": "2026-11-30T11:06:12.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "《坦克世界》国际冠军赛的中国选手们：热爱代代相传",
       "link": "http://www.chuapp.com/article/291800.html",
       "summary": "在从山东开往重庆的路上，大坤觉得自己好像还在开坦克。 &ldquo;虽然说手部动的这个动作不一样，但是你脑子和眼睛要做的事都是一样的，&rdquo;提起每天都得直播玩好几个小时的游戏，大坤说得头头是道，&ldquo;在车况复杂的路上，你需要提前预判，然后做出躲避或者是超车的决定，就跟玩《坦克世界》一样的。&rdquo; 11月28日，2026年《坦克世界》国际冠军赛（WCI）在重庆开赛，作为资深老玩家和被邀请的评论席成员，大坤决定自驾1700多公里前往观赛。出发后，他把行程拍成视频发到抖音，一些玩家看到后专门联系他，甚至从附近赶来见面。 这趟旅程也带着明确的期待，大坤最希望看到中国赛区的无限之旅夺冠，和我说，这是国服&ldquo;最有希望的一支队伍&rdquo;。 无限之旅的选手们庆祝八强赛的胜利 ■ 李文韬：&ldquo;2026对于我来说，是改变之年&rdquo; 大坤提到的无限之旅战",
@@ -1082,94 +1355,6 @@
       "sourceName": "触乐",
       "category": "game",
       "categoryLabel": "游戏"
-    },
-    {
-      "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
-      "link": "http://www.gamelook.com.cn/2026/11/607522/",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/11月23日，主打微缩世界、轻社交探索的二游《开放空间》发布停运公告。官方表示，因运营收入难以覆盖研发与服务器开...",
-      "image": null,
-      "publishedAt": "2026-11-30T11:00:05.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "7999 元：联想 ThinkBook 14 AI 办公本开启预约，酷睿 7 350 处理器",
-      "link": "https://www.ithome.com/1/034/661.htm",
-      "summary": "IT之家 11 月 30 日消息，联想 ThinkBook 14 AI 办公本现已在京东上架， 售价 7999 元 。新品采用英特尔 Wildcat Lake 平台，拥有 16GB 内存。 据介绍，这款笔记本搭载英特尔酷睿 7 350 处理器，拥有 6 核 6 线程，最大睿频 4.8GHz，最高性能释放 30W。配备 14 英寸 16:10 IPS 面板，分辨率为 2.5K，搭配 120Hz 刷新率、100% sRGB 色域和 500nits 亮度。 同时，该笔记本内置 65Wh 电池，支持 USB-C 充电。拥有 2 个 USB-C 3.2 Gen 2x2、1 个 HDMI 2.1、2 个 USB-A、1 个 1GbE 等接口，并具备 SD 读卡器，搭载 16GB DDR5 内存，可选 1TB PCIe 4.0 固态硬盘。 此外，该笔记本采用轻薄设计，重量 1.37kg，最薄处仅 16.",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/168d2e10-da17-4e78-a921-b12a75d60c70.png",
-      "publishedAt": "2026-11-30T10:59:42.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "三星在美国停止 Galaxy Z 折叠屏手机免费更换内屏保护膜活动，将收费 39 美元",
-      "link": "https://www.ithome.com/1/034/660.htm",
-      "summary": "IT之家 11 月 30 日消息，据 sammobile 报道，长期以来，三星一直为 Galaxy Z Flip 和 Galaxy Z Fold 系列折叠屏手机提供一次免费的内屏保护膜更换服务。 这项福利曾让三星折叠屏在维护成本上比 iPhone Duo 更具优势。不过，这项福利即将取消。 三星已发布公告，宣布停止在美国为 Galaxy Z 系列手机提供限享一次的免费折叠屏保护膜更换服务。 自 2026 年 12 月 1 日起，该公司将在美国的三星零售店或授权售后服务商处 收取 39 美元 （IT之家注：现汇率约合 259.9 元人民币） （不含税）的更换费用。 据悉，这项政策变更适用于美国所有 Galaxy Z 系列设备用户，与购机时间无关。目前暂不清楚三星是否会将该政策调整推广至其他国家和地区。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/fad2af9c-f7b7-494b-9fed-f37bff5813c3.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-11-30T10:55:34.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "理想 AI 眼镜 Livis 11 月 OTA 升级：新增自适应音量、录音标记功能",
-      "link": "https://www.ithome.com/1/034/659.htm",
-      "summary": "IT之家 11 月 30 日消息，理想官方今天宣布，理想 AI 眼镜 Livis 11 月 OTA 升级如约而至，本次更新主要带来自适应音量、录音标记功能等新功能。 据官方介绍，更新固件需要将理想同学 App 升至 2.10.0，然后将眼镜固件升至 2.4.35，即可开始体验新功能。 IT之家附本次更新详情如下： 新增「自适应音量」： 眼镜音量可随环境自动调节， 少一次手动调节，多一分顺耳便捷。 新增「录音标记功能」： 录音中长按打点并自动生成摘要， 单击拍照即可关联录音节点， 方便回听时直达重点。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/88c38139-5b37-4c38-b764-99e47b15b1a5.png",
-      "publishedAt": "2026-11-30T10:47:09.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "华硕 ROG 夜魔 98 HE 键盘 V2X 磁轴配置上市，2348.55 元",
-      "link": "https://www.ithome.com/1/034/657.htm",
-      "summary": "IT之家 11 月 30 日消息，华硕 (ASUS) 玩家国度 (ROG) 旗下键盘夜魔 98 HE (Azoth 96 HE) 迎来换装 ROG HFX V2X 磁轴的新版本。这一配置到手价 2,348.55 元， 较搭载 ROG HFX V2 的原版贵上约 50 元 。 ROG HFX V2X 磁轴结合“火山口”轴芯设计和 X 型稳定器结构，带来无晃动的稳定击键表现；内嵌更大尺寸的磁体。其总行程 3.5mm，初始压力 30gf、总压力 45gf，触发点调节精度 0.01mm。 京东 华硕 ROG 夜魔 98 HE 键盘 V2X 白色 2348.55 元 直达链接 京东 华硕 ROG 夜魔 98 HE 键盘 V2X 黑色 2348.55 元 直达链接 ROG 夜魔 98 HE 采用较一般 98/96 配列更为紧凑的设计，配备 1.47\" 全彩 OLED 触摸屏、三向控制旋钮、专用侧键；内",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/71a97f37-e5ca-400d-a2f8-92cf87023272.jpg",
-      "publishedAt": "2026-11-30T10:45:14.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s",
-      "link": "https://www.ithome.com/1/034/656.htm",
-      "summary": "IT之家 11 月 30 日消息，阿里千问大模型今日宣布，Qwen4-Max API 输出速度已提升至 100+ tokens/s ， 价格不变 。 IT之家附 Qwen4-Max API 价格： 输入（缓存命中）：0.5 元 / 百万 Tokens 输入：10 元 / 百万 Tokens 输出：30 元 / 百万 Tokens 据介绍，Qwen4-Max 采用全新的 MoE（混合专家）架构，主干参数规模达到 2.4 万亿，原生支持视觉理解，并提供 100 万 Token 上下文窗口。 相关阅读： 《 2.4 万亿参数阿里通义千问 Qwen4-Max 正式上线：任务成本降低超 60%，后续将开源小尺寸模型 》",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/6851fdf5-67cb-4ecf-9e73-b366c75ce855.jpg",
-      "publishedAt": "2026-11-30T10:43:17.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "消息称苹果 iPhone Duo 折叠屏手机遭遇小幅减产",
-      "link": "https://www.ithome.com/1/034/655.htm",
-      "summary": "IT之家 11 月 30 日消息，据界面新闻从供应链获悉，首代苹果折叠屏手机 iPhone Duo 于 近期遭遇小幅减产 。 一位接近供应链人士表示，尚未看到苹果下调 iPhone Duo 出货目标，如减产属实，以 iPhone Duo 目前的销量而言，不会对苹果整体出货量有什么影响。 据悉，iPhone Duo 今年原定出货目标约为 600 万台；10 月，经一轮加单后其整体出货目标上调至 800 万至 1000 万台，在苹果年出货量中占比不足 5%。 据IT之家此前报道，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23 日正式发售，国行定价 15,999 元起。 据博主 @RD观测 ， 该机型首销期（首销日 + 后三天）国内销量接近 20 万台 ；截至 2026 年第 46 周（11 月 9 日-11 月 15 日），苹果 iPhone",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/ec5b5a22-b176-4b07-87b5-5f1afc8f0ea6.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-11-30T10:32:47.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Keychron G6 HE 鼠标首发上市：光磁微动，内置电池 499 元、换电 599 元",
-      "link": "https://www.ithome.com/1/034/654.htm",
-      "summary": "IT之家 11 月 30 日消息，Keychron（渴创）即将于今晚 20:00 开售鼠标新品 G6 HE。这一型号 率先搭载 MagOptic 磁-光按键微动开关 ，内置电池版首发价 499 元、换电版则是 599 元。 天猫 Keychron G6 HE 鼠标 499 / 599 元 直达链接 G6 HE 采用中大尺寸的对称型模具 ，三维 123.7 × 63 × 41 (mm)， 适合前抓握 / 后抓握 / 趴握 。其配备 350mAh 4.4V 电池，内置电池版质量 42g，换电版无电池 41g、有电池质量 49g。 其 双端配备 Nordic nRF54LM20A 主控 ， 搭配原相 PAW3955 光学传感器 ；微动支持光学模式、磁感模式，Rapid Trigger 精度 0.05mm，触发力度误差 ±1gf；搭配 24 段光学滚轮编码器；支持 8kHz 回报率。 IT之家了解",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/cee7c020-363a-4f4b-98bd-df719111fb44.jpg",
-      "publishedAt": "2026-11-30T10:30:14.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
     },
     {
       "title": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
@@ -1238,28 +1423,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "爆卖240万套！这款“AI当内鬼”的游戏，竟然荣获“国家级大奖”？",
-      "link": "http://www.gamelook.com.cn/2026/11/607505/",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/在2026年韩国游戏大奖的颁奖典礼上，最大的赢家毫无悬念。KRAFTON旗下的《红色沙漠》包揽了包括大奖在内的八...",
-      "image": null,
-      "publishedAt": "2026-11-30T03:59:53.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "游戏大厂猛攻AI，PUBG开发商首曝开源AI大语言模型“Raon-1 Mini”",
-      "link": "http://www.gamelook.com.cn/2026/11/607497/",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/在全球AI竞赛的背景下，韩国处在一个十分尴尬的位置。目前，全球AI竞赛是中美两强争霸，而韩国手里攥着的是内存条。...",
-      "image": null,
-      "publishedAt": "2026-11-30T03:18:38.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "《想要成为影之实力者！Phantom Echoes》简体中文版决定于2027年5月14日发售",
       "link": "https://www.gcores.com/articles/222903",
       "summary": "云豹娱乐股份有限公司今日宣布，由Aiming Inc.（总公司：东京都涩谷区。董事长兼社长：椎葉忠志）所开发的《想要成为影之实力者！》首款家机游戏《想要成为影之实力者！ Phantom Echoes》（以下简称《影之实力者PE》的简体中文版、繁体中文版决定在2027年5月14日与日文版同步发售，并于即日起开放预购。 ▼《想要成为影之实力者！Phantom Echoes》官方网站 https://www.cloudedleopardent.com/game/shadow-garden-pe/zh-hans ■决定于2027年5月14日发售！即日起开放预购！ 以知名动画《想要成为影之实力者！》为题材的首款家机正统轻度肉鸽动作游戏《想要成为影之实力者！Phantom Echoes》决定于2027年5月14日（五）发售。同时，即日起实体版与数字版的各种商品版本也将依序开放预购。另外更有附赠大量豪华",
@@ -1267,17 +1430,6 @@
       "publishedAt": "2026-11-30T03:17:14.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "一边挖小行星，一边碎钞，两款Steam趣味增量游戏杀出重围！",
-      "link": "http://www.gamelook.com.cn/2026/11/607446/",
-      "summary": "【GameLook专稿，禁止转载！】 你重生了，重生在行星撞地球的90天前，这个时候你一没恐慌，二没囤货，三没发朋友圈。你的选择是积极响应政府号召，自带矿镐，甚至分文不取，说小行星...",
-      "image": null,
-      "publishedAt": "2026-11-30T02:17:35.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1304,61 +1456,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "在音乐与故事之间，寻找“韵律”的可能性：机核专访 《韵律源点》开发团队",
-      "link": "https://www.gcores.com/articles/222175",
-      "summary": "自2017年推出以来，由 lowiro 开发的音乐游戏《Arcaea 韵律源点》（以下简称《Arcaea》）已经走过了近十年的时间。与许多以音乐曲库和谱面挑战为核心的音游不同，《Arcaea》通过三维立体的音符轨道、丰富多样的音乐风格，以及与歌曲、角色和游戏机制紧密结合的故事内容，共同构成了一种音游的全新体验。 随着时间推移，游戏不仅积累了越来越丰富的曲目和角色，也逐渐形成了自己的世界观与玩家社区。从最初的设计理念，到如今不断扩展的游戏内容，开发团队 lowiro 对于音游的理解也在持续发生变化。 前不久，我们与《Arcaea》的开发团队进行了一次交流，聊了聊游戏最初的设计灵感、谱面创作的理念、音乐与故事之间的联系，以及团队在多年持续开发过程中积累的经验。 以下为采访正文 Q1. 《Arcaea》最容易让人记住的地方，就是它独特的立体轨道设计。当初为什么会想到用这种方式来呈现音乐游戏？在你",
-      "image": "https://image.gcores.com/6874944e04c033b486e94fc4866eda40-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-30T02:00:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "CDPR放出“豪言”！《巫师4》要当下一个GTA，索尼欣然押注",
-      "link": "http://www.gamelook.com.cn/2026/11/607420/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/在《GTA 6》搅动全球主机与3A市场格局之后，整个行业都在盯着下一个能扛起超大跨度、超大体量旗帜的超级作品，而这一次C...",
-      "image": null,
-      "publishedAt": "2026-11-30T01:45:13.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "借助PSSR2，PS5 Pro越狱主机实现4K120帧游玩《GTA6》",
-      "link": "https://www.gcores.com/articles/222896",
-      "summary": "近日，自制软件开发者 Sword 利用解密的游戏转储文件，成功在 PS5 Pro 上突破了R星原本设置的30帧上限，让《GTA6》以4K120帧运行。他驾驶一辆汽车在繁华的街道上高速行驶作为演示，结果可以说是相当不错。 据悉，虽然帧率未能全程维持在120帧，但大部分时间都保持在100帧以上，只有在驶入车流密集的繁华城区时才会出现掉帧。 Sword 强调，本次的画面直接录制于 PS5 Pro 主机，并未借助PC采集卡插帧。 技术层面上， Sword 利用 PS5 独占的 PSSR 2 先将较低的原生分辨率提升至4K，从而减轻 GPU 负担。然后借助 Lossless Scaling 帧生成技术的兼容层为游戏插入额外画面，将解锁至60帧的运行速率翻倍至120帧。 值得一提的是，后台性能数据显示主机的 CPU 频率整体正常，仅在高负载下偶有波动。同时，GPU温度也处于合理范围。不过整机功耗偏高，",
-      "image": "https://image.gcores.com/6bd640b9c8a4dabcfa8539e07514db33-640-359.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-30T01:10:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "《我带过的最差一届》销量破百万",
-      "link": "https://www.gcores.com/articles/222895",
-      "summary": "游戏工作室顽核社宣布，旗下支持最多8人联机的非对称派对游戏《我带过的最差一届》销量突破一百万份。开发团队表示:「从最初小小的上课偷吃创意，到 Steam 新品节夺冠，再到正式发售迎来超100万位玩家，我们从来没有想过，这间小小的教室，竟然能创造出这么大的奇迹！ 感谢每一位玩家！是你们的每一次游玩、每一声欢笑、每一条评论与建议，让这间教室真正有了生命力。100万份销量，对我们来说不仅是一份成绩，更是一份沉甸甸的信任。而我们能做的，就是继续努力把游戏做得更好！」 除了持续修复问题、优化联机与游戏体验之外，团队还准备了更多有趣的新内容。更新路线图如下：",
-      "image": "https://image.gcores.com/70794cadcfc9b8b5e7fc5689e4dbff18-800-450.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-30T01:00:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "从”裁缝铺”到”深空当铺”，海外华人独立游戏今年特别猛？",
-      "link": "http://www.gamelook.com.cn/2026/11/607407/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/在过去的很长一段时间，国内游戏行业和玩家在面对《以撒的结合》、《杀戮尖塔》、《星露谷》、《空洞骑士》、《吸血鬼幸存者》等...",
-      "image": null,
-      "publishedAt": "2026-11-30T00:34:00.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "本周 Steam 值得关注的游戏 11.30 - 12.06（一）",
       "link": "https://indienova.com/indie-game-news/guide-2026-1130-1206-part-1/",
       "summary": "上周五不少游戏开始了“黑色星期五”促销，不妨看看想买的游戏是否有好折扣喽！本周新发售的游戏也不少，一起来看看吧！",
@@ -1379,28 +1476,6 @@
       "sourceName": "BlenderNation",
       "category": "3d",
       "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "我在这里干什么呢，我不属于这：读书节目《虚拟偶像爱朵露》Vol.1",
-      "link": "https://www.gcores.com/radios/222592",
-      "summary": "本期时间轴制作：猪猪米 我们开始读威廉·吉布森的赛博朋克科幻作品《虚拟偶像爱朵露》，这是“桥三部曲”的第二部。在这部作品中，吉布森描绘了一种有趣的处于技术奇点前的人类社会状态，在这里，著名摇滚明星会爱上网络中诞生的智能，高科技低生活的混乱日常，会呈现出不同的质感。 为了理解这一本成书于1996年的作品，我们可能还需要理解威廉·吉布森的文本风格和他的表达特点，在导读之后，我们会开启这个扑朔迷离的故事，开始我们稀里糊涂的第一期。",
-      "image": "https://image.gcores.com/bdab27186f97ef1f65ee68726005cc47-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-29T15:00:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Vol.272.今年最好恐怖新番霸权的10月番",
-      "link": "https://www.gcores.com/radios/222905",
-      "summary": "10月新番千千万，唯有韭姐成霸权 每周四都戏里戏外带给人背脊发凉的魄力大概很难再找到这样的新番了",
-      "image": "https://image.gcores.com/e2fdcb6e-7f1c-43c3-8a2f-487dc5c79a10-1600-1600.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-29T14:38:43.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
@@ -1436,17 +1511,6 @@
       "categoryLabel": "3D / CG"
     },
     {
-      "title": "玩游戏最爽的，是在游戏里当日子人？【视频播客音频版】",
-      "link": "https://www.gcores.com/radios/222892",
-      "summary": "欢迎回到“核电波”！今天来聊聊为什么我们喜欢在游戏里过日子？ 本期为机核视频播客节目音频版 ，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【 核电波 】 本期主播：Nadya / 西蒙 / Ryoma",
-      "image": "https://image.gcores.com/9fc46621e73b36a04e8756fbf2dc634f-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-29T09:48:23.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Sculpting a Girl Marble Bust Statue in Blender",
       "link": "https://www.blendernation.com/2026/11/29/sculpting-a-girl-marble-bust-statue-in-blender/",
       "summary": "Ryan King shows his entire process for creating this Girl Marble Bust Statue in Blender, in a full tutorial of more than three hours. Ryan King writes: In this tutorial I will show you the entire process of how I create this Girl Marble Bust Statue in Blender. The tutorial includes the entire process, including […] Source",
@@ -1465,17 +1529,6 @@
       "publishedAt": "2026-11-29T06:00:00.000Z",
       "sourceId": "indienova",
       "sourceName": "indienova",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "看BLG夺冠治愈坏情绪，玩《团战经理2》治愈低血压",
-      "link": "https://www.gcores.com/radios/222884",
-      "summary": "本期主播：蛋挞、小朱、野人 先给超游的好朋友知乎游戏吆喝一声～ 12月4号北京和12月6号上海有知名游戏制作人的分享活动～ 想报名的话去知乎搜“游戏制作人大师课”～ BLG夺冠这事儿超游还是挺关注的，之前超播报版块还在稳定更新的时候也没少聊，尤其是小朱和野人，算是电竞赛事很忠实的观众了，现在每周一更又恰逢主播有大作在玩儿，这个选题只能给大作让位了。 除了BLG夺冠，这次蛋老师也带来了《团战经理2》～因为游戏本身体量较小，游戏本来也很难展开撑满一期周六常规节目，所以就跟BLG夺冠拼个盘～并非凑数和仓促结束，望评论区勿喷～ 评论点赞转发订阅就是对超游的最大支持",
-      "image": "https://image.gcores.com/8250a650-5202-45af-af76-70d398f2f3b9-640-640.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-29T03:30:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1557,50 +1610,6 @@
       "categoryLabel": "3D / CG"
     },
     {
-      "title": "美国的BUG，核周报 11.28",
-      "link": "https://www.gcores.com/radios/222590",
-      "summary": "本期时间轴制作：佟和 本期要闻：《GTA6》首个发售后补丁 01.002.002 上线；《昭和米国物语》延期至27年10月28日发售；《Exoprimal》将于27年9月停服；《仁王3》DLC第二弹“天草大乱”将于12月17日发；各平台开启黑五特卖；Steam Machine发售后评价不佳且供货紧张；Steam大奖现已开放提名，十款名作角逐“名作堂”大奖等。",
-      "image": "https://image.gcores.com/7c5461e3338425199f98cc53ebf556b3-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-28T15:00:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "从科隆到TGA，《燕云十六声》距离国际奖项“大满贯”还有多远？",
-      "link": "https://www.gcores.com/articles/222877",
-      "summary": "11月18日，TGA 2026公布了今年各大奖项的提名名单。以中国武侠为题材的开放世界游戏《燕云十六声》也迎来了一个好消息——获得了“最佳移动游戏”的提名。 (游戏英文名《WHERE WINDS MEET》) 消息一出，国内外的燕云玩家社区顿时热闹了起来。官方第一时间向玩家们发出了投票邀请，并宣布为国服玩家送上5个「袅袅之音·绑」作为答谢。不少玩家也自发地在社交平台上为游戏拉票，在Reddit上甚至有玩家认为，凭借游戏的内容量与品质，燕子完全是此次“最佳移动游戏”奖项的有力竞争者。 还有玩家已经拿今年科隆游戏展获奖时送出的福利做起了参考，开始琢磨等燕子把TGA的奖杯捧回来，官方究竟得送上多少抽才合适。 (Reddit的玩家评论) 就在同一天，Apple公布的2026年App Store Awards入围名单中也出现了《燕云十六声》的名字，这一次，游戏获得的是“年度iPad游戏”的提名。算上",
-      "image": "https://image.gcores.com/b98c6bb06237802fc04c161a85a53395-5120-2880.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-28T14:02:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "【会员抽奖】《饥饿游戏：收获日出》正在影院热映中，“被迫入局”版后告公布",
-      "link": "https://www.gcores.com/articles/222883",
-      "summary": "电影《饥饿游戏：收获日出》正在影院热映中，今日发布“被迫入局”版后告片，黑密斯被迫成参加系列最残酷的一届饥饿游戏，成为国会区操控下的牺牲品，斯诺总统更以他珍视的爱情与家人安危相要挟，妄图将一切掌控在手中，但黑密斯没有任其摆布，反而点燃了反击的火种，永不放弃抗争到底！ 黑密斯的命运经历牵动无数观众，不少人狠狠共情，竞技场的残酷厮杀幻视在职场中打拼的自己，黑密斯身为普通人却敢于挑战规则令人动容，也让这个角色更加深入人心。影片制作为系列最高规格，IMAX特制拍摄，多种制式将竞技场的美丽与惊险杀机一一呈现，带来极致沉浸的观影体验！海外票房表现大爆，北美首周末票房1.2亿美元，全球首周票房2.25亿美元，是北美影史前传电影首周末开画票房第二。 电影正在热映中，周末不妨走进影院享受一场美丽与残酷交织的视听盛宴！",
-      "image": "https://image.gcores.com/9f9d7bf7304e0cf1b13489e2dbfded4d-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-28T13:41:40.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Blender 5.3 splash screen study: explore the OVERGROWN production file",
-      "link": "https://www.blendernation.com/2026/11/28/blender-5-3-splash-screen-study-explore-the-overgrown-production-file/",
-      "summary": "Blender Studio dissects the Blender 5.3 splash screen file from OVERGROWN, which you can download under a CC-BY license to explore the gouache shader, the fur setup, painterly shadows and compositing. Source",
-      "image": null,
-      "publishedAt": "2026-11-28T12:00:31.000Z",
-      "sourceId": "blendernation",
-      "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
       "title": "触乐本周行业大事：《GTA6》首周末销量预估超4490万份，《蓝色星原：旅谣》流水破亿，年末二游混战正式拉开序幕",
       "link": "http://www.chuapp.com/article/291796.html",
       "summary": "■ 北京市出版版权协会主办的游戏年会在京举行 11月25日，由北京市出版版权协会主办的游戏年会在北京国家会议中心举行，本次年会由北京朝阳国家文化产业创新实验区管理委员会、北京市朝阳区奥运村街道办事处协办，以&ldquo;智汇京游，竞驰新程&rdquo;为主题。 本次年会设置了四场特色配套活动，覆盖产业出海、合规维权、安全防护、政企服务多个维度，在25日下午同步开展。 本次年会是北京市出版版权协会举办的首次年会，集中展示北京游戏产业年度发展成果，畅通政府、企业、属地服务之间的沟通渠道，以平台赋能促进行业协同创新，得到了游戏企业的热烈响应和大力支持，受到了社会各界的广泛关注和良好反响。 ■ 2026北京游戏年会&ldquo;AI+游戏出海&rdquo;主题分享会举行 11月25日下午，2026北京游戏年会&ldquo;AI+游戏出海&rdquo;主题分享会在北京国家会议中心举办。本次活动由北京",
@@ -1630,17 +1639,6 @@
       "publishedAt": "2026-11-28T06:00:00.000Z",
       "sourceId": "indienova",
       "sourceName": "indienova",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "《黎明杀机》展望下个十年，《暗黑地牢 II》揭晓新DLC内容",
-      "link": "https://www.gcores.com/articles/222871",
-      "summary": "WePlay 展会期间，《黎明杀机》与《暗黑地牢 II》分别带来主舞台特别活动，公开游戏后续计划与全新内容。《七日杀》及 Behaviour Interactive 旗下多款游戏也在现场与玩家见面，开发者交流、签名等活动反响热烈 11 月 21 日至 22 日，Behaviour Interactive 携《黎明杀机》、《暗黑地牢》和《七日杀》团队亮相 WePlay 上海 C20 展位，与中国玩家交流。 《暗黑地牢 II》公开《The Butcher’s Asylum》完整预告 11 月 21 日，Red Hook Studios 在 WePlay 主舞台首次公开了《暗黑地牢 II》全新付费 DLC《The Butcher’s Asylum》的完整预告片，并展示了加长实机演示。DLC 计划于 2027 年初推出，将率先登陆 PC，之后登陆主机平台。 《The Butcher’s Asylu",
-      "image": "https://image.gcores.com/7fc6f754bb9ff7e59bcc2ebfaa8acc01-465-262.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-      "publishedAt": "2026-11-28T02:00:00.000Z",
-      "sourceId": "gcores",
-      "sourceName": "机核",
       "category": "game",
       "categoryLabel": "游戏"
     },
