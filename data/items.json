@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:51:21.116Z",
+  "generatedAt": "2026-12-19T19:47:00.668Z",
   "total": 149,
   "promoFiltered": 4,
   "promoDroppedTitles": [
@@ -31,122 +31,243 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1481,
-      "ms": 235
+      "ms": 163
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 277
+      "ms": 298
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 148
+      "ms": 190
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 121
+      "ms": 229
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 1889
+      "ms": 1161
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 20,
-      "ms": 658
+      "ms": 1065
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
       "count": 57,
-      "ms": 325
+      "ms": 471
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 489
+      "ms": 591
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 689
+      "ms": 417
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 225
+      "ms": 91
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 19,
-      "ms": 1617
+      "ms": 1150
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1592
+      "ms": 1334
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 1169
+      "ms": 816
     },
     {
       "id": "gamelook",
       "name": "GameLook",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 3596
+      "ms": 1996
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 433
+      "ms": 579
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 605
+      "ms": 862
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 382
+      "ms": 414
     }
   ],
   "items": [
+    {
+      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+      "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
+      "publishedAt": "2026-12-19T19:41:29.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+      "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a flattening statement that presupposes all 3DS games look the same, so I should clarify that I do mean this in the sense of how the limitations of the console informed how models had to be",
+      "image": "https://assetsio.gnwcdn.com/moonblade.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-19T18:54:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+      "link": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+      "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went&hellip; on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I got there, it was too late. Everything went white. I had died. Read more",
+      "image": "https://assetsio.gnwcdn.com/raft-the-deep.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-19T17:55:10.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "This is why he sounds so familiar...",
+      "link": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
+      "summary": "Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-he-sounds-so-familiar-1.png",
+      "publishedAt": "2026-12-19T17:48:19.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+      "link": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore problem) the event has been flooded with submission, drastically reducing visibi",
+      "image": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-19T16:52:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
+      "link": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
+      "summary": "Kohei Horikoshi is writing an original story for the next My Hero Academia movie",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11939803/My_Hero_Academia_Season_3.jpg",
+      "publishedAt": "2026-12-19T16:23:24.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
+      "link": "https://www.ithome.com/1/044/633.htm",
+      "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘密。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/53f3f1ec-9a0d-45a8-85e1-381767c2e097.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-19T16:05:13.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
+      "link": "https://www.polygon.com/indie-release-date-gta-6-murals/",
+      "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg",
+      "publishedAt": "2026-12-19T16:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Jet Engine Test – Made in Blender",
+      "link": "https://www.blendernation.com/2026/12/19/jet-engine-test-made-in-blender/",
+      "summary": "DemNikoArt made a short animation of a jet engine test to see if his new jet engine rig holds up in a real animation scenario. A breakdown video shows how it came together in Blender and DaVinci Resolve, from procedural jet fire and particle simulations to camera shake, sound design and compositing, and a separate tutorial covers rigging the flexible jet nozzle. Source",
+      "image": null,
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "sourceId": "blendernation",
+      "sourceName": "BlenderNation",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "summary": "想成为死前发财的游戏界梵高。",
+      "image": null,
+      "publishedAt": "2026-12-19T15:59:08.000Z",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "summary": "没拍到的东西，也能被AI猜出来了！",
+      "image": null,
+      "publishedAt": "2026-12-19T15:56:44.000Z",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
     {
       "title": "Naruto Officially Returns With New Manga Release In 2027",
       "link": "https://www.polygon.com/naruto-shadow-rising-2027/",
@@ -157,6 +278,17 @@
       "sourceName": "Polygon",
       "category": "game",
       "categoryLabel": "游戏"
+    },
+    {
+      "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+      "link": "https://www.ithome.com/1/044/632.htm",
+      "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。 这位网友 一共拿 6 个汽车故障案例考了考 Astra，结果 5 个一次答对 ，唯一没答对的那个，正确答案也出现在了第二候选项里。 笑死，硅谷的 AI 人才争夺战，怎么还打到汽修城去了？？？随着越来越多网友加入测试， 玩法就像线面繁殖一样发展得逐渐离谱起来。 还有网友让 GPT-6.3 Astra 手搓了一个去马赛克工具，尝试还原肉眼已经难以辨认的聊天记录。吓得不少人紧急提醒，以后发截图打码，最好直接拿黑色块盖严实了",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a76b2dd7-f396-49a5-b2f2-17aa45eb4780.png",
+      "publishedAt": "2026-12-19T15:40:38.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
     },
     {
       "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
@@ -412,17 +544,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming",
-      "link": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
-      "summary": "Pulp Fiction is leaving Paramount Plus in December, a week after Tarantino’s Cliff Booth movie hits Netflix.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdpufi_ec066.jpg",
-      "publishedAt": "2026-12-19T13:45:16.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
       "link": "https://www.ithome.com/1/044/606.htm",
       "summary": "IT之家 12 月 19 日消息，科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售， 预售到手价 657 元 。 这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。 这款产品支持磁吸贴附手机背面进行近场拾音，也可放置在会议桌面完成常规现场录音；机身底部有小型显示屏，可直接查看录音时长、状态与剩余电量；录音完成后，支持有线与 Wi-Fi 两种方式同步。 作为演示器，AM60 支持空中鼠标操作，可在没有桌面平面时直接控制大屏光标；同时内置红色物理激光，适用于幕布投影等传统汇报场景。 机身顶部采用触控滑动区域替代传统滚轮，可通过手指上下滑动实现页面滚动。 这款鼠标采用三模连接：蓝牙、2.4G 接收器与 USB Type-C 有线，内置 400mAh 可充",
@@ -443,17 +564,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch",
-      "link": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
-      "summary": "If you miss characters from the Star Wars sequel trilogy, like Rey, Kylo, and others, 'Legacy of Skywalker' is just the treat you’re looking for.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16026025/ep8_ff_006225_8c6a1dd3.jpeg",
-      "publishedAt": "2026-12-19T13:00:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "泰坦军团 34 英寸 21:9 1440P 150Hz 显示器 C34A1Q Plus 开售，到手 999 元",
@@ -522,17 +632,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says",
-      "link": "https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/",
-      "summary": "Vince Gilligan offers an update on his sci-fi Apple TV series Pluribus.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pluribus.jpg",
-      "publishedAt": "2026-12-19T12:30:16.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "复旦大学把电池做成“面条”：吃下去就能给体内医疗设备供电，成果登 Science",
       "link": "https://www.ithome.com/1/044/596.htm",
       "summary": "IT之家 12 月 19 日消息，复旦大学彭慧胜院士、孙雪梅教授团队提出了一种“以吃供电”（eat-to-power）的全新体内供电策略，开发出一种柔性、可吞服、可降解的锌–金“电池面条”（B-noodle）。相关成果于 12 月 17 日发表在 Science 上。 这种电池直径仅为 1 mm，长度为 5 cm，每天可提供超过 11 mWh 的电能，最高可达主要临床植入式电子器件能量需求的 18 倍。 通过磁性靶向连接、稳定放电以及耗尽后的自主脱离与降解，实现体内医疗器件的接力式供电，有望将器件整体体积缩减多达 90%。 研究团队进一步在动物模型中验证了其在心脏起搏、胃动力恢复、炎症性肠病治疗等六种医疗场景中的应用潜力。 受人体进食补能启发，研究团队设计出细长柔软的“电池面条”。吞服后，它沿消化道移动，借磁力主动连接体内医疗器件并供电；电量耗尽后降解脱离，自然排出。此时只需再次摄入新的“",
@@ -553,17 +652,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
-      "link": "https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/",
-      "summary": "Level-5's Professor Layton and the New World of Steam embraces AI as Nintendo issues strict new eShop guidelines",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
-      "publishedAt": "2026-12-19T12:00:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
@@ -918,24 +1006,13 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "合作两年后告吹，曝现代、通用取消联合汽车开发计划",
-      "link": "https://www.ithome.com/1/044/522.htm",
-      "summary": "IT之家 12 月 19 日消息，据韩媒每日经济新闻消息，原定 2028 年起年产 80 万辆的现代汽车与通用汽车联合新车平台开发计划告吹。 据汽车行业 15 日消息，现代汽车已终止了与通用汽车合作开发面向北美市场的电动商用货车项目，并终止了负责开发团队的相关工作。 据IT之家此前报道，2024 年 9 月，现代汽车集团会长郑义宣与通用汽车董事长玛丽 · 博拉（Mary Barra）签署谅解备忘录， 双方合作正式启动 。但由于迟迟未能敲定美国工厂选址，供应商遴选及量产筹备工作一再推迟。 报道还提到，此前计划针对拉丁美洲市场联合开发混合动力 SUV 及乘用车的方案也已被放弃。现代汽车曾为此次合作投入了大量精力，甚至在去年 9 月专门成立了一个名为“Project Forest SA”的业务部门，负责管理与通用汽车的合作事宜。双方曾寄望通过此次合作来降低前期的开发成本。 然而，随着今年市场重心",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/afaf5e48-1ceb-43a7-adba-1f3d617d175b.jpg",
-      "publishedAt": "2026-12-19T07:59:29.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起",
-      "link": "https://www.ithome.com/1/044/521.htm",
-      "summary": "IT之家 12 月 19 日消息，迈从 Ace 68 V2（超竞版）电竞磁轴键盘推出“疾影黄”配色，提供环诺 / 星环磁轴与 TTC / 宝马磁轴两个版本，首发到手价 234.25 元起。 IT之家注意到，该机采用 68 配列，配备雾透拼色键帽与 磨砂金属装饰条 ；连接方式为有线连接。内部填充由铝合金定位板 + 硅胶夹心 + 纤维轴下垫 + PET 底垫 + 底棉 + 硅胶底垫组成。 性能方面，该机定位精度 0.001mm， 回报率 8K ，延迟 0.08ms 赛事级超低延迟；触发行程 0.1-3.4mm，RT 调节范围 0.001-3.4mm，扫描率 256K。驱动为全自研驱动 M HUB 2.0（网页版 / 客户端），校准方式为自适应动态校准 2.0， 支持 RT 按键 。 灯光方面，该机采用下灯位，支持约 1600 万色 ARGB；高级按键支持 RS、SOCD、DKS、MT、TGL。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1504453a-5330-4c47-b4bd-630307f02ba2.png",
-      "publishedAt": "2026-12-19T07:56:59.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "summary": "",
+      "image": null,
+      "publishedAt": "2026-12-19T07:39:59.000Z",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
       "category": "ai",
       "categoryLabel": "AI"
     },
@@ -973,28 +1050,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": null,
-      "publishedAt": "2026-12-19T01:49:53.000Z",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-      "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": null,
-      "publishedAt": "2026-12-19T00:50:02.000Z",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "《薇妮巴一家》的文化叙事",
       "link": "https://indienova.com/indie-game-development/gdc-lore-don-t-tell-a-guide-for-telling-culturally-rooted-stories-like-venba/",
       "summary": "普及文化的意图反而会带来更差的叙事效果。此时的故事与情节中出现了两个目标，不仅要让角色塑造合理，还要普及文化知识，但其实你完全可以只专注于讲故事。",
@@ -1004,17 +1059,6 @@
       "sourceName": "indienova",
       "category": "game",
       "categoryLabel": "游戏"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "image": null,
-      "publishedAt": "2026-12-18T23:43:27.000Z",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "ai",
-      "categoryLabel": "AI"
     },
     {
       "title": "007 First Light sequel announced in conjunction with Amazon MGM",
@@ -1611,28 +1655,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
-      "link": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-      "summary": "The Long Dark developers Hinterland have released the first chunky in-game footage of their survival sim sequel, Blackfrost: The Long Dark 2. Echoing the original game's mood-establishing Kickstarter videos, the new 20 minute trailer is all about the art and science and peril of building a fire. It also introduces us to the Columbia Basin, a 36 square kilometre expanse of forests and abandoned bui",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-17T12:30:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Nothing in 2026 reignited my appreciation for play like the train acrobatics of Denshattack",
-      "link": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
-      "summary": "This next door slides open sideways, perfectly timed to the second and with a strangely keen, almost affectionate sense of mechanical fidelity. Truly, this is a place for those who appreciate a good Limited Express. You like it? Same. Nothing lifts the spirits like the rumble of passing track. Now, grab that handrail while we bust some some 720 Impossibles. It's Denshattack! Read more",
-      "image": "https://assetsio.gnwcdn.com/Denshattack-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-17T12:00:10.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting",
       "link": "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/",
       "summary": "Sky Forge by Oddwave Lab is a free browser tool that generates physically lit orbital space skies and exports a ready-to-import lighting kit for Cycles. Source",
@@ -1642,17 +1664,6 @@
       "sourceName": "BlenderNation",
       "category": "3d",
       "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
-      "link": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
-      "summary": "More than 160 workers at Hardspace: Shipbreaker studio Blackbird Interactive have unionised with the CWA (Communications Workers of America) Canada, in a move the staff have outlined is largely about ensuring the worker-friendly practices the company have developed stay in place going forwards. Read more",
-      "image": "https://assetsio.gnwcdn.com/hardspace-shipbreaker-blackbird-take-full-ownership-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-17T11:31:20.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "Material Lighting Nodes: full control over light in EEVEE",
@@ -1671,17 +1682,6 @@
       "summary": "Autotroph, the team behind Superhive and CG Cookie, has launched two new ways to give Blender artists tools and training this holiday season. Source",
       "image": null,
       "publishedAt": "2026-12-16T21:20:09.000Z",
-      "sourceId": "blendernation",
-      "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting",
-      "link": "https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/",
-      "summary": "WHIK Studio is a free node-based compositor with a live bridge to Blender: two nodes, BlenderLive and BlenderPasses, pull a running Blender session straight into the comp, so you don't have to export and re-import renders for every change. Whik Lab, a one-person studio in Seoul, made it for Windows and Linux. Source",
-      "image": null,
-      "publishedAt": "2026-12-16T16:00:00.000Z",
       "sourceId": "blendernation",
       "sourceName": "BlenderNation",
       "category": "3d",
