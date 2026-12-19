@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:47:00.668Z",
+  "generatedAt": "2026-12-19T22:58:32.243Z",
   "total": 149,
   "promoFiltered": 4,
   "promoDroppedTitles": [
@@ -31,122 +31,188 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1481,
-      "ms": 163
+      "ms": 195
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 298
+      "ms": 243
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 190
+      "ms": 83
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 229
+      "ms": 99
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 1161
+      "ms": 2082
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 20,
-      "ms": 1065
+      "ms": 1377
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
       "count": 57,
-      "ms": 471
+      "ms": 636
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 591
+      "ms": 463
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 417
+      "ms": 487
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 91
+      "ms": 190
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 19,
-      "ms": 1150
+      "ms": 1530
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1334
+      "ms": 1480
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 816
+      "ms": 1299
     },
     {
       "id": "gamelook",
       "name": "GameLook",
       "ok": false,
-      "error": "HTTP 502",
-      "ms": 1996
+      "error": "The operation was aborted due to timeout",
+      "ms": 20001
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 579
+      "ms": 724
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 862
+      "ms": 614
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 414
+      "ms": 765
     }
   ],
   "items": [
+    {
+      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "link": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+      "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a \"couch-like\" party game that is, for some reason, an indie version of Konami's slightly niche PS1 ",
+      "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-19T22:55:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "link": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your health, and if you want to make any progress, you gotta spend that moola. Read ",
+      "image": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-19T21:33:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+      "link": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
+      "summary": "Now that we know we can have even more pop stars in our CDPR games, it's time to get Chappell Roan on the phone for the Cyberpunk 2077 sequel.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg",
+      "publishedAt": "2026-12-19T21:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "image": null,
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "image": null,
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
+      "link": "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released/",
+      "summary": "The Blender Foundation released Blender 5.2.6 LTS and Blender 4.5.18 LTS. Both are maintenance updates with bug fixes only. Source",
+      "image": null,
+      "publishedAt": "2026-12-19T20:00:00.000Z",
+      "sourceId": "blendernation",
+      "sourceName": "BlenderNation",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
     {
       "title": "Megabonk Creator Finally Reveals Their Secret Identity",
       "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
@@ -509,17 +575,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
-      "link": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
-      "summary": "Avengers: Doomsday features a variety of interesting team-ups of Marvel heroes. These are the five best",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-18-at-2-43-02-pm.jpg",
-      "publishedAt": "2026-12-19T14:00:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "179 元利民 M16 BLACK 机箱发售：270° 海景房无立柱设计",
@@ -1006,17 +1061,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "link": "https://www.qbitai.com/2026/12/517999.html",
-      "summary": "",
-      "image": null,
-      "publishedAt": "2026-12-19T07:39:59.000Z",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "从“看不见的手”到自动化工厂：漫谈模拟经营游戏数十年演变（上）",
       "link": "https://indienova.com/indie-game-review/from-invisible-hand-to-automated-factories-simulation-games-overview-part-1/",
       "summary": "为什么我们会如此沉迷于这种建立在系统控制与资源榨取之上的管理快感？",
@@ -1026,17 +1070,6 @@
       "sourceName": "indienova",
       "category": "game",
       "categoryLabel": "游戏"
-    },
-    {
-      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
-      "link": "https://www.ithome.com/1/044/467.htm",
-      "summary": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。 今日双年卡 + 15 天卡仅需 208 元 ，折合 8.5 元 / 月 ，每年仅需 101.9 元 ： 天猫 夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡 折后 208 元 直达链接 夸克目前已经支持 AI Agent 管理网盘，接入后，直接在你的 AI 助手（比如千问、Codex 等）对话框里下指令就行。 例如有些资源，很多网盘链接都是失效的，自己一个一个翻太麻烦，用 AI 则没有这些烦恼。一句指令就能一次性查验几百个链接，直到找到有效的网盘资源，直接转存网盘。 整个过程仅需一句话，非常方便，有兴趣的小伙伴们可以试试看。 会员权益 天猫 夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡 折后 208 元 直达链接",
-      "image": "https://img.ziyuanm.com/d/file/p/2020-08-27/0d8edf922bf69e0b4e0504b47f8343b0.jpg",
-      "publishedAt": "2026-12-19T04:56:44.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
     },
     {
       "title": "不做美少女改做历史名将？和制作组聊聊《卫青传》【视频播客音频版】",
@@ -1633,28 +1666,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing",
-      "link": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
-      "summary": "Creative Assembly have given us our first proper look at Total War: Warhammer 40,000 's Eldar or *grits teeth* Aeldari faction, and to nobody's surprise, the elven coneheads are a bunch of vicious, slippery spooks - never happier than when portalling in from an unguarded angle, or just pounding you to paste with their telekinetically guided artillery. Read more",
-      "image": "https://assetsio.gnwcdn.com/total-war-warhammer-400000-aeldar.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running",
-      "link": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
-      "summary": "Marathon will be getting a trimmed back free version in March 2027, as Bungie carry on trying to juice up its player numbers by making the shooter a more attractive proposition for groups of friends. March'll generally be a big month for Marathon , with an update dubbed Evolved set to bring a new zone and changes to progression. Read more",
-      "image": "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-17T12:49:50.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting",
       "link": "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/",
       "summary": "Sky Forge by Oddwave Lab is a free browser tool that generates physically lit orbital space skies and exports a ready-to-import lighting kit for Cycles. Source",
@@ -1671,17 +1682,6 @@
       "summary": "Physically based rendering made photorealism easy, but it got in the way of stylized, non-photorealistic looks. EEVEE’s new Material Lighting nodes fix that: instead of a BSDF deciding how light hits a surface, you decide what every single light does to your material. Miguel Pozo Cantón explains how the nodes work under the hood and […] Source",
       "image": null,
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "sourceId": "blendernation",
-      "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Superhive and CG Cookie Launch Gift Cards for Blender Artists",
-      "link": "https://www.blendernation.com/2026/12/16/superhive-and-cg-cookie-launch-gift-cards-for-blender-artists/",
-      "summary": "Autotroph, the team behind Superhive and CG Cookie, has launched two new ways to give Blender artists tools and training this holiday season. Source",
-      "image": null,
-      "publishedAt": "2026-12-16T21:20:09.000Z",
       "sourceId": "blendernation",
       "sourceName": "BlenderNation",
       "category": "3d",
