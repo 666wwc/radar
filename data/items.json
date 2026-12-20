@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-20T19:16:42.965Z",
+  "generatedAt": "2026-12-20T23:27:15.211Z",
   "total": 149,
-  "promoFiltered": 2,
+  "promoFiltered": 3,
   "promoDroppedTitles": [
+    "Steam 国区 3.4 元，经典侦探游戏《暴雨》迎 1 折新史低优惠",
     "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
     "【会员抽奖】手绘治愈平台解谜《公主猫物语》Steam冬促迎来史低"
   ],
@@ -29,122 +30,221 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1481,
-      "ms": 222
+      "ms": 422
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 376
+      "ms": 207
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 96
+      "ms": 55
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 108
+      "ms": 125
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 1906
+      "ms": 1835
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 20,
-      "ms": 1385
+      "ms": 1509
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
-      "count": 59,
-      "ms": 440
+      "count": 58,
+      "ms": 630
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 504
+      "ms": 176
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 660
+      "ms": 379
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 194
+      "ms": 168
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 19,
-      "ms": 1582
+      "ms": 1788
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1382
+      "ms": 1641
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 1160
+      "ms": 1308
     },
     {
       "id": "gamelook",
       "name": "GameLook",
-      "ok": true,
-      "count": 31,
-      "ms": 4675
+      "ok": false,
+      "error": "The operation was aborted due to timeout",
+      "ms": 20000
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 530
+      "ms": 558
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 549
+      "ms": 658
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 797
+      "ms": 360
     }
   ],
   "items": [
+    {
+      "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
+      "link": "https://www.ithome.com/1/044/846.htm",
+      "summary": "IT之家 12 月 21 日消息，电影《沙丘 3（Dune：Part Three）》导演丹尼斯 · 维伦纽瓦（Denis Villeneuve）近日接受《洛杉矶时报》采访时表示，影片制作过程中没有使用 AI 技术。 维伦纽瓦明确表示， 虽然电影中包含大量计算机生成图像（CGI），但并未使用 AI 。他同时强调，自己并不反对其他电影制作人使用 AI，也不会简单地将这项技术划分为好与坏，关键在于如何使用。 维伦纽瓦认为，AI 应当被视为一种工具，成为人类创造力的延伸，而不是取代人类创造力。他表示， 如果 AI 最终取代了人类的创作过程，就会产生问题 。 谈及生成式 AI 的创作方式时，维伦纽瓦指出，如果创作者只是坐在电脑前输入提示词，让 AI 自动生成内容，那么整个过程中便缺少学习、知识积累和生活经验。他认为， 这种方式本质上只是对既有作品的重新拼接和重复，而非真正意义上的创造 。 与此同时，",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b5583ab6-968f-4a7e-a091-ec703659e733.png",
+      "publishedAt": "2026-12-20T23:00:14.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟",
+      "link": "https://www.ithome.com/1/044/844.htm",
+      "summary": "IT之家 12 月 21 日消息，想要再次看到 SpaceX 星舰升空，至少还得再等一天。 IT之家注意到，SpaceX 原计划于当地时间 12 月 20 日下午，在美国得克萨斯州南部的星舰基地（Starbase）进行星舰第 16 次试飞。星舰是人类迄今建造的体型最大、推力最强的火箭。然而，就在发射倒计时还剩约 20 分钟时，一场技术故障打乱了这一计划。 SpaceX 发言人丹 · 休奥特（Dan Huot）在当天的发射直播中表示： “我们的推进剂加注系统地面端出现了泄漏，因此今天的发射就此取消。” 在因假期暂停发射活动之前，星舰第 16 次试飞本轮发射窗口还剩两天，分别是当地时间 12 月 21 日（周一）和 12 月 22 日（周二）。SpaceX 计划于当地时间周一再次尝试发射。 该公司当天在 X 平台上发文称：“我们预计很快就能完成维修，计划明天再次尝试发射。” 周一的发射窗口与当",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/06948f60-9200-4ec1-8c91-6714f428c4ba.jpg",
+      "publishedAt": "2026-12-20T22:51:32.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "网易《无限大》App Store 预上架页面曝光：提供高级通行证、月度特权等内购选项",
+      "link": "https://www.ithome.com/1/044/843.htm",
+      "summary": "IT之家 12 月 21 日消息，综合外媒 Push Square 报道，网易《无限大》现已更新 App Store 预上架页面，展示了游戏中部分内购项目的价格。 其中，虚拟货币 Cosmix（金约币）分为 60、300、980、1980、3280 和 6480 单位六档，售价依次为 0.95、4.59、14.99、30.49、50.90 和 99.99 美元 （IT之家注：现汇率约合 671.3 元人民币） 。月度特权标价 4.59 美元 （现汇率约合 30.8 元人民币） ，高级通行证和极限通行证分别标价 9.99 美元 （现汇率约合 67.1 元人民币） 和 18.99 美元 （现汇率约合 127.5 元人民币） 。上述价格在正式上线前仍可能调整。 开发团队曾多次表示， 本作所有角色均可免费解锁，内购仅涉及外观 。不过目前暂不知悉本作“月度特权”、“极限通行证”具体内容信息。 参考I",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/36bbe21a-c0ce-4b9e-96ca-766dfa6ed216.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-20T22:46:28.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "日本全家便利店打印服务遭黑客非法访问，36 万余条信息泄露",
+      "link": "https://www.ithome.com/1/044/842.htm",
+      "summary": "IT之家 12 月 21 日消息，日本全家便利店（FamilyMart）披露，旗下文件打印服务「FamilyMart Network Print」的手机应用相关服务器遭到非法访问，用户通过手机应用上传的部分打印信息可能已经泄露。 据 FamilyMart 披露，12 月 16 日凌晨 5 时左右，相关服务器检测到异常访问行为，并于当天 10 时 25 分实施访问限制，同时修复系统。12 月 17 日上午 11 时左右，运营方进一步发现有证据表明攻击者可能通过非法访问获取了相关信息，因此紧急暂停了手机应用服务。 此次可能泄露的信息包括用于预览的缩略图和打印编号， 共计 36 万 5303 条，涉及用户在 11 月 30 日 14 时 47 分至 12 月 16 日 11 时 40 分期间通过应用上传的部分打印文件 。 其中，缩略图是系统根据用户上传的文件生成的预览图片。如果上传的是多页文件，",
+      "image": null,
+      "publishedAt": "2026-12-20T22:41:42.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
+      "link": "https://www.polygon.com/short-story-games-real-life-schedules/",
+      "summary": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11978691/GRIS___Screen_15.png",
+      "publishedAt": "2026-12-20T22:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": null,
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
+      "link": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
+      "summary": "In Peanuts, it's Sally Brown vs. school",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/collage-maker-11-oct-2023-09-56-pm-1670.jpeg",
+      "publishedAt": "2026-12-20T21:20:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "image": null,
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+      "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "summary": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
+      "publishedAt": "2026-12-20T21:03:51.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
     {
       "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
       "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
@@ -300,17 +400,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "5 Most Unsettling Christmas Horror Movies of All Time, Ranked",
-      "link": "https://www.polygon.com/best-christmas-horror-movies-ranked/",
-      "summary": "Some of the best horror movies that subvert everything you associate with Christmas.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/00002-mpls_snapshot_00-52-52-219.png",
-      "publishedAt": "2026-12-20T15:00:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "以“取悦所有人”为目标的商业IP维持方法，还行得通吗？G君从《复联5》说起",
       "link": "https://www.gcores.com/radios/223432",
       "summary": "本期时间轴制作：西楼 随着《复联5》的上映和《不能说6》在《能不说2026》上满载而归，我有了一个疑问：看似顺理成章的商业IP维护与发展，以及一个文化符号的铸造与形成，如何影响我们的观点和表达？它在未来的空间会有多大呢？带着这样的问题， 我找到了G君，请他为我解答这些困惑。当然，G君又不可免俗地提到了贝塞斯达和黑曜石，这就是另一回事了。",
@@ -333,17 +422,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "One Piece's Next Movie Gets An Official Japanese Release Date",
-      "link": "https://www.polygon.com/one-piece-film-god-valley/",
-      "summary": "We finally know when One Piece Film: God Valley will get its Japanese theatrical release",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/one-piece-film-god-valley-1.png",
-      "publishedAt": "2026-12-20T14:56:57.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
       "link": "https://www.ithome.com/1/044/836.htm",
       "summary": "IT之家 12 月 20 日消息， 英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑” ，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每一个国家，惠及每一位研究人员和学生。如果所有技术都是闭源的，那么开展研究会变得非常困难，在此基础上进行创新也同样困难。对于许多行业而言，开源是参与 AI 革命的必要条件。” 特斯拉 CEO 埃隆 · 马斯克在该帖下方留言表示赞同，称“说得有道理”。 据IT之家了解， 这段视频是黄仁勋今年 3 月出席《Lex Fridman》视频博客的切片 。黄仁勋当时还表示，一方面，业界需要将世界一流的 AI 模型作为专有产品推出；另一方面也需要将 AI 技术广泛普及。 当地时间周五 ，Anthropic 宣布扩大针对 AI 研究的安全限制措施，从下一代 Claude Opu",
@@ -353,17 +431,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "How to Watch The Legend of Zelda Movie Direct and What to Expect",
-      "link": "https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/",
-      "summary": "The Legend of Zelda movie is getting a Nintendo Direct next week which will show the film’s first footage.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legend-of-zelda-movie-logo.jpeg",
-      "publishedAt": "2026-12-20T14:30:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
@@ -899,72 +966,6 @@
       "summary": "IT之家 12 月 20 日消息，据韩国经济新闻报道，当地时间 12 月 17 日，SK 海力士首席执行官郭鲁正在一场面向员工的内部在线活动表示：“尽管近期 DRAM 和 NAND 闪存的现货价格有所下滑，但我们的合约价格并未受到影响。” 他解释称，虽然现货价格出现小幅回落， 但公司包含长期供货协议（LTA）在内的固定交易价格（合约价格）基本保持不变 。 在半导体市场上，通用型 DRAM 的现货价格一直在稳步下跌。市场研究机构 DRAMeXchange 数据显示，17 日，标准 DRAM 产品（DDR4 8Gb 1Gx8）的平均现货价格为 39.36 美元 （IT之家注：现汇率约合 264.2 元人民币） ，较 9 月底的 46.32 美元 （现汇率约合 311 元人民币） 下跌了 15%。该产品的周平均现货价格已连续九周下滑。 NAND 闪存价格也同样走低，以代表性产品 TLC 512G",
       "image": null,
       "publishedAt": "2026-12-20T09:06:51.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本",
-      "link": "https://www.ithome.com/1/044/778.htm",
-      "summary": "IT之家 12 月 20 日消息，据游戏媒体 GamesRadar 今天报道，《GTA3》（侠盗猎车手 III）虽然不是 GTA 系列的第一部作品，也不是世界上第一款开放世界游戏，但该作于 2001 年问世后取得巨大成功，引起游戏业界广泛关注。 据报道，被誉为《生化危机》之父的三上真司也是《GTA3》的粉丝，他对这款游戏爱不释手，甚至恳求过卡普空高管将其引进日本。 三上真司曾表示：“当年我还在卡普空工作室，曾经从海外买来《GTA3》游玩。它实在是太好玩了，我甚至用 VHS 录下了游戏画面，直接去找社长， 恳求他们将这款游戏引进日本 ， 并进行本地化 。” 三上真司没有详细透露那次会面的经过，但卡普空后来确实和 Rockstar 和 Take-Two 达成合作，于 2003 年将《GTA3》引进日本，后来他们还将《GTA 罪恶都市》《圣安地列斯》《LCS》《VCS》《IV》等游戏引入日本。 ",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ead6d545-b096-4326-b9a2-fb4b254efbed.png",
-      "publishedAt": "2026-12-20T09:00:32.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元",
-      "link": "https://www.ithome.com/1/044/777.htm",
-      "summary": "IT之家 12 月 20 日消息，据路虎揽胜官方微信公众号消息，揽胜运动二十周年版（TWENTY Edition）今日正式上市，限量发售 300 台，稀有的暴风橙车色只有 10 台，官方指导价 101.6 万元。 新车带有 TWENTY 纪念标识，前翼子板侧鳃黑色饰条上刻有 TWENTY 字样；配备 23 寸超大铝合金轮毂；座舱内采用 SV 同款运动性能座椅，搭配暴风雪锻碳工艺饰板，饰板上带有橙色 TWENTY EDITION 标识，海报可见全景天窗。海报展示橙红色金属车漆。 IT之家注意到，此前该车已经在海外上市，除了这些特别的装饰，这款车还配备了多项高级配置，包括前排座椅的加热、通风和按摩功能，后排座椅的加热和通风功能。此外，该车还配备了加热方向盘、双区自动空调，以及 18 扬声器的英国之宝 3D 环绕音响系统。该车尺寸为 4946×2047×1822 mm、轴距 2997 mm。 作",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/402a5d87-4c37-417b-80e7-bad9b8ddb59a.png",
-      "publishedAt": "2026-12-20T09:00:23.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国",
-      "link": "https://www.ithome.com/1/044/776.htm",
-      "summary": "IT之家 12 月 20 日消息，中国铁路南昌局集团有限公司今日宣布，12 月 20 日，一列装载 20 个锂电池通用集装箱的专列从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线经海运发往德国。 官方表示，这是 全国首列锂电池通用集装箱专列 ，标志着全国锂电池通用集装箱铁路运输实现 历史性突破 。 通用集装箱作为国内多式联运的主流箱型，保有量大、调配灵活，适配全国大多数铁路货场与港口码头的作业标准，便于公、铁、海多种运输方式的衔接。 据IT之家此前报道，11 月 30 日，国家铁路局、工业和信息化部、国家能源局、中国国家铁路集团有限公司 联合印发《关于加快提升锂电池铁路运输服务保障能力的意见》 ，为使用通用集装箱装运符合要求的锂电池提供了明确统一的技术依据。 据介绍，为保障锂电池通用箱运输顺利实施，中国铁路南昌局集团有限公司联合中铁集装箱运输有限责任公司，严格遵守货物运输管理规定和",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/102681cf-46f0-4fbf-b3d1-ef461c04a352.png?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-12-20T08:52:23.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
-      "link": "https://www.ithome.com/1/044/775.htm",
-      "summary": "IT之家 12 月 20 日消息，Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展移动应用开发能力。 IT之家了解到，Grok Build 云端智能体新增了 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应用程序。智能体能够自主完成应用构建、测试，并提供截图和录屏，方便开发者审查代码更改。该环境还支持 macOS、iPadOS 和 watchOS 应用开发。 同时，Grok Build 在 Linux 平台新增了嵌套虚拟化支持，可运行安卓模拟器，带完整硬件加速。开发者可借助这项功能复现 Bug、验证修复效果，该技术还支持 QEMU、Firecracker 微型虚拟机等工具。 据官方介绍，开发者只需输入一条提示词，协调智能体便会自动规划任务，",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a7548629-6e86-4f7a-8b74-4e9608da5808.png",
-      "publishedAt": "2026-12-20T08:40:54.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%",
-      "link": "https://www.ithome.com/1/044/774.htm",
-      "summary": "IT之家 12 月 20 日消息，元保集团联合清华大学五道口金融学院中国保险与养老金融研究中心发布《中国互联网保险发展报告（2025）》。 IT之家从《报告》获悉，根据中国保险行业协会数据，2025 年，全行业新能源车险保费规模达到约 1900 亿元，同比增长 34.8%， 占车险保费收入比重首次突破 20% 。 《报告》显示，2020 年新能源车险保费规模仅约 220 亿元，随着新能源汽车保有量快速提升以及专属保险制度落地，市场进入加速扩张阶段。此后保费规模由 2021 年的 350 亿元增长至 2024 年的 1409 亿元，2025 年进一步提升至 1900 亿元， 五年复合增长率约 54%，远高于财产保险和车险行业整体增速 。 国家金融监督管理总局数据显示，2025 年前三季度新能源汽车商业险投保率达到 91%， 较燃油车高约 6 个百分点 。《报告》认为，较高的投保率主要来自新能",
-      "image": null,
-      "publishedAt": "2026-12-20T08:34:39.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "任天堂发布游戏《不义联盟 3》NS2 宣传片，2027 年 4 月 27 日登陆 Nintendo",
-      "link": "https://www.ithome.com/1/044/773.htm",
-      "summary": "IT之家 12 月 20 日消息，任天堂发布游戏《不义联盟 3》NS2 宣传片， 本作将于 2027 年 4 月 27 日登陆 Nintendo （本作还将上线 PC、PS5、XBOX Series X｜S）。 据IT之家此前报道，消息称这款作品被定位为 NetherRealm Studios 旗下 DC 格斗系列“ 电影化的最终章 ”。 超人仍深陷失去露易丝 · 莱恩、大都会被毁的阴影，他试图以“绝对统治”消除一切威胁和平的因素。 蝙蝠侠是超人昔日的盟友和朋友。他如今重整分崩离析的抵抗力量，要让生活在“政权”阴影下的世界重获自由。 从简介看，故事延续了系列的“无政府”设定，主线是超人与蝙蝠侠的正面对立。 IT之家注：不义联盟是由 NetherRealm Studios 打造的 DC 漫画改编格斗游戏系列，首作于 2013 年发售，续作《不义联盟 2》于 2017 年推出。 故事设定在平行",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d8aaf65a-11d4-45a9-becb-08b9a3b2bab2.jpg",
-      "publishedAt": "2026-12-20T08:23:45.000Z",
       "sourceId": "ithome",
       "sourceName": "IT之家",
       "category": "ai",
@@ -1642,46 +1643,46 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "玩家震惊！《河洛群侠传2》宣布暂停开发，制作组坦言：“品质未达预期”",
-      "link": "http://www.gamelook.com.cn/2026/12/608990/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/昨天（12月16日），河洛工作室正式发布《关于〈河洛群侠传2〉研发状态说明》，宣布经过慎重评估，团队决定暂停《河洛群侠传...",
+      "title": "itch 一周游戏汇：12月7日-12月13日（上）",
+      "link": "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1207-1213-part1/",
+      "summary": "本期 itch 游戏汇编如期而至，开始阅读，随时试玩，享受时光吧！",
       "image": null,
-      "publishedAt": "2026-12-18T03:00:27.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceId": "indienova",
+      "sourceName": "indienova",
       "category": "game",
       "categoryLabel": "游戏"
     },
     {
-      "title": "G胖再无敌手？V社《Deadlock》从1万逆袭到30万在线，铜牌真能熬成金牌",
-      "link": "http://www.gamelook.com.cn/2026/12/608982/",
-      "summary": "两年时间，足够一款竞技游戏从巅峰跌到关服，也足够一个被判定为“伪赛道”的玩法，重新长成一个真实的长线类型。 Valve旗下的《Deadlock》又火了。2026年10月，这款第三人...",
-      "image": null,
-      "publishedAt": "2026-12-18T02:21:36.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
+      "title": "Head of Halo Studios Pierre Hintze is departing the company",
+      "link": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+      "summary": "Update: Hintze is being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltc141bcfe6189b145/6b241e338552d0c46a29ea17/ss_3696511ddbe8cc4d80706d435f6dbe77620ef64d.1920x1080.jpg?width=720&quality=80&disable=upscale",
+      "publishedAt": "2026-12-17T19:45:00.000Z",
+      "sourceId": "gamedeveloper",
+      "sourceName": "Game Developer",
       "category": "game",
       "categoryLabel": "游戏"
     },
     {
-      "title": "“每天一个版本狂奔”！Unity顾申华：游戏引擎与AI共同演进，Codely如何成为神器",
-      "link": "http://www.gamelook.com.cn/2026/12/608929/",
-      "summary": "过去一年，AI Coding正在快速改变游戏研发的工作方式。从最初让AI帮忙写几行代码，到如今尝试让Agent直接操作引擎、修改资产、运行游戏，甚至完成测试与打包，AI与游戏引擎的...",
-      "image": null,
-      "publishedAt": "2026-12-18T02:11:11.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
+      "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
+      "link": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+      "summary": "Rand co-founded the company in 1987 and has been its CEO ever since.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt216a958fdf3ce3df/6b241993aa4410d9a9e6a9a6/myststeam.jpg?width=720&quality=80&disable=upscale",
+      "publishedAt": "2026-12-17T19:01:00.000Z",
+      "sourceId": "gamedeveloper",
+      "sourceName": "Game Developer",
       "category": "game",
       "categoryLabel": "游戏"
     },
     {
-      "title": "吴玮杰：智谱AI大模型如何玩转游戏开发，让生产力飞升？",
-      "link": "http://www.gamelook.com.cn/2026/12/608936/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/12月17日至20日，2026年中国游戏产业年会落地上海西岸国际会展中心。其中，在17日上午的2026 Unity中国A...",
-      "image": null,
-      "publishedAt": "2026-12-18T02:02:46.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
+      "title": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+      "link": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+      "summary": "Sword Hero is an open world fantasy RPG inspired by the crusty Gothic series, in which you explore a weather-beaten island contested by three factions. You'll visit hardscrabble medieval towns, roam a wilderness of burnable vegetation, and poke into the catacombs. You'll build a reputation with NPCs who follow their own routines across a day-night cycle. You'll break laws and reap the fallout. You",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-162049.png?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-17T17:45:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
       "category": "game",
       "categoryLabel": "游戏"
     },
