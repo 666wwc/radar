@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:44:28.146Z",
+  "generatedAt": "2026-12-23T21:16:21.181Z",
   "total": 149,
   "promoFiltered": 3,
   "promoDroppedTitles": [
@@ -29,123 +29,365 @@
       "id": "openai",
       "name": "OpenAI",
       "ok": true,
-      "count": 1490,
-      "ms": 155
+      "count": 1491,
+      "ms": 203
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 196
+      "ms": 422
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 107
+      "ms": 90
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 41
+      "ms": 95
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 1571
+      "ms": 1702
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 19,
-      "ms": 999
+      "ms": 1285
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
       "count": 58,
-      "ms": 457
+      "ms": 333
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 541
+      "ms": 430
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 435
+      "ms": 960
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 46
+      "ms": 166
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 20,
-      "ms": 1112
+      "ms": 1395
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1544
+      "ms": 1629
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 1118
+      "ms": 1175
     },
     {
       "id": "gamelook",
       "name": "GameLook",
       "ok": true,
       "count": 31,
-      "ms": 2695
+      "ms": 6195
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 267
+      "ms": 718
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 772
+      "ms": 574
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 427
+      "ms": 369
     }
   ],
   "items": [
+    {
+      "title": "5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us",
+      "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
+      "summary": "Avengers: Doomsday featured many offscreen developments that we should have seen in the movie. These are the top five",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-8-54-54-am.jpg",
+      "publishedAt": "2026-12-23T21:01:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+      "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+      "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/manni.JPG",
+      "publishedAt": "2026-12-23T20:47:27.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+      "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+      "summary": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg",
+      "publishedAt": "2026-12-23T20:39:12.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
+      "link": "https://www.polygon.com/cairn-original-prototype/",
+      "summary": "The Game Bakers know how lucky they are to have made Cairn on their own terms.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5_rucksack_blogpost_rappel-1-1024x576.png",
+      "publishedAt": "2026-12-23T20:30:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Fight Demons & Confess Your Sins as a Forsaken Nun in This Blasphemous-Style 2D Survival Horror",
+      "link": "https://80.lv/articles/fight-demons-confess-your-sins-as-a-forsaken-nun-in-this-blasphemous-style-2d-survival-horror/",
+      "summary": "Aria is just a nun seeking salvation in a decaying, violent world.",
+      "image": "https://cdn.80.lv/api/upload/post/42762/images/6b2c25df1e3e9/cover_800x800.jpg",
+      "publishedAt": "2026-12-23T19:49:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "Four horses mystery walkthrough in GTA 6",
+      "link": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
+      "summary": "Here's how to complete the four horses mystery in GTA 6 and where to find the clues to solve it.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg",
+      "publishedAt": "2026-12-23T19:23:08.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed",
+      "link": "https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/",
+      "summary": "Joe and Anthony Russo say Avengers: Secret Wars is on track for a 2027 release, addressing rumors and worries about a potential delay.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg",
+      "publishedAt": "2026-12-23T19:12:55.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "image": null,
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess",
+      "link": "https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/",
+      "summary": "Zelda fans have spent decades arguing about a character in Twilight Princess, and Nintendo's 2027 movie may finally settle the debate",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/link2.JPG",
+      "publishedAt": "2026-12-23T18:38:43.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Cooking recipes list and ingredients in Petit Planet",
+      "link": "https://www.polygon.com/petit-planet-cooking-recipe-list-ingredients-unlock-how-to/",
+      "summary": "Here's a list of Petit Planet recipes, the ingredients, category, and kitchen ppliances required for each, and how to unlock the cooking counter.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-12-23_11-00-53.jpg",
+      "publishedAt": "2026-12-23T18:06:19.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Generate Procedural Fractures In Blender With This Free Tool",
+      "link": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/",
+      "summary": "Jolan Huijskes' generator is finally out.",
+      "image": "https://cdn.80.lv/api/upload/post/42761/images/6b2c0b0dbb289/cover_800x800.jpg",
+      "publishedAt": "2026-12-23T17:55:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer",
+      "link": "https://www.polygon.com/3-body-problem-season-2-full-trailer/",
+      "summary": "3 Body Problem got its first full trailer for season 2, teasing the scope of the Netflix series.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/three-body-problem-s2-official-screenshot-1.jpg",
+      "publishedAt": "2026-12-23T17:41:03.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
+      "link": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/",
+      "summary": "Here's a breakdown on which VIPs are the best choices in the GTA 6 \"Headliners\" mission.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg",
+      "publishedAt": "2026-12-23T17:05:16.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+      "link": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+      "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not ",
+      "image": "https://assetsio.gnwcdn.com/Huang-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-23T16:58:10.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "image": null,
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+      "link": "https://www.ithome.com/1/046/607.htm",
+      "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景 。 今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯 QClaw 产品中心相关业务和部分团队，将调整至云产品六部，而云产品六部则是腾讯另一款 AI 办公智能体 WorkBuddy 产品所属部门。 腾讯官方在 9 月 24 日发布公告， 宣布自公告之日起，停止新用户注册，停止订阅服务购买与续费 。停止运营前，已注册用户、已购买订阅服务的用户均仍可正常使用服务；用户账号内的已有积分有效期不因本次停运调整，可在原有效期内继续使用。 ",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2020e79c-b021-483d-a4af-e5f2673bd338.jpg",
+      "publishedAt": "2026-12-23T16:25:56.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
+      "link": "https://www.ithome.com/1/046/606.htm",
+      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。 IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 10 月，Emoji 被纳入 Unicode 标准；2011 年 iOS 5 加入 Emoji 输入法后，该符号开始在国际市场普及。2023 年，央视财经报道， 研究数据显示我国表情包日发送量达到了 6 亿次左右 。 目前，华为鸿蒙 HarmonyOS 系统终端设备数已破亿。数据显示，HarmonyOS 7.0.0（包含 ",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/86c70f44-ae39-41bb-9fa2-54dc78b41935.png?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-23T16:13:41.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
+      "link": "https://www.ithome.com/1/046/605.htm",
+      "summary": "IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》， 限免截至 12 月 25 日 0:00 。 领取链接： 《Fortune Seller》 IT之家附《Fortune Seller》游戏简介： 以古物为筹码，售卖命运 欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能是你的最后一单，你的时日所剩无几。 你继承了一间落满灰尘的小店，还有堆积如山的债务。房东？冷酷无情。租金？每周都在上涨。你唯一的出路？把合适的宝物卖给对的客人，剩下的交给卡牌来定夺。 游戏特色 实操库存管理 像俄罗斯方块一样摆放古董，充分利用有限储物空间。每一格位置都至关重要，摆放失误甚至会让你付出生命代价。 投其所好，兜售宝物 读懂客人，匹配他们的喜好，赚取高额报酬。契合度越高，收益越丰厚。 塔",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e1eaaab9-5ef8-412e-80f6-119437bd032e.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-23T16:05:22.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Create Low Poly Vehicles",
+      "link": "https://www.blendernation.com/2026/12/23/create-low-poly-vehicles/",
+      "summary": "Ryan King Art shows how to model three low poly vehicles in Blender. Source",
+      "image": null,
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "sourceId": "blendernation",
+      "sourceName": "BlenderNation",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源",
+      "link": "https://www.ithome.com/1/046/604.htm",
+      "summary": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。 演示视频显示，其越狱过程最快约 20 秒即可完成，并能开启系统调试功能、运行 ELF 格式的自制程序。 值得一提的是，虽然 ElNino 支持较新的固件，但目前这套方案尚未实现完整的 Kstuff 和 FPKG 支持。开发者已将项目代码公开在 GitHub 仓库 。 ElNino 基于 PS5 内置浏览器的 WebKit 漏洞开发，无需通过实体游戏光盘触发漏洞。工具运行后会在屏幕日志面板中显示执行过程，并包含 ELF Loader，可用于加载兼容的 Payload。 从目前公开的测试情况来看，PS",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7bd92900-f0a9-41b3-8ee6-fad8f02e9b6d.jpg",
+      "publishedAt": "2026-12-23T15:59:57.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示",
+      "link": "https://www.ithome.com/1/046/603.htm",
+      "summary": "IT之家 12 月 23 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.32 (8395040) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/23-2027/1/22。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.25 版本的微信新增了如下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 4.微信电话界面图标优化，对齐其他端； 5.收到他人使用个人制作红包封面的红包，领取之后右上角新增「我也要制作」； 6.群设置＞查找聊天内容页面优化，新增「已收藏」分类，交易分类右上角新增「",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/57d7c577-f3c6-42d0-8a0d-9bb4d75baf2f.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-23T15:52:44.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
+      "link": "https://www.ithome.com/1/046/602.htm",
+      "summary": "IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无法胜任日常科研工作。 Anthropic 担心，AI 可能发现人类数十年找不到的数学捷径，从而破解现代加密技术。因此这家公司对 Claude 模型在密码学、数论、计算复杂性理论、量子算法等领域的能力施加限制，部分代数几何和组合数学研究也受到波及。 IT之家从原报道获悉，多伦多大学数学教授丹尼尔・利特表示，他给 Opus 5.6 出了一道算术几何题目，然后系统立刻路由为 Opus 5.5。麻省理工学院教授瑞安・威廉姆斯则表示，他尝试过 20 多个历史对话， 只要是和科研沾边的立马被系统拦截 。 瑞士苏黎世联邦理工学院计算机科学博士生贾斯珀・德科宁克透露，他使用 ",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/4212c6de-5ae6-4456-8803-4d1f53611b49.png",
+      "publishedAt": "2026-12-23T15:45:09.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
     {
       "title": "小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业",
       "link": "https://www.ithome.com/1/046/601.htm",
@@ -167,17 +409,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "Obsession Director’s New Movie Looks Like Ghostbusters Meets Poltergeist in First Trailer",
-      "link": "https://www.polygon.com/anything-but-ghosts-first-trailer-curry-barker-obsession/",
-      "summary": "Anything but Ghost's first trailer sets the mood for Obsession director Curry Barker's return to the big screen in May.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/cooper-tomlinson-anything-but-ghosts.jpg",
-      "publishedAt": "2026-12-23T15:32:37.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "小米推出米家高速水离子吹风机 2，预售 269 元",
@@ -257,17 +488,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Avengers: Secret Wars Officially Returns the MCU to a ‘Singular Universe,’ Marvel Boss Says",
-      "link": "https://www.polygon.com/avengers-secret-wars-return-mcu-singular-universe-reset/",
-      "summary": "Avengers: Secret Wars will apparently return the MCU to a more simplified state, ending its multiverse meddling.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-poster.jpg",
-      "publishedAt": "2026-12-23T15:06:07.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "小米雷军拟入局芯片测试设备公司",
       "link": "https://www.ithome.com/1/046/593.htm",
       "summary": "IT之家 12 月 23 日消息，精测电子今日晚间发布公告称，公司控股子公司武汉精鸿电子技术有限公司（以下简称武汉精鸿）为了加快半导体测试设备业务的拓展进度，拟以增资扩股方式引入投资者。 具体来看，武汉精鸿拟引入的投资者为北京小米智造股权投资基金合伙企业（有限合伙）（以下简称北京小米智造基金）、中电科（苏州）人工智能产业股权基金（有限合伙）（以下简称电科）。IT之家注意到 ，北京小米智造基金的实控人是雷军 。 按照协议，武汉精鸿本次拟增加注册资本为 3750 万元，增资价格为每注册资本 6.6667 元，其中精测电子、北京小米智造基金、电科拟分别认缴新增注册资本 1500 万元、1500 万元、750 万元。 本次增资完成后，武汉精鸿的注册资本由 1.50 亿元变为 1.875 亿元，控股股东仍是精测电子，持股比例从 60% 变为 56%。同时，北京小米智造基金、电科此前未持有武汉精鸿的股",
@@ -277,17 +497,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "'Werwulf' Review: Robert Eggers Officially Tops 'Nosferatu' With Darkest Film of All Time",
-      "link": "https://www.polygon.com/werwulf-review-robert-eggers/",
-      "summary": "Everyone is a monster in this twisted folktale",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/willem-dafoe-stars-as-old-hunter-and-hannah-harpin-as-ale-house-serving-girl-in-werwulf.jpg",
-      "publishedAt": "2026-12-23T15:01:19.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "Civilization Meets Slay the Spire in DeckTerra, Now in Early Access",
@@ -332,17 +541,6 @@
       "sourceName": "80 Level",
       "category": "3d",
       "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "All tattoo magazine locations in GTA 6",
-      "link": "https://www.polygon.com/gta-6-tattoo-magazine-locations-where-to-find/",
-      "summary": "To unlock tattoos in GTA 6, you'll need to find their respective magazines around Leonida. Here's where to find every tattoo magazine.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-tattoo-magazines-0.jpg",
-      "publishedAt": "2026-12-23T14:37:50.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "被团队研发药物的受试者夸“配享太庙”，蔡磊回应称真正伟大的是这个科技爆发、和平发展的时代",
@@ -455,17 +653,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "The 10 Worst Games of 2026, Ranked According to Metacritic",
-      "link": "https://www.polygon.com/worst-games-2026-metacritic-scores/",
-      "summary": "2026’s worst-reviewed video games range from promising concepts executed poorly to irredeemable messes.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/agefield-high-rock-the-school.jpg",
-      "publishedAt": "2026-12-23T14:00:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "网易《逆水寒》手游 × 洛天依，海量联动外观、玩法公布",
       "link": "https://www.ithome.com/1/046/580.htm",
       "summary": "IT之家 12 月 23 日消息，网易《逆水寒》手游今日官宣，12 月 25 日， 《逆水寒》× 洛天依联动正式开启 。 12 月 25 日，逆水寒《最美的相逢 ·2027》新年国风虚拟演唱会正式开唱，虚拟歌手【洛天依】将登台演唱《权御天下》，还将在新版本中带来多项联动内容。 玩家参与主题活动，即可将多份联动好礼免费收入囊中，比如洛天依联动头套、专属联动称号与应援动作等。 还有洛天依联动语音包、联动外观等，IT之家附外观图如下： 12 月 25 日版本更新后至 2 月 26 日，权御天下主题时装【权御天下】将限时上架商城， 直售价 280 纹玉（可使用限定纹玉、代金券、半价券） 。 12 月 25 日版本更新后至 2 月 26 日，时装【权御天下】专属天赏发型【溯华风】也将限时上线神石鉴华商城，玩家可使用 1 枚天赏石进行兑换。获取天赏发型后，还将同步解锁稀有发色专属头像【溯华风】。 12",
@@ -508,17 +695,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "Evangelion Is Officially Coming to Sonic Racing: CrossWorlds",
-      "link": "https://www.polygon.com/sonic-racing-crossworlds-evangelion-pack/",
-      "summary": "Sega has announced a new crossover pack for Sonic Racing: CrossWorlds, and this time, Evangelion is entering the racetrack.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sonic-evangelion.jpg",
-      "publishedAt": "2026-12-23T13:47:56.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
@@ -664,17 +840,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Stanley Kubrick’s 159-Minute Erotic Christmas Thriller Is Officially Free to Stream",
-      "link": "https://www.polygon.com/stanley-kubrick-eyes-wide-shut-christmas-movie/",
-      "summary": "Stanley Kubrick’s Eyes Wide Shut turns Christmas into a marital nightmare for Tom Cruise and Nicole Kidman. Watch it for free on Pluto TV.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eyes-wide-shut-christmas-movie.avif",
-      "publishedAt": "2026-12-23T13:00:18.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "游戏帝国S3 Vol.2丨虚拟世界（中）",
       "link": "https://www.gcores.com/radios/221882",
       "summary": "本期时间轴制作：阿机Adji 在互联网尚未普及的年代，曾经有过数以千计的、完全由文字构成的虚拟世界。这些MUD沿着已有的源代码开枝散叶，形成了完全不同的，根本意义上的设计取舍，背后是对于“乐趣”二字内涵的分歧。 这期《游戏帝国》，我们聊聊网络游戏1978-1995年间的探索，以及它们曾经寄托过的那些远超电子游戏所能承载的愿望。",
@@ -752,39 +917,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Twitch Streamer Copied Someone Else's Indie Game Using AI Live",
-      "link": "https://80.lv/articles/twitch-streamer-copied-someone-else-s-indie-game-using-ai-live/",
-      "summary": "Basement to the Sky is still a few months away from launch.",
-      "image": "https://cdn.80.lv/api/upload/post/42751/images/6b2bbb48b5b9c/cover_800x800.jpg",
-      "publishedAt": "2026-12-23T12:15:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Explore Escher-Style Isometric Dungeons in This Zelda-Like RPG",
-      "link": "https://80.lv/articles/explore-escher-style-isometric-dungeons-in-this-zelda-like-rpg/",
-      "summary": "Mazestalker: The Veil of Silenos is a game about being a treasure hunter in a world where everything seems to have been discovered.",
-      "image": "https://cdn.80.lv/api/upload/post/42745/images/6b2bb52096b21/cover_800x800.jpeg",
-      "publishedAt": "2026-12-23T12:12:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
-      "link": "https://www.polygon.com/hollow-knight-silksong-steelslayer-announcement/",
-      "summary": "Team Cherry has announced a free expansion pack for Hollow Knight: Silksong with a mysterious teaser that has fans begging for more.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png",
-      "publishedAt": "2026-12-23T12:11:40.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
       "link": "https://www.ithome.com/1/046/558.htm",
       "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元 （IT之家注：现汇率约合 4,698.68 亿元人民币） ，主要投向处于 AI 热潮中的企业。这一系列举措巩固了英伟达作为行业芯片供应商及核心融资引擎的地位， 使其获得了“AI 央行”的称号 。 Dealroom 数据显示，2026 年英伟达参与了 148 轮企业融资，较 2025 年的 97 轮大幅增长。根据英伟达 12 月 9 日提交的文件（Form 10-Q），在 2027 财年前九个月（2026 年 1 月下旬至 10 月 25 日），其股权证券购买支出达到 581 亿美元 （现汇率约合 3,899.9 亿元人民币） （约 580 亿美元），而去年同期这一数字还不到 50 亿美元。 在具体投向上，英伟",
@@ -803,28 +935,6 @@
       "publishedAt": "2026-12-23T12:00:30.000Z",
       "sourceId": "rps",
       "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "10 Most Valuable Magic: The Gathering Cards of 2026",
-      "link": "https://www.polygon.com/magic-the-gathering-most-valuable-cards-2026/",
-      "summary": "For just $30,000, you too could own one piece of cardboard!",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/emeritus-of-ideation-textless-header-mtg.png",
-      "publishedAt": "2026-12-23T12:00:18.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Marvel’s Wolverine Star Reveals How Ending Sets the Stage for Insomniac’s Rumored X-Men Game",
-      "link": "https://www.polygon.com/wolverine-kiss/",
-      "summary": "Actor Liam Mcintyre explains why state-of-the-art mocap still hasn't cracked smooching",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wolverinekiss-1.jpg",
-      "publishedAt": "2026-12-23T12:00:18.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -977,94 +1087,6 @@
       "summary": "IT之家 12 月 23 日消息，华硕 (ASUS) 稍早前对即将在 CES 2027 发布的 Vivobook S14（国行对应“ a 豆 14 Air S”）笔记本电脑进行了预热。 可以看到，这一机型 “故意”取消了主动风扇 ，转而 仰赖基于均热板的散热系统 。无风扇设计消除了笔电的主要振动和噪声来源之一，带来更静谧的使用体验。 而从侧视图来看，该机型左侧应该是提供了 2 个 USB-C 和 1 个 3.5mm 音频插孔。 相关阅读： 《 日企 mouse 发布无风扇 14\" 笔电：搭载英特尔酷睿 5 320，质量 1.27kg 》 《 英特尔展示无风扇 Wildcat Lake 笔记本电脑参考设计：内置芯片级固态散热，11.3mm 超薄静音 》 《 全球首款 DBD 等离子散热静音笔记本电脑官宣 CES 2026 亮相：无风扇，无臭氧 》 《 Ventiva 无风扇冷却笔记本原型现身",
       "image": "https://img.ithome.com/newsuploadfiles/2026/12/698ac902-61d3-451b-a5f5-e47105843528.jpg",
       "publishedAt": "2026-12-23T10:58:32.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "前理想“智驾一号位”郎咸朋已加盟？新石器回应：不予置评",
-      "link": "https://www.ithome.com/1/046/464.htm",
-      "summary": "IT之家 12 月 23 日消息，今日有传闻称，前理想汽车自动驾驶高级副总裁、被称为理想汽车“智驾一号位”的郎咸朋已在本月入职 L4 级无人配送头部企业新石器，获合伙人级别待遇。 据《上海证券报》报道，新石器内部人士表示， 对此“不予置评” 。 IT之家查询互联网公开资料获悉，郎咸朋本科毕业于沈阳化工学院，2010 年获得沈阳自动化所博士学位，后曾在方正集团和百度任职。2018 年 1 月作为智能驾驶部门首位员工加入理想汽车，主导搭建从 0 到 1 的智能驾驶自研体系。 在 2024 年智能汽车科技大会上，郎咸朋系统阐述了理想汽车自动驾驶的三阶段技术路线（有图 / 轻图 → 无图 NOA → 端到端 +VLM），并提出 AI 时代汽车产品竞争的核心从功能转向能力，同时提出理想汽车计划 2030 年成为全球领先的人工智能企业。 2026 年 2 月有消息称 ，理想汽车高级副总裁、原自动驾驶业",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f714a75e-0c74-4e81-a5fd-77de3280d927.png",
-      "publishedAt": "2026-12-23T10:44:03.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "捷豹路虎请求遭驳回：荷兰法院认定比亚迪钛 7 图片不构成侵权，此前海牙禁令已基本覆盖其诉求",
-      "link": "https://www.ithome.com/1/046/463.htm",
-      "summary": "IT之家 12 月 23 日消息，荷兰鹿特丹地方法院今日发布公告，宣布已于当地时间 12 月 22 日驳回捷豹路虎（JLR）针对比亚迪及其欧洲多家子公司提起的版权侵权及不正当竞争诉讼。 鹿特丹法院认为，海牙地区法院此前已基于外观设计权发布禁令，禁止比亚迪方程豹钛 7（Ti7）在欧盟范围内进口、生产、销售，该禁令已基本能够实现 JLR 此次诉讼希望达到的效果。 在版权侵权问题上，法院初步认定， 比亚迪在 Instagram 和 YouTube 账号上发布的钛 7 图片不构成对 JLR 版权的侵犯。 裁决指出，图片主要呈现的是钛 7 的前脸，而两款车的前脸设计存在明显差异，尤其是头灯：路虎卫士采用圆形头灯，钛 7 则采用横向矩形头灯，两者相似程度不足以认定版权侵权 。法院同时表示，JLR 并不享有 SUV 宽体车型的专有权 。 因此，鹿特丹地方法院认为，捷豹路虎缺乏申请进一步救济的充分理由，其",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/8210deaa-673b-4c3a-99b0-b296fc209d43.png",
-      "publishedAt": "2026-12-23T10:39:50.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-      "link": "https://www.ithome.com/1/046/462.htm",
-      "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。 官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托 自研具身模型能力及具身工业解决方案 ， 在上下料技能跨工位复用方面取得突破 。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。 ▲ G1-D 从边缘提起柔性片材，夹持位置和抬升方向共同影响片材姿态 据介绍，宇树将 Code Agent 与宇树具身模型 结合，让机器人既能按流程作业，也能根据现场变化灵活调整动作。 Code Agent 采用 Code-as-Policy 的方式，把作业顺序、到位检查和重试条件写成可复用的程序。到了抓取和对位环节，程序再调用具身模型。 比如，工件在料盘里转了一个角度，模型会",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b0606611-b92c-4442-b237-7626acc716ca.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-12-23T10:36:26.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "游戏改编电影《愤怒的小鸟 3》「早鸟优先场」内地定档，12 月 26 日-27 日开启限时点映",
-      "link": "https://www.ithome.com/1/046/460.htm",
-      "summary": "IT之家 12 月 23 日消息，游戏改编电影《愤怒的小鸟 3》官方今日宣布将在国内开启超前点映。根据规划， 本片「早鸟优先场」将于 12 月 26 日-27 日全国限时点映开启 、12 月 31 日电影全国上映。 据介绍，在本片中，由杰森 · 苏戴奇斯（Jason Sudeikis）配音的胖红（Red）如今已升级为三个孩子的父亲，面临着前所未有的挑战 —— 育儿。 胖红与炫舞银（Silver，蕾切尔 · 布鲁姆配音）育有三个孩子：由沃克 · 斯科贝尔（Walker Scobell）配音的长子 Glider 是个追求刺激的冒险少年，艾玛 · 迈尔斯（Emma Myers）配音的女儿 June 则是独立且有创造力的青春期少女，而金 · 卡戴珊的儿子 Psalm West 为最小的雏鸟 Olly 献声。 《瑞克和莫蒂》《辛普森一家》等动画作品。剧本由图鲁普 · 范 · 奥尔曼（Thurop V",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e7056387-c416-4924-88b4-ca4de0100c29.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-12-23T10:33:36.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "link": "https://www.qbitai.com/2026/12/519067.html",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "image": null,
-      "publishedAt": "2026-12-23T10:32:35.000Z",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "消息称某厂万级大电池新机暂定 1 月发布：微晶玻璃、金属中框，预计归属 vivo 旗下",
-      "link": "https://www.ithome.com/1/046/459.htm",
-      "summary": "IT之家 12 月 23 日消息，博主 @数码闲聊站 今日发文透露，某厂万级大电池新机暂定 1 月发布。该机主打抗摔耐用， 屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框 。 结合评论区讨论及博主的暗示表情来看， 新机归属 vivo 旗下 。 IT之家注意到，还有网友询问今年是否要回到 2022 年“金属边框少数，塑料边框当道”的时候，博主表示：“蒽， 马上子系性能机都要见到塑料中框了 ，阿蓝这个机子竟然用金属中框……”",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/54ec3e28-70d8-44dc-af0b-84dfc4900cf7.png",
-      "publishedAt": "2026-12-23T10:22:56.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "劳力士向中国用户发出数据泄露通知：姓名、身份证件、腕围等信息或受影响",
-      "link": "https://www.ithome.com/1/046/458.htm",
-      "summary": "IT之家 12 月 23 日消息，多名网友今日在社交媒体表示，自己收到了劳力士上海有限公司发出的个人数据泄露通知。 IT之家了解到，该通知称， 2026 年 12 月上旬 ， 劳力士的系统曾遭未经授权的访问 ，客户个人数据可能涉及其中。可能泄露的个人信息包括姓名、联系方式、身份证件或护照号码、照片、地址、职业、腕围及个人偏好等。劳力士已及时采取应对和补救措施，目前没有迹象表明相关数据遭到滥用。 劳力士提醒客户保持警惕，留意与个人信息有关的任何异常情况。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/fd98f83e-4db1-462c-811c-8cdee2993db7.jpg",
-      "publishedAt": "2026-12-23T10:20:56.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间",
-      "link": "https://www.ithome.com/1/046/457.htm",
-      "summary": "IT之家 12 月 23 日消息，据金融时报报道，麦肯锡正在限制其咨询顾问在 AI 方面的支出。目前，企业正采取措施遏制对这一技术的浪费性使用，以应对飙升的成本。 麦肯锡首席财务官尤瓦尔 · 阿茨蒙（Yuval Atsmon）和全球技术负责人凯特 · 斯马杰（Kate Smaje）已与公司内人工智能使用量最高的前 1% 的员工取得联系， 讨论其使用情况，并探讨是否有削减空间 。 该公司还开发了一个仪表盘，员工可以在其中查看自己消耗的“Token”数量及其对应成本，并将其与同事的使用基准进行对比。 其中一位知情人士表示，今年 1 月至 9 月间，麦肯锡的人工智能 Token 消耗量增长了 30 倍。在此期间， 相关的 Token 支出也增长了约 6 倍 。麦肯锡希望这种增长势头能够放缓，其目标是明年的 Token 支出增长一倍（翻倍）。 在经历了一波鼓励员工使用 AI 的热潮后，企业如今正试",
-      "image": null,
-      "publishedAt": "2026-12-23T10:19:26.000Z",
       "sourceId": "ithome",
       "sourceName": "IT之家",
       "category": "ai",
@@ -1632,17 +1654,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "《哈利波特：魔法觉醒》停服，这次的善后方案算得上体面吗？",
-      "link": "http://www.gamelook.com.cn/2026/12/609141/",
-      "summary": "在中国手游圈，玩家对“停服”似乎已经形成了一种近乎无奈的共识：游戏可以关，但充值进去的钱，未必能拿回来。 翻看过去几年的停运公告，最常见的处理方式是“跨游戏礼包置换”——把账号里剩...",
-      "image": null,
-      "publishedAt": "2026-12-22T00:44:22.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Theo’s Garden: turning Grease Pencil art into a 3D-printed shadow box",
       "link": "https://www.blendernation.com/2026/12/21/theos-garden-turning-grease-pencil-art-into-a-3d-printed-shadow-box/",
       "summary": "Kevin (Kevandram) turned a Grease Pencil animation he made six years ago into an illuminated, 3D-printed shadow box, designed entirely in Blender. He redraws each element as flat Grease Pencil line art from the camera angle he wants, converts the strokes into meshes while keeping the pen pressure (using his free add-on Inkform), and outlines […] Source",
@@ -1681,17 +1692,6 @@
       "summary": "Blenda 4D 1.0 is out: a free, open-source add-on that gives Blender 5.2 and later a motion design layout and workflow. This is its biggest update since the first release. Source",
       "image": null,
       "publishedAt": "2026-12-20T16:00:00.000Z",
-      "sourceId": "blendernation",
-      "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Text Dissolve Effect: grow a snowy title with volumes in Geometry Nodes",
-      "link": "https://www.blendernation.com/2026/12/20/text-dissolve-effect-grow-a-snowy-title-with-volumes-in-geometry-nodes/",
-      "summary": "CG Boost turns a text object into a snow title that grows out of nowhere, using volumes in Geometry Nodes. The text is converted into a volume with a Volume Cube and a Raycast-based density map, then turned back into a smoothed mesh with Volume to Mesh. A gradient driven by an empty wipes the […] Source",
-      "image": null,
-      "publishedAt": "2026-12-20T12:00:00.000Z",
       "sourceId": "blendernation",
       "sourceName": "BlenderNation",
       "category": "3d",
