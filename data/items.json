@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:17:03.662Z",
+  "generatedAt": "2026-12-26T20:48:34.962Z",
   "total": 149,
   "promoFiltered": 3,
   "promoDroppedTitles": [
@@ -30,122 +30,210 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1492,
-      "ms": 207
+      "ms": 196
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 187
+      "ms": 256
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 79
+      "ms": 152
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 101
+      "ms": 73
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 2022
+      "ms": 1205
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 17,
-      "ms": 1272
+      "ms": 995
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
       "count": 60,
-      "ms": 643
+      "ms": 461
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 227
+      "ms": 641
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 1115
+      "ms": 707
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 99
+      "ms": 149
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 20,
-      "ms": 1378
+      "ms": 903
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1614
+      "ms": 1364
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 1197
+      "ms": 783
     },
     {
       "id": "gamelook",
       "name": "GameLook",
-      "ok": true,
-      "count": 31,
-      "ms": 5250
+      "ok": false,
+      "error": "HTTP 502",
+      "ms": 4126
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 795
+      "ms": 529
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 439
+      "ms": 861
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 329
+      "ms": 417
     }
   ],
   "items": [
+    {
+      "title": "Marvel is Officially Rebooting The Hulk in 2027",
+      "link": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
+      "summary": "Marvel has officially announced an all-new Hulk series coming in 2027 after the fallout of the Infernal Hulk saga",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hulk-alex-ross.jpg",
+      "publishedAt": "2026-12-26T19:45:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
+      "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
+      "summary": "The new Harry Potter series premiered on Christmas Day. And it has the author's stamp of approval.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/dominic-mclaughlin_0.jpg",
+      "publishedAt": "2026-12-26T19:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "image": null,
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Heath Ledger’s 132-Minute Medieval Adventure Is Officially Back on Netflix",
+      "link": "https://www.polygon.com/a-knights-tale-heath-ledger-netflix/",
+      "summary": "Now back on Netflix, Heath Ledger’s A Knight’s Tale remains an irresistible blend of medieval adventure, romance, comedy, and classic rock.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21768128/sphe_knights_tale_2001_Full_Image_GalleryBackground_en_US_1484000598764._RI_.jpg",
+      "publishedAt": "2026-12-26T18:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+      "link": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/",
+      "summary": "Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
+      "publishedAt": "2026-12-26T17:00:17.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
+      "link": "https://www.polygon.com/low-commitment-jrpgs/",
+      "summary": "Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/chained-echoes-key-art-cropped.png",
+      "publishedAt": "2026-12-26T16:41:42.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+      "link": "https://www.polygon.com/007-first-light-development-overhaul/",
+      "summary": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch, the studio told Polygon in an interview.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
+      "publishedAt": "2026-12-26T16:36:33.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+      "link": "https://www.ithome.com/1/047/992.htm",
+      "summary": "IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。 领取链接： 《UNBEATABLE》 IT之家附《UNBEATABLE》游戏简介： 《UNBEATABLE》是一款充满日式动画气息的节奏冒险游戏。在这里，你将在舞台上大杀四方，同时真的把舞台砸个稀烂。在节奏玩法中，你只需要两个按键，一个管上，一个管下 – 超级好懂！而复杂的地方就在于真正做到。不要翻车喔。 游戏的一半内容是四处游走，自顾自玩。另一半则需要追上他人。 有个粉红色头发的女孩，名叫节拍 – 也就是你。你有许多事情要操心：警察到处都是，而且还都不明不白就生你的气。不过你也真是的，非要去结交那些明明白白招警察恨的家伙们。不过我懂什么啦？ 去和人们交谈，帮助他们（或者不帮也行，我又不是你老妈！），大办演唱",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/5445c56b-66d3-4521-97f4-889df0484bb9.jpg?x-bce-process=image/format,f_auto",
+      "publishedAt": "2026-12-26T16:05:18.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
     {
       "title": "7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet",
       "link": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
@@ -167,6 +255,17 @@
       "sourceName": "Rock Paper Shotgun",
       "category": "game",
       "categoryLabel": "游戏"
+    },
+    {
+      "title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
+      "link": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
+      "summary": "A procedural Blender reconstruction of the Great Library of Alexandria comes with a Cycles flythrough, an interactive browser walkthrough and a detailed technical breakdown. Source",
+      "image": null,
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "sourceId": "blendernation",
+      "sourceName": "BlenderNation",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
     },
     {
       "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
@@ -224,50 +323,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
-      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
-      "summary": "Check out the free games you can try out this week across all digital platforms.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steam-warhammer-space-marine.jpg",
-      "publishedAt": "2026-12-26T15:20:33.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends",
-      "link": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/",
-      "summary": "While AI has become a common tool in entertainment, consumers are starting to reject it.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
-      "publishedAt": "2026-12-26T15:18:54.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Fortnite Officially Announces Lord of the Rings Crossover with Epic Trailer",
-      "link": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
-      "summary": "Fans can get a first look at the upcoming Lord of the Rings x Fortnite collaboration in the first official teaser.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gandalf-the-white-fortnite.jpg",
-      "publishedAt": "2026-12-26T15:13:35.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Oswald Looks Like Disney's Answer To Coyote Vs. ACME In First Trailer",
-      "link": "https://www.polygon.com/oswald-trailer/",
-      "summary": "The upcoming Disney Plus series also blends animation and live action footage",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/oswald-alternate.png",
-      "publishedAt": "2026-12-26T15:09:44.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
       "link": "https://www.ithome.com/1/047/989.htm",
       "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确方针， 不会在产品中使用由 AI 生成的素材 。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。 IT之家注意到，辻本春弘这一立场与此前的表态保持一致。在 5 月召开的财报说明会上，卡普空曾表示，由于游戏需要提供超越用户期待的体验，因此“作为核心的创造性工作，应当由人工来完成”。 据悉，生成式 AI 被卡普空定位为一种辅助工具，用于信息收集、生成参考资料、错误检查以及整理会议记录等环节。 目的是缩短处理常规业务所需的时间 ，从而让创作者能有更多时间投入到创造性的工作中。",
@@ -288,17 +343,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "Crave's Hit Drama Teases Season 2 With a First Look and a 2027 Release",
-      "link": "https://www.polygon.com/heated-rivalry-season-2-first-look-2027-release-window/",
-      "summary": "The hit Crave series, which stars Hudson Williams and Connor Storrie, is set to release in spring of 2027.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/heated-rivalry.jpg",
-      "publishedAt": "2026-12-26T15:00:17.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "稳中向好，核周报 12.26",
@@ -343,17 +387,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
-      "link": "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/",
-      "summary": "Aerith's No Promises to Keep performance wasn't always part of Final Fantasy 7 Rebirth",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ff7-promises-to-keep.jpg",
-      "publishedAt": "2026-12-26T14:30:54.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
@@ -983,28 +1016,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万辆，同比下降 44%",
-      "link": "https://www.ithome.com/1/047/893.htm",
-      "summary": "IT之家 12 月 26 日消息，乘联分会秘书长崔东树今日发文， 2026 年 11 月进口车进口 2.4 万辆，同比下滑 44% ，环比增 5%。2026 年 1-11 月进口汽车 33 万辆，同比下降 25%。 此外，今年 1-11 月进口车零售 33 万辆，同比下滑 33%；11 月 2.6 万辆，同比下降 36%。 其中，2026 年 11 月进口最高的前 5 国家是： 日本 8,887 辆 韩国 5,719 辆 德国 3,360 辆 英国 2,213 辆 斯洛伐克 1,402 辆 2026 年 1-11 月进口最高的前 5 国家是： 日本 153,904 辆 德国 77,145 辆 美国 30,242 辆 英国 24,544 辆 斯洛伐克 23,064 辆 IT之家获悉，2026 年 11 月雷克萨斯的进口豪车市场份额 48.3%，高于 2025 年的 37.7% 约 11 个百",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c4cab8cd-a63c-4631-90b2-82b47357821e.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-12-26T07:21:10.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
-      "link": "https://www.ithome.com/1/047/892.htm",
-      "summary": "IT之家 12 月 26 日消息，据韩媒《文化日报》报道，Anthropic 不加区分地使用图书训练 AI 引发争议之际，一项调查显示，韩国约四分之一的出版社收到过疑似用于 AI 训练的大宗图书订单。 当地时间 23 日，大韩出版文化协会发布《AI 训练用图书大宗采购情况调查报告》，公布了上述调查结果。协会希望通过此次调查，摸清韩文图书 被运往海外用于 AI 训练 的具体交易情况。 在接受调查的 121 家出版社中，28 家（占 23.1%）过去 3 年曾收到来自陌生客户的大宗图书订单。其中， 学术及专业类出版社 收到此类订单的比例最高，达 55.6%。 IT之家从数据中获悉，收到订单的出版社中，78.6% 最终向买家供货，但只有 28.6% 在接单时意识到买家购书是为了训练 AI。 至于为何 未能察觉 ，部分出版社给出了这样的解释：“图书交易单价跟平时差不多，我们也信得过受托供货商的专业",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/79101743-3910-41a1-8de2-eb31645eb9a0.jpg",
-      "publishedAt": "2026-12-26T07:19:46.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "Steam 2026 冬季特卖推荐（第二波）",
       "link": "https://indienova.com/indie-game-news/steam-winter-sales-2026-2/",
       "summary": "我们为大家挑选了一批 2026 Steam 冬季特卖值得入手的游戏",
@@ -1023,17 +1034,6 @@
       "publishedAt": "2026-12-26T04:00:00.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】",
-      "link": "http://www.gamelook.com.cn/2026/12/609563/",
-      "summary": "Astra 6.3 发布有一段时间了，我最近经常刷到网上分享的 3D 影视级渲染视频、3D 游戏视频。 看久了，难免手痒。 所以我也拿 Astra 6.3 跑了一款模仿《怪物猎人》...",
-      "image": null,
-      "publishedAt": "2026-12-26T01:47:20.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1225,61 +1225,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "AI智能体TapTap制造“11个月催生2.2万款游戏”！赵天一：数百款收入破万元",
-      "link": "http://www.gamelook.com.cn/2026/12/609630/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/过去一年，AI做游戏正在以肉眼可见的速度从“新奇演示”走向“日常生产”。从年初仅仅是跟AI对话生成一段简陋的代码或Dem...",
-      "image": null,
-      "publishedAt": "2026-12-25T03:49:29.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "买量大佬发力！点点第四款休闲SLG出炉，三七下场3D消除",
-      "link": "http://www.gamelook.com.cn/2026/12/609528/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/中国厂商集体出海的浪潮中，有两家公司始终绕不开：世纪华通和三七互娱。 世纪华通旗下点点互动，在海外市场接连端出《Whit...",
-      "image": null,
-      "publishedAt": "2026-12-25T03:40:19.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "《三体短篇集：平行之境》动画剧集发布，网友热议：“有爱死机那味儿”！",
-      "link": "http://www.gamelook.com.cn/2026/12/609566/",
-      "summary": "【GameLook专稿，禁止转载！】 前有《影之刃零》在TGA收获最佳动作游戏，后有《三体短篇集：平行之境》在流媒体平台掀起科幻热潮，国产动画的2026年岁末，注定不平凡。 就在1...",
-      "image": null,
-      "publishedAt": "2026-12-25T02:10:09.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "字节下场 AI 3D模型生成！朱诗敏：Seed3D 3.0如何搞定3D美术资产生成？",
-      "link": "http://www.gamelook.com.cn/2026/12/609516/",
-      "summary": "近两年来AI-3D生成正在快速重塑游戏资产的工作方式。从简单的道具模型生成，到快速产出完整场景、角色形象……这一技术正在从概念走向游戏工业化生产管线。 但对于游戏开发团队来说，现实...",
-      "image": null,
-      "publishedAt": "2026-12-25T01:55:30.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "三角洲爆红，天美J3总经理姚远：“每天花一小时逛社区，核心玩家要认真对待”",
-      "link": "http://www.gamelook.com.cn/2026/12/609505/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/如今的游戏市场新作达到了泛滥的程度，一款游戏想要从众多竞争者中脱颖而出越来越难，尤其是FPS这种热门赛道。不过，姚远可以...",
-      "image": null,
-      "publishedAt": "2026-12-25T01:26:41.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线",
       "link": "https://www.gcores.com/articles/223977",
       "summary": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线。在本次联动中，不仅有“绫波零”与“式波·明日香·兰格雷”作为赛车手前来参战，以“第3新东京市”为主题的赛道和联动赛车也将亮相。官方表示，欢迎借此机会享受索尼克们与新世纪福音战士世界纵横交错的竞速体验。 据悉，赛季2将上线共计6款联动DLC，分别为“哥斯拉”“新世纪福音战士”“Virtual Sanrio Puroland”“世嘉乐园”“最终幻想VII Remake Series”和“女神异闻录”。并且游戏也将持续推出免费更新，“蓓优妮塔”“埃癸斯”和“索尼克（迈凯伦车队）”将前来参战。 此外，官方还会陆续追加全新游戏模式“决斗”、强化配件系统等，为玩家带来丰富多样的新内容。",
@@ -1287,17 +1232,6 @@
       "publishedAt": "2026-12-25T01:25:00.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "AI摧毁线上电竞？Cygame《影之诗》防AI作弊，强制选手“直播身体手部操作”",
-      "link": "http://www.gamelook.com.cn/2026/12/609617/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/Cygames在经历了上半个月AI作弊与服务器入侵的灾难后，接下来半月的时间cy也开始缝缝补补。 上半月，Cygames...",
-      "image": null,
-      "publishedAt": "2026-12-25T01:02:53.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1320,17 +1254,6 @@
       "publishedAt": "2026-12-25T00:30:00.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "与玩家一年共筑之后《传奇世界重制版》今日正式上线",
-      "link": "http://www.gamelook.com.cn/2026/12/609606/",
-      "summary": "12月24日，由世纪华通（002602.SZ）旗下盛趣游戏《传奇世界》端游原班人马打造的《传奇世界重制版》正式上线，新区“启元”同步开启。同时，游戏将于近期开放全新跨服世界“昊州”...",
-      "image": null,
-      "publishedAt": "2026-12-25T00:16:19.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1555,39 +1478,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "Steam 2026官方报告：玩家仅10%时间玩新游戏，两年下降33%；老游戏上升24%",
-      "link": "http://www.gamelook.com.cn/2026/12/609494/",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/随着2026年步入尾声，全球最大的PC游戏平台Steam如期发布了备受瞩目的年度回顾功能（Steam Repla...",
-      "image": null,
-      "publishedAt": "2026-12-24T04:44:22.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Cygames欲哭无泪：《赛马娘》《碧蓝幻想》停服半个月后恢复服务器",
-      "link": "http://www.gamelook.com.cn/2026/12/609481/",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/这半个月，Cygame可谓遭到了前所未有的灾难。自Cygames日本托管商NHN的管理服务器在12月6日傍晚遭未...",
-      "image": null,
-      "publishedAt": "2026-12-24T04:38:06.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "《塞尔达传说》电影首支预告片发布：实景质感获玩家赞誉，加侬多夫选角惹争议",
-      "link": "http://www.gamelook.com.cn/2026/12/609437/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/放眼当下的全球电影市场，传统好莱坞制片厂的日子正肉眼可见地越来越难过。流媒体的持续冲击加上居高不下的制片成本，让片厂比以...",
-      "image": null,
-      "publishedAt": "2026-12-24T03:35:58.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "《007 初露锋芒》开发幕后纪录片正式公布",
       "link": "https://www.gcores.com/articles/223932",
       "summary": "《007 初露锋芒》开发幕后纪录片正式公布。 6 年前，Project 007 首次公布，它后来成为了《007 初露锋芒》。 今天，开发团队将讲述如何让詹姆斯·邦德重返游戏世界的故事。听首席执行官兼游戏总监哈坎·阿布拉克，以及音频、玩法、叙事和美术团队的成员们，亲口为玩家讲述。",
@@ -1595,50 +1485,6 @@
       "publishedAt": "2026-12-24T03:09:14.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "轰动游戏圈！超级主播隐姓埋名4年做游戏，爆卖400万套、还拒绝TGA提名？",
-      "link": "http://www.gamelook.com.cn/2026/12/609438/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/现在，主播下场做游戏，已经不是什么新鲜事了。 对于拥有百万甚至千万粉丝的头部主播来说，做游戏似乎是一门相当有吸引力的生意...",
-      "image": null,
-      "publishedAt": "2026-12-24T03:04:00.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "案例太真！巨人CDO朱永明：AI数字员工涌入公司，如何熬过混乱构建新秩序？",
-      "link": "http://www.gamelook.com.cn/2026/12/609417/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/12月18日下午，巨人网络CDO朱永明在2026年度中国游戏产业年会“智游无界·游戏AI进化论”AI+游戏论坛上，发表了...",
-      "image": null,
-      "publishedAt": "2026-12-24T02:00:37.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
-      "link": "http://www.gamelook.com.cn/2026/12/609412/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/随着游戏出海以及游戏内容精品化成为趋势，游戏的文化价值开始成为国内游戏行业讨论得越来越的话题。在今年游戏产业年会的“科技...",
-      "image": null,
-      "publishedAt": "2026-12-24T01:52:15.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "米哈游UE5旗舰定名《雨之城》，都市开放世界“压轴之作”挑战有多大？",
-      "link": "http://www.gamelook.com.cn/2026/12/609400/",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/今天（12月23日）中午，米哈游的UE5都市开放世界游戏新作《Varsapura》有了新动作，其中文名正式确定为《雨之城...",
-      "image": null,
-      "publishedAt": "2026-12-24T01:48:27.000Z",
-      "sourceId": "gamelook",
-      "sourceName": "GameLook",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1654,6 +1500,17 @@
       "categoryLabel": "游戏"
     },
     {
+      "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+      "link": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+      "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not ",
+      "image": "https://assetsio.gnwcdn.com/Huang-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-23T16:58:10.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
       "title": "Create Low Poly Vehicles",
       "link": "https://www.blendernation.com/2026/12/23/create-low-poly-vehicles/",
       "summary": "Ryan King Art shows how to model three low poly vehicles in Blender. Source",
@@ -1663,6 +1520,17 @@
       "sourceName": "BlenderNation",
       "category": "3d",
       "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
+      "link": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
+      "summary": "Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more",
+      "image": "https://assetsio.gnwcdn.com/The-Blood-of-Dawnwalker-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-23T12:00:30.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
     },
     {
       "title": "Smear Lab: One-frame motion smears without stretching the face",
@@ -1676,15 +1544,147 @@
       "categoryLabel": "3D / CG"
     },
     {
-      "title": "The Escapini Brothers 3",
-      "link": "https://www.blendernation.com/2026/12/23/the-escapini-brothers-3/",
-      "summary": "The third Escapini Brothers short brings speed, humor and action, animated entirely in Blender with Grease Pencil. Source",
+      "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
+      "link": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+      "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin],\" and more besides, it's releasing next year and will - like Sea of Sorrow - cost nada. Read more",
+      "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer-promo.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-23T11:17:20.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "NOVA海外独立游戏见闻 Vol.166",
+      "link": "https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-166/",
+      "summary": "独立游戏林林总总，相关信息零零散散，我们很难知晓所有已经发生和正在发生的事。不过，从此刻起，有限的所知或许多了一点点。",
       "image": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "sourceId": "blendernation",
-      "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
+      "publishedAt": "2026-12-23T06:00:00.000Z",
+      "sourceId": "indienova",
+      "sourceName": "indienova",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "诺娃独立游戏通讯 2026-#51",
+      "link": "https://indienova.com/indie-game-news/nova-post-2026-51/",
+      "summary": "介绍一些近期值得开发者关注的内容，内容基本上来自 indienova 站内。",
+      "image": null,
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "sourceId": "indienova",
+      "sourceName": "indienova",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+      "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+      "summary": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale",
+      "publishedAt": "2026-12-22T23:45:57.000Z",
+      "sourceId": "gamedeveloper",
+      "sourceName": "Game Developer",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+      "link": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+      "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper, but underneath is actually a metroidvania . Read more",
+      "image": "https://assetsio.gnwcdn.com/ryn-and-the-thread-of-life.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T22:51:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+      "link": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+      "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it ",
+      "image": "https://assetsio.gnwcdn.com/schnudergoof.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T21:29:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+      "link": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+      "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for",
+      "image": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T18:39:50.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+      "link": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+      "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale",
+      "publishedAt": "2026-12-22T17:35:50.000Z",
+      "sourceId": "gamedeveloper",
+      "sourceName": "Game Developer",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+      "link": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+      "summary": "There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show yo",
+      "image": "https://assetsio.gnwcdn.com/dez-mil-10000.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T17:14:20.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+      "link": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+      "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubb",
+      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T15:43:30.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
+      "link": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
+      "summary": "The ore seller has laid out five rocks for me to inspect, but I've only enough money to buy one. I'm hoping that they contain valuable gemstones I'll be able to polish down and sell on to a jewellery maker for a hefty profit. The problem is, some of these rocks may be duds, holding little of value. Unfortunately for the ore seller, cosy game Abyssal Lapidary is turning me into something of an expe",
+      "image": "https://assetsio.gnwcdn.com/abyssal-lapidary-uncover-stone.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T13:19:40.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
+      "link": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+      "summary": "A door, huh? Time to shut you up. Calendars? Guess today ain&rsquo;t your day. Ranking PC games? Sorry, but playtime&rsquo;s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more",
+      "image": "https://assetsio.gnwcdn.com/Resident-Evil-Requiem-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T12:00:20.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
+      "link": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
+      "summary": "The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of \"Zionism\". After an investigation into the claim, the board acknowledges that they \"unjustly removed Wren Brier from our list of donors\" and th",
+      "image": "https://assetsio.gnwcdn.com/Unpacking_IqOUKGQ.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-22T11:30:00.000Z",
+      "sourceId": "rps",
+      "sourceName": "Rock Paper Shotgun",
+      "category": "game",
+      "categoryLabel": "游戏"
     },
     {
       "title": "Blender Fundraiser Results: €270,000 for 2027!",
