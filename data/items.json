@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:10:02.154Z",
+  "generatedAt": "2026-12-29T23:28:31.752Z",
   "total": 149,
   "promoFiltered": 6,
   "promoDroppedTitles": [
@@ -33,122 +33,331 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1492,
-      "ms": 145
+      "ms": 201
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 225
+      "ms": 219
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 70
+      "ms": 102
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 189
+      "ms": 98
     },
     {
       "id": "qbitai",
       "name": "量子位",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 10387
+      "ok": true,
+      "count": 10,
+      "ms": 1410
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 18,
-      "ms": 2718
+      "ms": 1104
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
       "count": 56,
-      "ms": 402
+      "ms": 594
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 161
+      "ms": 602
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 405
+      "ms": 414
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 159
+      "ms": 132
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 20,
-      "ms": 1486
+      "ms": 1377
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1648
+      "ms": 1486
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 1306
+      "ms": 1080
     },
     {
       "id": "gamelook",
       "name": "GameLook",
-      "ok": false,
-      "error": "HTTP 502",
-      "ms": 1900
+      "ok": true,
+      "count": 31,
+      "ms": 4635
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 427
+      "ms": 604
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 607
+      "ms": 588
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 330
+      "ms": 415
     }
   ],
   "items": [
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "image": null,
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+      "link": "https://www.ithome.com/1/049/444.htm",
+      "summary": "IT之家 12 月 30 日消息，Anthropic 悄然在 Claude 桌面版中开展防欺诈测试，部分批评者质疑此举“堪比间谍软件”。为此，Anthropic 一名工程师公开道歉。 当地时间 29 日，Anthropic 旗下 Claude Code 团队工程师艾迪 · 奥斯马尼在 X 上发帖说：“我想向大家道个歉。Claude 应用里有一项系统指纹检测，我们本该把这件事说得更清楚、更透明，代码的检测范围也超出了实际需要。无论出于什么理由， 我们都不该这么做 。” 奥斯马尼表示，用户发现了这样的代码，公司又没有充分沟通，大家完全有理由生气。“你们不该还得另找工具或脚本，才能搞清楚 Claude 究竟怎么使用你们的数据。我觉得这样不对，你们理应获得更好的开发体验。” 奥斯马尼此前透露，Anthropic 之所以在部分 Claude 桌面版账户上开展测试，是为了揪出批量养号的团伙和转售 Cl",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f26ee648-e87d-4d0b-9c28-7cb8667fade5.png",
+      "publishedAt": "2026-12-29T23:13:23.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头",
+      "link": "https://www.ithome.com/1/049/443.htm",
+      "summary": "IT之家 12 月 30 日消息，消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息， 苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。 IT之家援引博文介绍，本次研发聚焦进光量与显示均一性，目标在让摄像头正上方的屏幕区域与其他区域保持同样的亮度前提下，让更多光线抵达摄像头传感器。 消息称苹果在本次测试中邀请了多家韩国企业参与，希望整合摄像头光学元件与显示屏部分结构，并缩小各个组件的体积，同时希望提升制造良率、降低生产成本。 iPhone Duo 是苹果首款采用屏下摄像头的设备。其内屏下方的 FaceTime 摄像头几乎不可见， 但评测人员批评用它拍摄的自拍照细节不足。 据悉，该摄像头只有 400 万像素。 本月早些时候，yeux1122 还表示，由于带集成摄像头的显示屏成本高、制造难度大，明年推出的 20",
+      "image": null,
+      "publishedAt": "2026-12-29T23:06:34.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "link": "https://www.ithome.com/1/049/442.htm",
+      "summary": "IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。该公司预计， 明年其在台积电等代工厂的新品产量将与英伟达大致持平 。 另一名知情人士透露， Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力 。 谷歌及 Crux AI 均拒绝置评，英伟达和 Meta 未回应置评请求。台积电称，公司不会对市场传闻和个别客户的业务往来发表评论。 一名经常与芯片分销商交流的计算行业高管表示，英伟达这一两个月的动荡给市场竞争格局带来的影响堪称“一场地震”。 就在一年前，AI 芯片的买家们通常不愿意公开讨论英伟达替代方案，因为他们担心对手会获取到英伟达的处理器。据悉，英伟达素有优待忠实客户的名声，因此那些极其依赖芯片的小型云计算企业非常怕得罪英伟达。 如今，越来越多企业开始考虑 ",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/45dd88f4-38dc-48ee-a2d2-f685ef341cf4.png",
+      "publishedAt": "2026-12-29T23:03:39.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "女子卖旧电脑遇恶徒：买家还原私密照威胁“陪睡”，最终因强奸罪获刑",
+      "link": "https://www.ithome.com/1/049/441.htm",
+      "summary": "IT之家 12 月 30 日消息，检察日报昨日（12 月 29 日）报道，山东省青岛市崂山区人民检察院近日通报了一起二手电脑数据残留引发的刑事案件。 王女士于 2025 年 7 月以 1,600 元的价格，通过二手平台卖出一台旧电脑。交付前， 她已恢复出厂设置，并反复检查确认，自认为数据已清除干净。 买家李某于 2026 年 1 月利用技术手段恢复了电脑内残留的部分微信聊天记录、私密照片及视频，并以曝光隐私相要挟，要求与王女士发生性关系。 遭拒后，李某又假意邀约吃饭，称见面后当面删除，却在饭店再次以曝光隐私相威胁。王女士随即报警，警方当场将其抓获。 IT之家援引博文介绍，检察机关审查认为， 李某以曝光隐私实施精神胁迫，违背妇女意志，已构成强奸罪。 因线上胁迫阶段未接触被害人，线下见面时间短，民警及时赶到，尚未形成紧迫的直接危险， 故认定为犯罪预备。 2026 年 9 月 20 日检察院提起",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c19b840d-a8e6-4db4-a728-e296a32e256f.jpg",
+      "publishedAt": "2026-12-29T22:46:53.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "微软 XBOX 推出农历新年特别版手柄：1 月 26 日发售，79.99 美元",
+      "link": "https://www.ithome.com/1/049/440.htm",
+      "summary": "IT之家 12 月 30 日消息，微软 XBOX 现已推出第四款 Breaker 系列无线控制器，这款手柄以农历新年为主题，将于 1 月 26 日正式发售， 建议零售价 79.99 美元 （IT之家注：现汇率约合 535.3 元人民币） 。 据介绍，这款手柄以鲜艳的红色作为主色调，辅以闪耀金属光泽的金色斑纹点缀，为游戏增添几分火热气氛。手柄采用不同色设计，其中十字键为亮面金色，从各个角度看都熠熠生辉。 参数方面，该手柄与普通的 XBOX Series 手柄没什么不同，依旧是那套熟悉的配置。该手柄适用于 XBOX 主机、Windows PC、Android 和 iOS 手机及平板电脑等，支持自定义按键映射，配备分享按键，可轻松分享截屏、录屏等内容。",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e7cb27e1-1c62-427d-b34e-35da4290cd2f.png",
+      "publishedAt": "2026-12-29T22:46:14.000Z",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "Every kid had this experience",
+      "link": "https://www.polygon.com/video/every-kid-had-this-experience/",
+      "summary": "Sometimes you just want to be included.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/every-kid-had-this-experience-f991722debc18d12b0337f9ca59530b6.png",
+      "publishedAt": "2026-12-29T21:51:07.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "The five major events that shaped the game industry in 2026",
+      "link": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+      "summary": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt72448ea6e57b30e6/6b33e840d9083a1333ed7922/2026events.png?width=720&quality=80&disable=upscale",
+      "publishedAt": "2026-12-29T20:51:23.000Z",
+      "sourceId": "gamedeveloper",
+      "sourceName": "Game Developer",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Nearly 100 New Games Launched on Steam Every Day in 2026",
+      "link": "https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/",
+      "summary": "More than 35,700 games launched on Steam in 2026, up 69% from 2025. Here’s what the record release count and Steam Replay data say about discoverability.",
+      "image": "https://cdn.80.lv/api/upload/post/42786/images/6b341a924ea4c/cover_800x800.jpg",
+      "publishedAt": "2026-12-29T20:38:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "image": null,
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "How Guns of Eschaton Turns a Wild West FPS into a Soulslike Shooter",
+      "link": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/",
+      "summary": "Guns of Eschaton dev explains how Viktor Antonov shaped the game's Weird West, how the team designed its Soulslike gunplay, and what playtests taught them about breaking FPS habits.",
+      "image": "https://cdn.80.lv/api/upload/post/42787/images/6b34145c8f3f0/cover_800x800.jpg",
+      "publishedAt": "2026-12-29T20:13:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+      "link": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
+      "summary": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg",
+      "publishedAt": "2026-12-29T20:06:31.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Reimagining Batman as a Victorian Steampunk Hero in 3D with ZBrush & Substance 3D Painter",
+      "link": "https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/",
+      "summary": "Mohanad Hossam explained how Guy Ritchie's Sherlock Holmes films inspired his take on Batman and how he used Substance 3D Painter to make the leather pucker along the seams of the cowl.",
+      "image": "https://cdn.80.lv/api/upload/post/42722/images/6b2bc50a99262/cover_800x800.jpeg",
+      "publishedAt": "2026-12-29T19:17:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
+      "link": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+      "summary": "Should you choose Aipom, Abra, or Popplio for the Pokémon Go \"New Year's 2027\" event Timed Research? We detail the rewards in our guide.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg",
+      "publishedAt": "2026-12-29T18:58:43.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
+      "link": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
+      "summary": "VisionQuest showrunner Terry Matalas teases more Marvel projects on the horizon in a post-Doomsday MCU",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/visionquest-1.jpg",
+      "publishedAt": "2026-12-29T18:46:58.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene",
+      "link": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
+      "summary": "In an interview with Polygon, Werwulf director Robert Eggers talks about Aaron Taylor-John's werewolf transformation and his use of square frames",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdwerw_uc011.jpg",
+      "publishedAt": "2026-12-29T18:00:21.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
+      "link": "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/",
+      "summary": "Spider-Man: Brand New Day’s extended cut just dropped on Netflix today, and fans are mixed.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg",
+      "publishedAt": "2026-12-29T17:24:55.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
+      "link": "https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/",
+      "summary": "Avengers: Doomsday’s post-credits scene reveals Secret Wars is a high-fantasy film according to the Russo brothers",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/marvel-doomsday-concept-art-2.jpg",
+      "publishedAt": "2026-12-29T17:17:32.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+      "link": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+      "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-boobie-ike.jpg",
+      "publishedAt": "2026-12-29T17:12:31.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
     {
       "title": "Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television",
       "link": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
@@ -170,6 +379,17 @@
       "sourceName": "Rock Paper Shotgun",
       "category": "game",
       "categoryLabel": "游戏"
+    },
+    {
+      "title": "Jon Favreau’s Oswald Series Revives a 100-Year-Old Disney Character in Hand-Drawn 2D",
+      "link": "https://80.lv/articles/jon-favreau-s-oswald-series-revives-a-100-year-old-disney-character-in-hand-drawn-2d/",
+      "summary": "Disney’s Oswald trailer brings the rabbit who came before Mickey Mouse into live action. Jon Favreau’s three-episode special will premiere on Disney+.",
+      "image": "https://cdn.80.lv/api/upload/post/42785/images/6b32d7eb82fb7/cover_800x800.jpg",
+      "publishedAt": "2026-12-29T17:00:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
     },
     {
       "title": "Epic Games Store Gives Away Gripping Crafting Survival Game for 24 Hours",
@@ -216,17 +436,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Star Wars Boss Responds to Fan Backlash Ahead of Ashoka Season 2",
-      "link": "https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/",
-      "summary": "Star Wars’ Dave Filoni responds to fan backlash accusing Ahsoka season 2 of being Rebels season 5",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/ahsoka.jpg",
-      "publishedAt": "2026-12-29T16:01:44.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "The RPS Selection Box: James' bonus games of the year 2026",
       "link": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
       "summary": "In a naked attempt by my colleagues to stop me contsantly bringing up Denshattack &ndash; hah, you've already failed - they've asked me to join in on sharing which of my Advent Calendar -voted games came up short. The also-rans, the close misses, the Nearly Nigels. That'd be a good name for a trophy we could give them, come to think of it. Much more regal than 'Selection Box.' And the first Nigel ",
@@ -245,6 +454,17 @@
       "publishedAt": "2026-12-29T16:00:00.000Z",
       "sourceId": "80lv",
       "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "Sculpting a Stylized Female Head in Blender",
+      "link": "https://www.blendernation.com/2026/12/29/sculpting-a-stylized-female-head-in-blender/",
+      "summary": "Ryan King Art shares a five-part Blender tutorial series on creating a stylized female head character sculpt. Source",
+      "image": null,
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "sourceId": "blendernation",
+      "sourceName": "BlenderNation",
       "category": "3d",
       "categoryLabel": "3D / CG"
     },
@@ -293,17 +513,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Elden Ring Movie Star Teases A24’s Wild Video Game Adaptation",
-      "link": "https://www.polygon.com/elden-ring-film-a24-tease-cailee-spaeny-lynch/",
-      "summary": "Elden Ring film star Cailee Spaeny cites Lynch and more as inspirations for A24 and Alex Garland's video game adaptation",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2026_06_1780581492_torrent.jpeg",
-      "publishedAt": "2026-12-29T15:29:30.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”",
       "link": "https://www.ithome.com/1/049/433.htm",
       "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。 DreamGoGo 创始人、前星纪魅族中国区 CMO 万志强今日发文，谈及了魅族花 3000 万定制 4 英寸小方屏。他表示： 一块屏幕定制费 3000 万，大旗舰手机都很少这么干的。 再不会有人为了行业创新干这种“傻事”了 ，目前我看到所有的手机厂商，那些年产值几千亿的巨头们，之前在单款新形态 AI Device 上的投入， 没有超过魅族小方块的 。 有网友质疑，称花 3000 万定制小方屏不如采购当年的骁龙 8 至尊版旗舰芯给魅族 22 手机。对此，万志强透露费用需乘以五。还有网友认为这 3000 万应该是魅族 23 和魅族 22 ",
@@ -313,17 +522,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "Avengers: Doomsday Helps Disney Officially Shatter 2026 Box-Office Record",
-      "link": "https://www.polygon.com/avengers-doomsday-box-office-record-6-billion/",
-      "summary": "Thanks to Avengers: Doomsday’s box office performance, Disney has become the first studio to clear $6 billion at the box office in 2026.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
-      "publishedAt": "2026-12-29T15:22:41.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》",
@@ -348,15 +546,26 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "10 Best Horror Movies of 2026, Ranked",
-      "link": "https://www.polygon.com/10-best-horror-movies-2026/",
-      "summary": "From unsettling psychological thrillers to gruesome creature features, these are the 10 best horror movies of 2026.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obsession.jpeg",
-      "publishedAt": "2026-12-29T15:00:21.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "sourceId": "googleai",
+      "sourceName": "Google AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "sourceId": "googleai",
+      "sourceName": "Google AI",
+      "category": "ai",
+      "categoryLabel": "AI"
     },
     {
       "title": "我们的年度游戏2026",
@@ -524,17 +733,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "The Best Roguelikes of 2026",
-      "link": "https://www.polygon.com/best-roguelikes-2026/",
-      "summary": "This year's best roguelikes experimented with the genre to create run-based games that were unlike anything we've ever played.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/slay_the_spire_art.jpg",
-      "publishedAt": "2026-12-29T14:00:21.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "比亚迪腾势 Z 首席赛车手娄焯一征战“绿色地狱”，创“量产电车纽北圈速最快中国人”纪录",
       "link": "https://www.ithome.com/1/049/412.htm",
       "summary": "IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一，在世界最严苛的赛道上刷新了全球超跑的新纪录。 腾势汽车刚刚最新公布： 赛车手娄焯一驾驶腾势 Z 征战“绿色地狱”纽北赛道 ，以 6:59.415 的圈速，创造“量产电车纽北圈速最快中国人”纪录。 他也是腾势 Z 的首席赛车手 。 据IT之家今日早些时候报道， 比亚迪腾势 Z 今日正式上市 。该车配备 500kW + 340kW + 340kW 三电机四驱系统（前轴一台、后轴两台），综合最大马力达到 1605 Ps。其中赛道版性能最强，零百加速 1.96 秒，设计最高时速 350 公里。硬顶版和敞篷版因调校及重量差异，零百分别为 2.25 秒和 2.3 秒。 据官方介绍，腾势 Z 是全球首个易三方电动超跑、全球首搭云辇-M 的电动超跑、全球首款高性",
@@ -654,17 +852,6 @@
       "sourceName": "IT之家",
       "category": "ai",
       "categoryLabel": "AI"
-    },
-    {
-      "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
-      "link": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
-      "summary": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vice_city_13-1.jpg",
-      "publishedAt": "2026-12-29T13:01:20.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "韩国半导体供应商“美国梦”受挫：建厂成本翻倍，客户需求增长不及预期",
@@ -810,7 +997,7 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "Vespa PX 150 E Engine, Modeled with Python and Distance Fields",
+      "title": "Vespa PX 150 E Engine, Taken Apart and Rebuilt",
       "link": "https://www.blendernation.com/2026/12/29/vespa-px-150-e-engine-modeled-with-python-and-distance-fields/",
       "summary": "Massimiliano B. rebuilt the two-stroke engine of the Vespa PX 150 E (1981–85) in Blender, generating its main parts from Python signed distance fields. A 32-second animation takes it apart and puts it back together, piece by piece, until it runs. Source",
       "image": null,
@@ -865,105 +1052,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "诺兰票房最高电影《奥德赛》定档 12 月 30 日在内地开启网播",
-      "link": "https://www.ithome.com/1/049/360.htm",
-      "summary": "IT之家 12 月 29 日消息，华为官方今日宣布，克里斯托弗 · 诺兰导演电影《奥德赛》（The Odyssey）将于 12 月 30 日 10:00 在华为视频全网同步首播。 这部影片由克里斯托弗 · 诺兰编剧并执导，改编自荷马史诗《奥德赛》，马特 · 达蒙饰演奥德修斯，汤姆 · 霍兰德饰演忒勒马科斯，安妮 · 海瑟薇饰演佩涅洛佩，罗伯特 · 帕丁森、赞达亚、查理兹 · 塞隆、露皮塔 · 尼永奥等也参与演出。 电影讲述特洛伊战争结束后，伊萨卡国王奥德修斯踏上漫长归乡之旅，途中遭遇独眼巨人、塞壬等神话生物及各种危险。 IT之家注意到，该影片全程采用 IMAX 胶片摄影机拍摄，是全球首部全程使用 IMAX 胶片拍摄的电影。截至发稿，《奥德赛》全球票房已破 17.06 亿美元 （IT之家注：现汇率约合 114.16 亿元人民币） 。这也是诺兰执导影片中票房最高的一部，超过了此前纪录保持者《黑",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dd7fc06e-3ee4-4e73-8520-61c09c6b1925.png?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-12-29T11:39:49.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成",
-      "link": "https://www.ithome.com/1/049/359.htm",
-      "summary": "IT之家 12 月 29 日消息，据英国《卫报》当地时间 12 月 29 日报道，英国最大招聘公司 Reed 掌门人警告称，随着人工智能（AI）颠覆劳动力市场，英国的就业岗位正被这项技术“吞噬”。 Reed 首席执行官兼董事长詹姆斯・里德（James Reed）发出了面临“大规模调整”的预警。这家总部位于伦敦的公司报告称， 过去四年其网站上发布的毕业生岗位数量下降近 80%，从 18 万个骤降至 4 万个。 “劳动力市场上有相当大一部分领域的工作岗位，正实实在在地被人工智能‘吞噬’。” 里德在接受 BBC《今日》（Today）节目采访时表示 。 他补充说， 计算机编程和数据录入等领域受冲击尤为明显 ，但 AI 的影响范围比此前预想的更为广泛。 他认为，2026 年的就业市场由两股强大力量主导，并将在新的一年继续塑造市场走势： 一是 AI 迅速发展导致“比预期更广泛得多的职业类别”出现岗位流",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/7/5bdf60ac-3fb6-43ca-8990-9b9876a9c5ea.png",
-      "publishedAt": "2026-12-29T11:29:11.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "中途不补能：小鹏 GX 全球首次零补能千公里冰雪拉力挑战成功，最终续航达成 1010.7km",
-      "link": "https://www.ithome.com/1/049/358.htm",
-      "summary": "IT之家 12 月 29 日消息，小鹏集团副总裁于涛今日宣布， 小鹏 GX 全球首次零补能千公里冰雪拉力挑战成功 。 今天，小鹏 GX 成功挑战全球首次零补能千公里冰雪拉力， 在最低气温达到-35℃ 的条件下 ，从齐齐哈尔满油满电出发，一路向北，穿越大兴安岭， 最终抵达中国极北漠河北极村 ，在车内外最大温差接近 60°C 的恶劣条件下，中途不补能， 最终续航达成 1010.7km 。 据IT之家此前报道， 小鹏汽车本月早些时候宣布，小鹏 GX 累计交付突破 40,000 台 。 该车于今年 5 月 20 日正式上市 ，提供纯电、增程两种不同动力，售价区间为 27.98 万-35.98 万元，限时减免 1 万元。小鹏 GX 尺寸为 5265×1999×1800mm、轴距 3115mm，配备 22 英寸超宽鸳鸯胎。 该车还搭载 21.4 英寸 3K 吸顶屏（支持智能防夹感应）与 17.3 英寸",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a45596f5-f043-4f66-918f-d5a064b96369.jpg",
-      "publishedAt": "2026-12-29T11:24:44.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "机械革命官宣 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品",
-      "link": "https://www.ithome.com/1/049/357.htm",
-      "summary": "IT之家 12 月 29 日消息，机械革命 (Mechrevo) 今日宣布将在 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品。 此前有消息传出，维信诺向机械革命交付了合肥 V3 (Gen6) 生产线制造的 16\" 2.8K 240Hz 笔电 ViP OLED 面板 。维信诺还将向机械革命供应来自合肥 V5 (Gen8.6) 生产线制造的 ViP OLED 产品。 ViP OLED 属于无精细金属掩膜（FMM-less）家族中的光刻图案化技术路线， 开口率可达 69% ，功耗降低至多 38%，理论上结合叠层技术后亮度可提升 4 倍、寿命可提升 6 倍，还能提供更低的视角色偏、更广的色域覆盖。",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1a6677e8-8fa6-4298-8749-6fe61afdd191.png",
-      "publishedAt": "2026-12-29T11:19:39.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
-      "link": "https://www.ithome.com/1/049/356.htm",
-      "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。 该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 日下午 5 时（北京时间 1 月 7 日上午 9 时）开幕的 CES 2027 联想全球创新科技大会上展出。不过，由于距离正式亮相尚有一段时间，其规格、设计乃至产品名称都有可能发生变化。 键盘下方藏着第二块屏幕，比华硕灵耀双屏更轻薄 根据曝光的宣传资料， 这款概念笔记本机身厚度为 13.9 毫米，重量仅为 1.3 千克。 当键盘覆盖下方屏幕时，看起来与普通笔记本并无区别，取下键盘后才会露出第二块屏幕。 IT之家注意到，宣传资料并未说明上述厚",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/af544094-4bcd-49ef-840e-ec1b9e2faf4c.jpg",
-      "publishedAt": "2026-12-29T11:19:12.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "小米电视音响影院版上架：配独立低音炮、300W 峰值功率，1999 元",
-      "link": "https://www.ithome.com/1/049/355.htm",
-      "summary": "IT之家 12 月 29 日消息，小米现已在有品上架小米电视音响影院版（ 点此访问 ），该产品包含条形音响主机与外置无线低音炮， 定价为 1999 元 。 其中，条形音响尺寸为 840 × 87 × 60mm，正面右侧数显屏，可显示当前通道与音量状态，机身顶部设有实体控制按键，机身背部设有安装结构，支持壁挂与座装两种摆放方式。外置无线低音炮尺寸为 249 × 249 × 363mm，整体造型简约，仅支持座装。 该音响系统采用 2.1 立体声道架构，共配置 3 个发声单元，包括条形音响内的 2 个全频扬声器以及无线低音炮内的 1 个 6.5 英寸低音单元。整机峰值功率为 300W，其中独立无线低音炮的峰值功率为 180W，负责低频部分的声学输出。 该音响系统支持 Dolby Audio（杜比数字增强）与 DTS Virtual: X（DTS 数字环绕声）音频技术。其中条形音响背部配备 HDM",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f2be1409-dae8-416a-a130-62d2830ed78d.png",
-      "publishedAt": "2026-12-29T11:18:42.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "游戏《愤怒的小鸟：经典归来》确认将登陆华为鸿蒙端，12 月 30 日开服",
-      "link": "https://www.ithome.com/1/049/354.htm",
-      "summary": "IT之家 12 月 29 日消息，华为应用市场 App Gallery 显示，游戏《愤怒的小鸟：经典归来》已上架， 目前也已开放下载 。 根据规划， 本作将于 12 月 30 日 10:00 正式开服 。IT之家实测，游戏可以通过华为账号进行登录。 IT之家附游戏简介如下： 《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟 2》的重续新篇，即将重回中国市场！ 游戏由 Rovio 官方原班团队打造，中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到 2.0 时代，它继承了简单有趣的触屏操作方式，但通过 3D 引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。 战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金色鸭鸭及其它酷炫魔法，助您一臂之力对抗猪猪。 充分发挥 3D 引擎优势，",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/752bc4a2-5b30-4515-a601-8ff25c2f2838.jpg?x-bce-process=image/format,f_auto",
-      "publishedAt": "2026-12-29T11:15:09.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "华擎 SteamOS 新机 CES 2027 首秀：搭载 AMD 锐龙处理器 + RX 9060 XT PRO 16GB 显卡",
-      "link": "https://www.ithome.com/1/049/353.htm",
-      "summary": "IT之家 12 月 29 日消息，华擎宣布将在 CES 2027 上展示一台类似 Steam Machine 的客厅 PC（演示机）。 这款新机将运行 SteamOS，内部搭载 Radeon RX 9060 XT PRO 16GB 显卡，外部采用的是 8L 的 DeskMeet X600 机箱。 华擎表示，Steam Machine 的构想本身出色，但全球内存危机将其价格推高到多数 PC 玩家难以接受的程度。华擎此次以相近思路打造 SteamOS 客厅 PC，演示机是其 CES 2027 展品阵容的一部分。 该演示机的一个看点是显存翻倍：RX 9060 XT PRO 配备 16GB 显存，是 Steam Machine 所配 8GB 的两倍。同时，由于整机基于标准 AM5 平台，配置具备更高灵活性。 IT之家注：DeskMeet X600 准系统并非新品，该平台自 2024 年起就已上市，",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a02c8796-754c-490d-8b01-f3f88f1ca6ef.jpg",
-      "publishedAt": "2026-12-29T11:14:38.000Z",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
-      "link": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
-      "summary": "Producer Masato Kumazawa envisions a future where the stories of new characters bring out the appeal of Resident Evil.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/resident-evil-requiem-tips.jpg",
-      "publishedAt": "2026-12-29T11:00:20.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "The fifth RPS Christmas Cracker 2026",
       "link": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
       "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
@@ -993,28 +1081,6 @@
       "publishedAt": "2026-12-29T09:41:38.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
-      "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": null,
-      "publishedAt": "2026-12-29T09:15:40.000Z",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
-      "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
-      "link": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
-      "summary": "The Muppet Show special frokm February 2026 was a huge success, so why hasn't Disney greenlit a reboot yet?",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/screen-shot-2026-02-03-at-3-34-53-pm.jpg",
-      "publishedAt": "2026-12-29T09:00:20.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1118,6 +1184,17 @@
       "categoryLabel": "游戏"
     },
     {
+      "title": "“照片级超写实FPS”杀进全球TOP10!《Body Cam》3个月爆赚4亿，腾讯已押注",
+      "link": "http://www.gamelook.com.cn/2026/12/609786/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/2026年底，回顾今年中国游戏圈，话题几乎被二游大作们填得满满当当。而在海外PC市场，如果非要圈几个容易被忽视的重点，必...",
+      "image": null,
+      "publishedAt": "2026-12-29T03:01:55.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
       "title": "《叫魂》公开 Demo 现已上线，回到 1999 年的最后一夜",
       "link": "https://www.gcores.com/articles/224146",
       "summary": "2026 年 12 月 29 日，由独立游戏团队子时熄灯工作室开发，电影化叙事第一人称心理恐怖游戏《叫魂》（JIAOHUN）公开 Demo 正式在 Steam 上线，玩家现可免费下载体验。本次 Demo 节选自「兴荣」篇，邀请玩家回到千禧年前夜的白水县仙女镇，走进翡翠宾馆，探寻尘封已久的秘密往事。 《叫魂》预计于 2027 年内正式发售，登陆 PC（Steam）与 PlayStation 5 平台。 回到仙女镇，走进翡翠宾馆 1999 年的最后一夜，白水县仙女镇仍挂着“喜迎新世纪”的标语。这座名不见经传的小镇曾试图追赶时代的脚步，却在一次次求变中走向衰败。家家户户的挂历停在千禧年前夜，迎接未来的愿望与未能放下的过去交织在一起。 《叫魂》此次上线的公开 Demo 以「兴荣」篇的部分内容为切入点，让玩家亲自踏入翡翠宾馆，初步体验游戏的叙事与氛围。 以世纪末的中国小镇为舞台 《叫魂》融合解谜与步",
@@ -1129,6 +1206,28 @@
       "categoryLabel": "游戏"
     },
     {
+      "title": "毕业生连出独游爆款！中国传媒大学张兆弓：00后不愿当牛马，AI冲击游戏教育",
+      "link": "http://www.gamelook.com.cn/2026/12/609772/",
+      "summary": "在2026中国游戏产业年会上，作为国内首批正式开设游戏专业的大学，中国传媒大学游戏设计系主任、人工智能游戏创作研究院院长张兆弓，回望中传二十载游戏专业建设历程。 值得玩家和同行注意...",
+      "image": null,
+      "publishedAt": "2026-12-29T03:00:15.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "2026新手游TOP15收入榜：9款来自中国，三七心动鹰角腾讯莉莉丝完美在列！",
+      "link": "http://www.gamelook.com.cn/2026/12/609798/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/近日，外媒PocketGamer联合数据平台AppMagic发布了2026年手游收入榜单统计。数据显示，前11个月全球双...",
+      "image": null,
+      "publishedAt": "2026-12-29T02:59:52.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
       "title": "《虚空潜者：逃出深渊》最新试玩版 12 月 28 日正式上线",
       "link": "https://www.gcores.com/articles/224145",
       "summary": "《虚空潜者：逃出深渊》最新试玩版将于2026年 12 月 28 日正式上线。本次试玩版将开放更多剧情战役与成长内容，玩家可以深入探索游戏世界，体验战斗与冒险的乐趣，也可以邀请好友一同联机探索。本作是一款支持最多 3 人联机的克苏鲁风搜打撤动作 RPG，玩家将深入被侵蚀的异界都市地牢，突破怪物与陷阱，搜寻奇异遗物并成功撤离。 本次试玩版开放内容 剧情战役： 可游玩至第 1 章最终战役「灵魂收集者」，进一步体验游戏剧情。 声望等级： 最高可提升至 7 级。 多人联机： 支持联机游玩，邀请好友共同开启冒险。 此前存档依然有效 如果你此前已经体验过《虚空潜者：逃出深渊》的试玩版，无需重新开始，可以直接读取原有存档，继续此前的冒险进度。无论是此前还是本次试玩版的游戏进度，都将保留并继承至正式版。 游戏发售日期 《虚空潜者：逃出深渊》将于 2027 年 1 月 20 日正式登陆 Steam 平台。欢迎",
@@ -1136,6 +1235,39 @@
       "publishedAt": "2026-12-29T02:59:15.000Z",
       "sourceId": "gcores",
       "sourceName": "机核",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "玩懂摄影、拍好美女！“超模摄影模拟器” 来了，这游戏目测要火？",
+      "link": "http://www.gamelook.com.cn/2026/12/609830/",
+      "summary": "【GameLook专稿，禁止转载！】 太好了，终于可以不用抱着“长枪大炮”奔波往返于各个漫展、演唱会、车展了，现在就有一个机会，你只需要一台电脑，就能在虚拟世界里尽情挥洒摄影才华。...",
+      "image": null,
+      "publishedAt": "2026-12-29T02:11:37.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "几十块钱的“初始号”暗藏多少雷？米哈游重拳出击、获赔数百万元！",
+      "link": "http://www.gamelook.com.cn/2026/12/609826/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/花几十块钱买个刚建好的账号，开局就能直接玩到自己想要的角色，省去了前期漫长的攒资源和练级过程。对于很多喜欢玩二次元手游的...",
+      "image": null,
+      "publishedAt": "2026-12-29T01:57:14.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Newzoo：2026全球游戏市场2169亿美元，同比增7.6%，中国贡献45%增长量",
+      "link": "http://www.gamelook.com.cn/2026/12/609789/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/据Newzoo预测，游戏市场今年的收入增长有望快于预期。这份预测根据截至11月份的趋势估算，2026年全球游戏市场规模将...",
+      "image": null,
+      "publishedAt": "2026-12-29T01:38:29.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
       "category": "game",
       "categoryLabel": "游戏"
     },
@@ -1211,50 +1343,6 @@
       "summary": "\"If it fits, I sits.\"",
       "image": "https://cdn.80.lv/api/upload/post/42631/images/6b21143ddf999/cover_800x800.jpg",
       "publishedAt": "2026-12-28T21:00:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "This Fan Project Finally Lets You Play the Original Final Fantasy VI in HD-2D",
-      "link": "https://80.lv/articles/this-fan-project-finally-lets-you-play-the-original-final-fantasy-vi-in-hd-2d/",
-      "summary": "This unofficial fan-made PC player runs the original SNES game underneath a new renderer that rebuilds its scenes as HD-2D-style 3D dioramas. Players can switch between the two views without restarting.",
-      "image": "https://cdn.80.lv/api/upload/post/42783/images/6b32b9f84a5f1/cover_800x800.jpg",
-      "publishedAt": "2026-12-28T19:43:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Building a Delivery Sim with a BMX-Riding Raccoon Set on a Japanese Island",
-      "link": "https://80.lv/articles/building-a-delivery-sim-with-a-bmx-riding-raccoon-set-on-a-japanese-island/",
-      "summary": "TANUKI: Pon's Summer game director talks about developing the visual style for a game set in Japan without relying on Ghibli's art, explains the challenges behind finding the right tools to fulfill the team's creative needs, and comments on the nuances of publishing.",
-      "image": "https://cdn.80.lv/api/upload/post/42641/images/6b2178a38ae3b/cover_800x800.jpg",
-      "publishedAt": "2026-12-28T18:54:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "This Beautiful Open-World Survival Game Is Like Palworld Meets Hogwarts Legacy",
-      "link": "https://80.lv/articles/this-beautiful-open-world-survival-game-is-like-palworld-meets-hogwarts-legacy/",
-      "summary": "In this early access indie game, you can fly a broom across a hand-built world, recruit familiars to help run your base, and team up with up to five other witches.",
-      "image": "https://cdn.80.lv/api/upload/post/42784/images/6b32cd39ef459/cover_800x800.jpg",
-      "publishedAt": "2026-12-28T18:15:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "How to Gamify Occupational Safety Training: A VR Case Study from a National Power Grid",
-      "link": "https://80.lv/articles/how-to-gamify-occupational-safety-training-a-vr-case-study-from-a-national-power-grid/",
-      "summary": "Almira Ali, owner of Big Dream Lab, shared how VR can make workplace safety training more engaging, turning real-life procedures into interactive missions and tests for Kazakhstan's national grid operator, KEGOC.",
-      "image": "https://cdn.80.lv/api/upload/post/42778/images/6b2d6d70c2fb0/cover_800x800.jpg",
-      "publishedAt": "2026-12-28T18:00:00.000Z",
       "sourceId": "80lv",
       "sourceName": "80 Level",
       "category": "3d",
@@ -1404,6 +1492,83 @@
       "categoryLabel": "游戏"
     },
     {
+      "title": "开窍的B站震惊游戏圈！三国SLG首日畅销榜第3，喜迎“高胜率时代”？",
+      "link": "http://www.gamelook.com.cn/2026/12/609676/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/这几年，行业对策略游戏的感受正在发生变化。海外买量大佬越战越猛，11月中国手游海外收入TOP30，光点点的SLG矩阵就有...",
+      "image": null,
+      "publishedAt": "2026-12-28T02:26:11.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "试玩《不完全燃烧》后，我看到了库洛最“反常识”的野心！",
+      "link": "http://www.gamelook.com.cn/2026/12/609714/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/12 月 3 日，库洛游戏正式公布了继《战场双马尾》《战双帕弥什》《鸣潮》之后的第四款自研产品，多人动作新游《不完全燃烧...",
+      "image": null,
+      "publishedAt": "2026-12-28T02:25:44.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "腾讯《虚环》二测直接炸服，节目效果拉满！虚拟偶像二游到底在玩啥？",
+      "link": "http://www.gamelook.com.cn/2026/12/609733/",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/12月24日上午10点，腾讯的虚拟主播题材游戏《虚环》开启了二测「满月回」。 作为一轮覆盖iOS、安卓和PC三端互通的大...",
+      "image": null,
+      "publishedAt": "2026-12-28T02:24:38.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "2026 PC主机报告：Steam新游3.4万款，《影之刃零》全球第11名破600万套",
+      "link": "http://www.gamelook.com.cn/2026/12/609731/",
+      "summary": "年末这几天，海外市场调研机构Alinea Analytics发布了2026年度PC与主机游戏市场回顾报告，基于Steam、PlayStation和Xbox三大平台的估算数据，盘点了...",
+      "image": null,
+      "publishedAt": "2026-12-28T02:17:05.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Steam UGC 迎来“大投毒”时代！《土豆兄弟》急封工坊、MOD壁纸都有毒",
+      "link": "http://www.gamelook.com.cn/2026/12/609705/",
+      "summary": "如果说几年前玩家讨论“游戏安全”，话题还停留在账号防盗、外挂泛滥的层面，那么到了2026年的今天，一种更隐蔽、更危险的威胁正在全面渗透进游戏生态的毛细血管——“投毒”。 就在12月...",
+      "image": null,
+      "publishedAt": "2026-12-28T02:06:14.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "腾讯《欢乐麻将》李宇曦：32%玩家超50岁，如何让长辈”看得清、玩得懂”？",
+      "link": "http://www.gamelook.com.cn/2026/12/609677/",
+      "summary": "最近几年，老龄化逐渐成为一个全社会共同关注的话题。根据国家统计局的数据，2025年全年出生人口仅792万人，出生率5.63‰，人口自然增长率为-2.41‰，60周岁及以上人口的占比...",
+      "image": null,
+      "publishedAt": "2026-12-28T01:47:38.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Roblox赚小学生钱的后果：赔偿德州5亿后、“大BOSS”FTC立案，诉讼超200件",
+      "link": "http://www.gamelook.com.cn/2026/12/609758/",
+      "summary": "12月23日，Roblox与美国德克萨斯州总检察长达成和解，同意支付高达7500万美元（约合人民币5亿元）的巨额赔偿金，并承诺对儿童安全工具、年龄验证及成年人与未成年人通信限制进行...",
+      "image": null,
+      "publishedAt": "2026-12-28T00:40:51.000Z",
+      "sourceId": "gamelook",
+      "sourceName": "GameLook",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
       "title": "本周 Steam 值得关注的游戏 12.28 - 01.03（上）",
       "link": "https://indienova.com/indie-game-news/guide-2026-1228-0103-part-1/",
       "summary": "冬促第二周，可以挑选一下元旦假期玩什么游戏喽！本周新发售的游戏不是太多，一起来看看吧！",
@@ -1525,17 +1690,6 @@
       "categoryLabel": "3D / CG"
     },
     {
-      "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-      "link": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-      "summary": "Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why Troubleshooter: Abandoned Children should actually be #1. The list below is your list, voted for by your fellow readers. Read more",
-      "image": "https://assetsio.gnwcdn.com/RPS-100-Readers_Edition_Render_AW.png?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-26T12:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Real Curvature in Blender Eevee (Geometry Nodes)",
       "link": "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/",
       "summary": "Jim Morren shows how to generate real curvature data with Geometry Nodes and use it in materials in both Eevee and Cycles. Because the setup reads directly from the mesh, the result stays consistent when switching render engines. You’ll learn how to calculate edge and corner curvature, control contrast, radius and blur, and send the […] Source",
@@ -1545,160 +1699,6 @@
       "sourceName": "BlenderNation",
       "category": "3d",
       "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "The second RPS Christmas Cracker 2026",
-      "link": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-      "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-      "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings of leftovers? It is the eternal Boxing Day question. While either outcome is excellent, this year I am leaning towards the former. There have been many deskbound days in recent mon",
-      "image": "https://assetsio.gnwcdn.com/weekend-ice-lake.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-26T08:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "How does High Bandwidth Memory Work and How is it Made?",
-      "link": "https://www.blendernation.com/2026/12/26/how-does-high-bandwidth-memory-work-and-how-is-it-made/",
-      "summary": "This video explores how High Bandwidth Memory works, how it is manufactured, and why it is so difficult and expensive to build. Source",
-      "image": null,
-      "publishedAt": "2026-12-26T08:00:00.000Z",
-      "sourceId": "blendernation",
-      "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Steam 2026 冬季特卖推荐（第二波）",
-      "link": "https://indienova.com/indie-game-news/steam-winter-sales-2026-2/",
-      "summary": "我们为大家挑选了一批 2026 Steam 冬季特卖值得入手的游戏",
-      "image": null,
-      "publishedAt": "2026-12-26T06:00:00.000Z",
-      "sourceId": "indienova",
-      "sourceName": "indienova",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "巴西独立游戏十年发展记",
-      "link": "https://indienova.com/indie-game-news/gdc-a-decade-unveiled-the-brazilian-indie-game-scene-s-transformative-journey/",
-      "summary": "过去十年，巴西游戏开发社群显著扩张，工作室数量从大约 100 家增长到超过 1000 家，从业人数也已过万。",
-      "image": null,
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "sourceId": "indienova",
-      "sourceName": "indienova",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "James' most anticipated PC games for 2027",
-      "link": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-      "summary": "Merry Christmas, happy holidays, and a big ol' RPS welcome back to our annual Most Anticipated series, where we discuss the PC games we're looking forward to next year (while silently hoping that technological rampancy and ecological devastation don't burn out the planet before we can download them on Steam). Last year , fearful of unforeseen delays, I only picked games with relatively solid-seemi",
-      "image": "https://assetsio.gnwcdn.com/most-aniticipated-james.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
-      "link": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
-      "summary": "I don't want to say a bad word about the RPS team, but they're really forcing my hand. After all, what am I supposed to do? The bastards chose barely any of the same Advent Calendar picks as me, leaving my excellent taste languishing in the cupboards while they served up words on Mortal Shell 2 , The Blood of Dawnwalker , and Resident Evil: Requiem . A pox on their picks, it's time to recognise th",
-      "image": "https://assetsio.gnwcdn.com/Selection-box-jules_mVLExLk.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-25T16:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "The first RPS Christmas Cracker 2026",
-      "link": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-      "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "冰山下的航道：《黑神话：悟空》棍法与《CHEMISTRIS》算法的启示",
-      "link": "https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/",
-      "summary": "一个问题之所以没有参考，不是因为它特别困难，而是因为此前没有人需要以这种方式解决它。",
-      "image": null,
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "sourceId": "indienova",
-      "sourceName": "indienova",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "itch 一周游戏汇：12月14日-12月20日（上）",
-      "link": "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1214-1220-part1/",
-      "summary": "本期 itch 游戏汇编如期而至，开始阅读，随时试玩，享受时光吧！",
-      "image": null,
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "sourceId": "indienova",
-      "sourceName": "indienova",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-      "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-      "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta120712b4d060815/6b257f2abcb6ea62faeb12b7/12_15_B_Crossplay.png?width=720&quality=80&disable=upscale",
-      "publishedAt": "2026-12-24T15:34:00.000Z",
-      "sourceId": "gamedeveloper",
-      "sourceName": "Game Developer",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-      "link": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-      "summary": "It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more",
-      "image": "https://assetsio.gnwcdn.com/Mortal-Shell-2-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-      "link": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-      "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not ",
-      "image": "https://assetsio.gnwcdn.com/Huang-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-23T16:58:10.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
-      "link": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
-      "summary": "Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more",
-      "image": "https://assetsio.gnwcdn.com/The-Blood-of-Dawnwalker-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-23T12:00:30.000Z",
-      "sourceId": "rps",
-      "sourceName": "Rock Paper Shotgun",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "Blender Fundraiser Results: €270,000 for 2027!",
