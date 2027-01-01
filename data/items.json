@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:39:30.280Z",
+  "generatedAt": "2027-01-01T22:40:42.961Z",
   "total": 149,
   "promoFiltered": 5,
   "promoDroppedTitles": [
@@ -32,122 +32,199 @@
       "name": "OpenAI",
       "ok": true,
       "count": 1492,
-      "ms": 194
+      "ms": 504
     },
     {
       "id": "googleai",
       "name": "Google AI",
       "ok": true,
       "count": 20,
-      "ms": 227
+      "ms": 166
     },
     {
       "id": "huggingface",
       "name": "Hugging Face",
       "ok": true,
       "count": 100,
-      "ms": 91
+      "ms": 79
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "ok": true,
       "count": 20,
-      "ms": 113
+      "ms": 50
     },
     {
       "id": "qbitai",
       "name": "量子位",
       "ok": true,
       "count": 10,
-      "ms": 2160
+      "ms": 1490
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "ok": true,
       "count": 17,
-      "ms": 1392
+      "ms": 1655
     },
     {
       "id": "ithome",
       "name": "IT之家",
       "ok": true,
       "count": 58,
-      "ms": 663
+      "ms": 446
     },
     {
       "id": "polygon",
       "name": "Polygon",
       "ok": true,
       "count": 10,
-      "ms": 378
+      "ms": 197
     },
     {
       "id": "gamedeveloper",
       "name": "Game Developer",
       "ok": true,
       "count": 50,
-      "ms": 449
+      "ms": 1205
     },
     {
       "id": "rps",
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 100,
-      "ms": 228
+      "ms": 201
     },
     {
       "id": "gcores",
       "name": "机核",
       "ok": true,
       "count": 20,
-      "ms": 1269
+      "ms": 1193
     },
     {
       "id": "indienova",
       "name": "indienova",
       "ok": true,
       "count": 10,
-      "ms": 1449
+      "ms": 1234
     },
     {
       "id": "chuapp",
       "name": "触乐",
       "ok": false,
       "error": "HTTP 502",
-      "ms": 1189
+      "ms": 1053
     },
     {
       "id": "gamelook",
       "name": "GameLook",
       "ok": true,
       "count": 31,
-      "ms": 4470
+      "ms": 3500
     },
     {
       "id": "80lv",
       "name": "80 Level",
       "ok": true,
       "count": 10,
-      "ms": 1212
+      "ms": 380
     },
     {
       "id": "blendernation",
       "name": "BlenderNation",
       "ok": true,
       "count": 10,
-      "ms": 614
+      "ms": 487
     },
     {
       "id": "blender",
       "name": "Blender",
       "ok": true,
       "count": 9,
-      "ms": 854
+      "ms": 665
     }
   ],
   "items": [
+    {
+      "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
+      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
+      "summary": "Check out the free games you can try out this week across all digital platforms.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg",
+      "publishedAt": "2027-01-01T22:00:21.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
+      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+      "summary": "In this week's streaming movie column, there's one of the biggest blockbusters of the year, an underwatched action-thriller, and a polarizing drama.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdspma_sp146.jpg",
+      "publishedAt": "2027-01-01T22:00:21.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
+      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
+      "summary": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thetwin_001-d0db53cfe3758154f1d086a36ec059d6.png",
+      "publishedAt": "2027-01-01T21:00:21.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "Creating a Procedural Forest Creature in Houdini & Blender",
+      "link": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+      "summary": "Oleg Mendelson talked to us about the Forest Creature project, discussing how he built the creature procedurally from a skeleton, simulated ropes and dirt with Vellum, and rigged it by hand.",
+      "image": "https://cdn.80.lv/api/upload/post/42780/images/6b2e4c9b8cb3e/cover_800x800.jpg",
+      "publishedAt": "2027-01-01T19:17:00.000Z",
+      "sourceId": "80lv",
+      "sourceName": "80 Level",
+      "category": "3d",
+      "categoryLabel": "3D / CG"
+    },
+    {
+      "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
+      "link": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+      "summary": "A time-traveling hitman, a city-leveling monster, and a hungry UFO: stream these three sci-fi masterpieces on Netflix in January 2027.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23055440/image_w1280__1_.jpg",
+      "publishedAt": "2027-01-01T19:00:21.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "image": null,
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "ai",
+      "categoryLabel": "AI"
+    },
+    {
+      "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+      "link": "https://www.polygon.com/public-domain-list-2027/",
+      "summary": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dracula_-prince-of-darkness-1966-original-trailer-hd-1080p-2-10-screenshot.jpg",
+      "publishedAt": "2027-01-01T17:00:22.000Z",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "category": "game",
+      "categoryLabel": "游戏"
+    },
     {
       "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
       "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
@@ -754,17 +831,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
-      "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
-      "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/calvin-and-hobbes.jpg",
-      "publishedAt": "2027-01-01T09:00:20.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "小岛秀夫发布 2027 新年愿景：《OD》进入实机整合阶段，《死亡搁浅》衍生电影推进中",
       "link": "https://www.ithome.com/1/050/787.htm",
       "summary": "IT之家 1 月 1 日消息，小岛秀夫 1 月 1 日通过 X 平台个人社交账号发布 2027 年新年愿景，披露《OD》《PHYSINT》以及《死亡搁浅》衍生项目的推进情况。 ▲ 小岛秀夫 X 平台发文截图 关于《OD》，他透露，团队还有少量录制工作尚未完成，但 今年该作将进入“在实机上进行游戏整合”的重要阶段 。 截至IT之家发稿，官方尚未公布《OD》的发售时间与具体平台，该作发行方为 Xbox。《OD》于 2023 年 12 月的 The Game Awards 上首次公开，由小岛秀夫与导演乔丹・皮尔共同公布，定位为恐怖题材作品。 ▲ 小岛工作室 2027 年新年贺图 谍报游戏《PHYSINT》方面，小岛秀夫表示将继续推进企划、架构、设计、剧本、选角、建模、外景勘察、扫描、系统构建，以及各种实验与制作工作。据小岛工作室此前公告，SIE 于 2026 年 6 月通知取消该项目，同年 9 ",
@@ -919,17 +985,6 @@
       "categoryLabel": "AI"
     },
     {
-      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
-      "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
-      "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg",
-      "publishedAt": "2027-01-01T05:00:22.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
       "title": "Epic喜加一：《收获日3》免费领",
       "link": "https://www.gcores.com/articles/224279",
       "summary": "Epic 游戏商城为玩家带来了最新的福利喜加一活动。即日起至1月8日凌晨12时，玩家可领取《收获日3》。 《收获日3》是一款支持1至4人合作的第一人称射击游戏，也是终极的抢劫幻想，故事发生在世界上最具标志性的城市。悄无声息地消失，或在枪林弹雨中杀出重围，无论哪种方式，你都能带着战利品全身而退。",
@@ -996,17 +1051,6 @@
       "categoryLabel": "游戏"
     },
     {
-      "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
-      "link": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "云备份，来得有点晚 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": null,
-      "publishedAt": "2026-12-31T23:00:30.000Z",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "category": "ai",
-      "categoryLabel": "AI"
-    },
-    {
       "title": "2026 Recap: The Best 3D Prop Breakdowns of the Year",
       "link": "https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/",
       "summary": "Let's see who impressed and inspired us in 2026, from weapons to bags and dangerous mecha chicks.",
@@ -1016,39 +1060,6 @@
       "sourceName": "80 Level",
       "category": "3d",
       "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-      "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
-      "publishedAt": "2026-12-31T22:05:32.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "The Video Games We Played the Most in 2026",
-      "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
-      "publishedAt": "2026-12-31T22:00:21.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
-    },
-    {
-      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-      "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-      "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
-      "publishedAt": "2026-12-31T20:30:21.000Z",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "category": "game",
-      "categoryLabel": "游戏"
     },
     {
       "title": "Blender Annual Fundaiser: €270,000 Raised!",
@@ -1487,17 +1498,6 @@
       "publishedAt": "2026-12-30T20:00:00.000Z",
       "sourceId": "blendernation",
       "sourceName": "BlenderNation",
-      "category": "3d",
-      "categoryLabel": "3D / CG"
-    },
-    {
-      "title": "2D Soulslike Series Salt And Sanctuary Returns With Third Game",
-      "link": "https://80.lv/articles/2d-soulslike-series-salt-and-sanctuary-returns-with-third-game/",
-      "summary": "Expect parry-heavy combat, plenty of character builds to experiment with, a huge interconnected world, and seamless co-op.",
-      "image": "https://cdn.80.lv/api/upload/post/42701/images/6b255829585fb/cover_800x800.jpg",
-      "publishedAt": "2026-12-30T19:00:00.000Z",
-      "sourceId": "80lv",
-      "sourceName": "80 Level",
       "category": "3d",
       "categoryLabel": "3D / CG"
     },
